@@ -1,0 +1,85 @@
+stock_id,cva_assessment_id,species,comm_name,assessment_group,reference
+ALBANATL,HMS2025_33,Thunnus alalunga,North Atlantic albacore tuna,Atlantic HMS,Loughran et al. 2025
+ALPLAICBSAI,CVA_BASE_0029,Pleuronectes quadrituberculatus,Alaska plaice,Bering Sea,Spencer et al. 2019
+ARFLOUNDBSAI,CVA_BASE_0004,Atheresthes stomias,Arrowtooth flounder,Bering Sea,Spencer et al. 2019
+ARFLOUNDPCOAST,CVA_BASE_0428,Atheresthes stomias,Arrowtooth flounder,California Current,McClure et al. 2023
+BLUEFISHATLC,CVA_BASE_0406,Pomatomus saltatrix,Bluefish,US Southeast,Craig et al. 2025
+BMARLINATL,HMS2025_15,Makaira nigricans,Blue marlin,Atlantic HMS,Loughran et al. 2025
+BOCACCSPCOAST,CVA_BASE_0495 | CVA_BASE_0496,Sebastes paucispinis,Bocaccio rockfish - Puget Sound | Bocaccio rockfish,California Current,McClure et al. 2023
+BSBASSMATLC,CVA_BASE_0289,Centropristis striata,Black sea bass,US Northeast,Hare et al. 2016
+BSBASSSATL,CVA_BASE_0366,Centropristis striata,Black sea bass,US Southeast,Craig et al. 2025
+CHILISPCOAST,CVA_BASE_0488,Sebastes goodei,Chilipepper rockfish,California Current,McClure et al. 2023
+COD5Zjm,CVA_BASE_0298,Gadus morhua,Atlantic cod,US Northeast,Hare et al. 2016
+CROCKPCOAST,CVA_BASE_0497 | CVA_BASE_0498,Sebastes pinniger,Canary rockfish - Puget Sound | Canary rockfish,California Current,McClure et al. 2023
+DKROCKPCOAST,CVA_BASE_0484,Sebastes crameri,Darkblotched rockfish,California Current,McClure et al. 2023
+DSOLEPCOAST,CVA_BASE_0455,Microstomus pacificus,Dover sole,California Current,McClure et al. 2023
+ESOLEPCOAST,CVA_BASE_0472,Parophrys vetulus,English sole,California Current,McClure et al. 2023
+FLSOLEBSAI,CVA_BASE_0014,Hippoglossoides elassodon,Flathead sole,Bering Sea,Spencer et al. 2019
+GAGSATLC,CVA_BASE_0397,Mycteroperca microlepis,Gag grouper,US Southeast,Craig et al. 2025
+GOPHERSPCOAST,CVA_BASE_0483,Sebastes carnatus,Gopher rockfish,California Current,McClure et al. 2023
+GRAMBERGM,CVA_BASE_0118,Seriola dumerili,Greater amberjack,Gulf of Mexico,Quinlan et al. 2023
+GRAMBERSATLC,CVA_BASE_0414,Seriola dumerili,Greater amberjack,US Southeast,Craig et al. 2025
+GTRIGGM,CVA_BASE_0054,Balistes capriscus,Gray triggerfish,Gulf of Mexico,Quinlan et al. 2023
+HAD4X5Y,CVA_BASE_0315,Melanogrammus aeglefinus,Haddock,US Northeast,Hare et al. 2016
+HERRNWATLC,CVA_BASE_0291,Clupea harengus,Atlantic herring,US Northeast,Hare et al. 2016
+HERRTOG,CVA_BASE_0011,Clupea pallasii pallasii,Pacific herring,Bering Sea,Spencer et al. 2019
+KELPGREENLINGORECOAST,CVA_BASE_0446,Hexagrammos decagrammus,Kelp greenling,California Current,McClure et al. 2023
+LINGCODNPCOAST,CVA_BASE_0463,Ophiodon elongatus,Lingcod,California Current,McClure et al. 2023
+LINGCODSPCOAST,CVA_BASE_0463,Ophiodon elongatus,Lingcod,California Current,McClure et al. 2023
+LISQUIDATLC,CVA_BASE_0297,Doryteuthis pealeii,Longfin inshore squid,US Northeast,Hare et al. 2016
+MENATGM,CVA_BASE_0055,Brevoortia patronus,Gulf menhaden,Gulf of Mexico,Quinlan et al. 2023
+MENATLAN,CVA_BASE_0281,Brevoortia tyrannus,Atlantic menhaden,US Northeast,Hare et al. 2016
+MONKGOMNGB,CVA_BASE_0312,Lophius americanus,Monkfish,US Northeast,Hare et al. 2016
+MONKSGBMATL,CVA_BASE_0312,Lophius americanus,Monkfish,US Northeast,Hare et al. 2016
+MUTSNAPSATLCGM,CVA_BASE_0089,Lutjanus analis,Mutton snapper,Gulf of Mexico,Quinlan et al. 2023
+NRSOLEEBSAI,CVA_BASE_0017,Lepidopsetta polyxystra,Northern rock sole,Bering Sea,Spencer et al. 2019
+PANDALGOM,CVA_BASE_0327,Pandalus borealis,Northern shrimp,US Northeast,Hare et al. 2016
+PERCHEBSAI,CVA_BASE_0032,Sebastes alutus,Pacific ocean perch,Bering Sea,Spencer et al. 2019
+PHAKEPCOAST,CVA_BASE_0452,Merluccius productus,Pacific hake,California Current,McClure et al. 2023
+POLL5YZ,CVA_BASE_0331,Pollachius virens,Pollock,US Northeast,Hare et al. 2016
+POPERCHPCOAST,CVA_BASE_0480,Sebastes alutus,Pacific ocean perch,California Current,McClure et al. 2023
+PSOLEPCOAST,CVA_BASE_0441,Eopsetta jordani,Petrale sole,California Current,McClure et al. 2023
+QUAHATLC,CVA_BASE_0279,Arctica islandica,Ocean quahog,US Northeast,Hare et al. 2016
+RGROUPGM,CVA_BASE_0073,Epinephelus morio,Red grouper,Gulf of Mexico,Quinlan et al. 2023
+RGROUPSATL,CVA_BASE_0374,Epinephelus morio,Red grouper,US Southeast,Craig et al. 2025
+RKCRABBB,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Norton Sound red king crab | Bristol Bay red king crab,Bering Sea,Spencer et al. 2019
+RKCRABPI,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Norton Sound red king crab | Bristol Bay red king crab,Bering Sea,Spencer et al. 2019
+RPORGYSATLC,CVA_BASE_0401,Pagrus pagrus,Red porgy,US Southeast,Craig et al. 2025
+RSNAPSATLC,CVA_BASE_0391,Lutjanus campechanus,Red snapper,US Southeast,Craig et al. 2025
+SAILWATL,HMS2025_54,Istiophorus platypterus,West Atlantic sailfish,Atlantic HMS,Loughran et al. 2025
+SBELLYROCKPCOAST,CVA_BASE_0490,Sebastes jordani,Shortbelly rockfish,California Current,McClure et al. 2023
+SCALL5ZMAB,CVA_BASE_0330,Placopecten magellanicus,Atlantic sea scallop,US Northeast,Hare et al. 2016
+SKJWATL,HMS2025_55,Katsuwonus pelamis,West Atlantic skipjack tuna,Atlantic HMS,Loughran et al. 2025
+SNOWCRABBS,CVA_BASE_0010,Chionoecetes opilio,Snow crab,Bering Sea,Spencer et al. 2019
+SNOWGROUPSATLC,CVA_BASE_0383,Hyporthodus niveatus,Snowy grouper,US Southeast,Craig et al. 2025
+SPANMACKSATLC,CVA_BASE_0413,Scomberomorus maculatus,Spanish mackerel,US Southeast,Craig et al. 2025
+STFLOUNNPCOAST,CVA_BASE_0473,Platichthys stellatus,Starry flounder,California Current,McClure et al. 2023
+STFLOUNSPCOAST,CVA_BASE_0473,Platichthys stellatus,Starry flounder,California Current,McClure et al. 2023
+SURFMATLC,CVA_BASE_0342,Spisula solidissima,Atlantic surfclam,US Northeast,Hare et al. 2016
+TANNERCRABBSAI,CVA_BASE_0009,Chionoecetes bairdi,Tanner crab,Bering Sea,Spencer et al. 2019
+TILEGM,CVA_BASE_0088,Lopholatilus chamaeleonticeps,Golden tilefish,Gulf of Mexico,Quinlan et al. 2023
+TILESATLC,CVA_BASE_0389,Lopholatilus chamaeleonticeps,Golden tilefish,US Southeast,Craig et al. 2025
+VSNAPGM,CVA_BASE_0113,Rhomboplites aurorubens,Vermilion snapper,Gulf of Mexico,Quinlan et al. 2023
+VSNAPSATLC,CVA_BASE_0410,Rhomboplites aurorubens,Vermilion snapper,US Southeast,Craig et al. 2025
+WHAKEGBGOM,CVA_BASE_0348,Urophycis tenuis,White hake,US Northeast,Hare et al. 2016
+WMARLINATL,HMS2025_57,Kajikia albida,White marlin,Atlantic HMS,Loughran et al. 2025
+WPOLLAI,CVA_BASE_0036,Theragra chalcogramma,Eastern Bering Sea pollock,Bering Sea,Spencer et al. 2019
+WPOLLEBS,CVA_BASE_0036,Theragra chalcogramma,Eastern Bering Sea pollock,Bering Sea,Spencer et al. 2019
+WPOLLWBS,CVA_BASE_0036,Theragra chalcogramma,Eastern Bering Sea pollock,Bering Sea,Spencer et al. 2019
+WROCKPCOAST,CVA_BASE_0486,Sebastes entomelas,Widow rockfish,California Current,McClure et al. 2023
+YEGROUPGM,CVA_BASE_0082,Hyporthodus flavolimbatus,Yellowedge grouper,Gulf of Mexico,Quinlan et al. 2023
+YELLGB,CVA_BASE_0310,Limanda ferruginea,Yellowtail flounder,US Northeast,Hare et al. 2016
+YELLSNEMATL,CVA_BASE_0310,Limanda ferruginea,Yellowtail flounder,US Northeast,Hare et al. 2016
+YSOLEBSAI,CVA_BASE_0018,Limanda aspera,Yellowfin sole,Bering Sea,Spencer et al. 2019
+YTROCKNPCOAST,CVA_BASE_0487,Sebastes flavidus,Yellowtail rockfish,California Current,McClure et al. 2023
+YTSNAPSATLCGM,CVA_BASE_0102,Ocyurus chrysurus,Yellowtail snapper,Gulf of Mexico,Quinlan et al. 2023
+ACADREDGOMGB,CVA_BASE_0341,Sebastes fasciatus,Acadian redfish,US Northeast,Hare et al. 2016
+AMPL5YZ,CVA_BASE_0301,Hippoglossoides platessoides,American plaice,US Northeast,Hare et al. 2016
+AUROCKPCOAST,CVA_BASE_0481,Sebastes aurora,Aurora rockfish,California Current,McClure et al. 2023
+GAGGM,CVA_BASE_0099,Mycteroperca microlepis,Gag grouper,Gulf of Mexico,Quinlan et al. 2023
+GRSNAPGM,CVA_BASE_0091,Lutjanus griseus,Gray snapper,Gulf of Mexico,Quinlan et al. 2023
+MACK5YCHATT,CVA_BASE_0337,Scomber scombrus,Atlantic mackerel,US Northeast,Hare et al. 2016
+SCUPNWATLC,CVA_BASE_0344,Stenotomus chrysops,Scup,US Northeast,Hare et al. 2016
+SFLOUNMATLC,CVA_BASE_0328,Paralichthys dentatus,Summer flounder,US Northeast,Hare et al. 2016
+SS_10190,CVA_BASE_0435,Citharichthys sordidus,Pacific sanddab,California Current,McClure et al. 2023
+TILEMATLC,CVA_BASE_0313,Lopholatilus chamaeleonticeps,Golden tilefish,US Northeast,Hare et al. 2016

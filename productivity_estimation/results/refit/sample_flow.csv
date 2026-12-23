@@ -1,0 +1,11 @@
+stage,nstocks,nobs
+raw_annual_rows,354,16923
+finite_consecutive_positive_biomass_production,354,16541
+original_eight_exclusions,346,15980
+historical_year_trimming,346,14172
+strong_SP_SR_stock_list,326,13122
+salmon_exclusion,326,13122
+at_least_20_production_observations,285,12560
+complete_SST_for_whole_stock,285,12560
+single_stock_NLS_converged,265,11802
+historical_large_K_stock_list,261,11665

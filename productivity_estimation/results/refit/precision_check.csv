@@ -1,0 +1,2 @@
+steps,objective_improvement,max_abs_projected_gradient,min_free_hessian_eigenvalue,max_abs_BetaT_change
+6,7.743983587715775e-7,8.555210741029162e-6,0.021271179502673127,1.1442031432479238e-4

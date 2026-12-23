@@ -1,0 +1,12 @@
+source_stock_id,stockid,assessid,common_name,species,area,assessment_version,catch_metric,mass_unit,source_review_status
+SS_10385,TILEMATLC,CVA_SS_10385_2009_StockSMART2079,Golden tilefish,Lopholatilus chamaeleonticeps,Mid-Atlantic Coast,2009 StockSMART assessment 2079,TL,metric_tonnes,same_run_observed_yield_source_difference_review
+SS_10164,MACK5YCHATT,CVA_SS_10164_2025_ASAP_Run8,Atlantic mackerel,Scomber scombrus,Gulf of Maine / Cape Hatteras,2025 ASAP Run8,TC,metric_tonnes,same_assessment_verified
+SS_10286,SCUPNWATLC,CVA_SS_10286_2025_ASAP_Run26,Scup,Stenotomus chrysops,Atlantic Coast,2025 ASAP Run26,TC,metric_tonnes,same_assessment_year_run_scope_review
+SS_10191,SFLOUNMATLC,CVA_SS_10191_2023_ASAP_F2023_NEWSET_ESS_V1,Summer flounder,Paralichthys dentatus,Mid-Atlantic Coast,2023 ASAP F2023_NEWSET_ESS_V1,TC,metric_tonnes,same_assessment_verified
+SS_10455,ACADREDGOMGB,CVA_SS_10455_2025_WHAM_Run5,Acadian redfish,Sebastes fasciatus,Gulf of Maine / Georges Bank,2025 WHAM Run5,TC,metric_tonnes,same_assessment_verified
+SS_10019,AMPL5YZ,CVA_SS_10019_2019_VPA_NEC_ONLY,American plaice,Hippoglossoides platessoides,Gulf of Maine / Georges Bank,2019 VPA NEC_ONLY,TC,metric_tonnes,same_input_DAT_report_discrepancy_review
+SS_10190,SS_10190,CVA_SS_10190_2013_SS_base,Pacific sanddab,Citharichthys sordidus,Pacific Coast,2013 Stock Synthesis base assessment,TC,metric_tonnes,retained_same_assessment_verified
+SS_10348,GAGGM,CVA_SS_10348_2022_SEDAR72_SRFS,Gag,Mycteroperca microlepis,Gulf of Mexico,SEDAR 72 September 2022 SRFS Run,TC,metric_tonnes,accepted_current_selection
+SS_10221,GRSNAPGM,CVA_SS_10221_2022_SEDAR75_base,Gray snapper,Lutjanus griseus,Gulf of Mexico,SEDAR 75 December 2022 base assessment,TL,metric_tonnes,same_assessment_estimated_TL_precision_review
+SS_11562,AWOLF5YZ,CVA_SS_11562_2022_SCALE_MT1,Atlantic wolffish,Anarhichas lupus,Gulf of Maine / Georges Bank,2022 SCALE WOLFFISH_2022_MT1,TC,metric_tonnes,retained_same_assessment_verified
+SS_10547,AUROCKPCOAST,NWFSC-AUROCKPCOAST-1916-2013-SISIMP2016,Aurora rockfish,Sebastes aurora,Pacific Coast,NWFSC-AUROCKPCOAST-1916-2013-SISIMP2016,TC,metric_tonnes,same_assessment_verified

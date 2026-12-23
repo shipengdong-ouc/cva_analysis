@@ -1,0 +1,2 @@
+stage1_code,stage2_code,objective,pdHess,max_abs_gradient,min_hessian_eigenvalue,mu_T,sd_T
+1,0,-20817.811036559004,TRUE,0.15935618973476787,0.021320113778192804,-0.043468852716149975,0.4658400572364151

@@ -1,0 +1,11 @@
+"stage","nstocks","nobs","stocks_removed_from_previous","rows_removed_from_previous"
+"raw_annual_rows",354,16923,NA,NA
+"finite_consecutive_positive_biomass_production",354,16541,0,382
+"original_eight_exclusions",346,15980,8,561
+"historical_year_trimming",346,14172,0,1808
+"strong_SP_SR_stock_list",326,13122,20,1050
+"salmon_exclusion",326,13122,0,0
+"at_least_20_production_observations",285,12560,41,562
+"complete_SST_for_whole_stock",285,12560,0,0
+"single_stock_NLS_converged",265,11802,20,758
+"historical_large_K_stock_list",261,11665,4,137

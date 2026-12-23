@@ -1,0 +1,2 @@
+"steps","objective","objective_improvement","max_abs_gradient","max_abs_projected_gradient","min_hessian_eigenvalue","min_free_hessian_eigenvalue","active_lower_bounds","active_upper_bounds","max_abs_BetaT_change","max_abs_fixed_parameter_change"
+6,-20817.8110373334,7.74398358771577e-07,8.55521074102916e-06,8.55521074102916e-06,0.0212711795026731,0.0212711795026731,0,0,0.000114420314324792,0.00232943912313388

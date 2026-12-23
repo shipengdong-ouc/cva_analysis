@@ -1,0 +1,262 @@
+stockid,assessid,ecoregion,species,area,is_new_candidate,mass_unit
+ACADRED2J3K,DFO-ACADRED2J3K-1960-2010-WATSON,Labrador Sea,Acadian redfish (Sebastes fasciatus),NAFO Division 2J3K,FALSE,input_mass_unit_tonnes_unverified
+ACADREDGOMGB,CVA_SS_10455_2025_WHAM_Run5,Northeast U.S. Continental Shelf,Acadian redfish (Sebastes fasciatus),Gulf of Maine / Georges Bank,TRUE,metric_tonnes
+ACADREDUT3,DFO-ACADREDUT3-1960-2010-WATSON,Scotian Shelf,Acadian redfish (Sebastes fasciatus),Unit 3,FALSE,input_mass_unit_tonnes_unverified
+ALBAMED,ICCAT-ALBAMED-1956-2011-CHING,Mediterranean Sea,Albacore tuna (Thunnus alalunga),Mediterranean Sea,FALSE,input_mass_unit_tonnes_unverified
+ALBANATL,ICCAT-ALBANATL-1930-2015-PONS,North Atlantic Ocean,Albacore tuna (Thunnus alalunga),Northern Atlantic,FALSE,input_mass_unit_tonnes_unverified
+ALBANPAC,ISC-ALBANPAC-1950-2012-PONS,North Pacific Ocean,Albacore tuna (Thunnus alalunga),North Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+ALBASATL,ICCAT-ALBASATL-1950-2015-PONS,South Atlantic Ocean,Albacore tuna (Thunnus alalunga),South Atlantic,FALSE,input_mass_unit_tonnes_unverified
+ALPLAICBSAI,AFSC-ALPLAICBSAI-1972-2010-STACHURA,East Bering Sea,Alaska plaice (Pleuronectes quadrituberculatus),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+AMPL23K,DFO-AMPL23K-1960-2012-WATSON,Labrador Sea,American plaice (Hippoglossoides platessoides),Labrador - NE Newfoundland,FALSE,input_mass_unit_tonnes_unverified
+AMPL5YZ,CVA_SS_10019_2019_VPA_NEC_ONLY,Northeast U.S. Continental Shelf,American plaice (Hippoglossoides platessoides),Gulf of Maine / Georges Bank,TRUE,metric_tonnes
+ANCHMEDGSA6,STECF-ANCHMEDGSA6-2002-2009-OSIO,Mediterranean Sea,Anchovy (Engraulis encrasicolus),Northern Spain,FALSE,input_mass_unit_tonnes_unverified
+ANCHMEDGSA7,IFREMER-ANCHMEDGSA7-1993-2012-BANOBI,Mediterranean Sea,Anchovy (Engraulis encrasicolus),Gulf of Lions,FALSE,input_mass_unit_tonnes_unverified
+ANCHOBAYB,WGMHSA-ANCHOBAYB-1986-2007-JENNINGS,Bay of Biscay,Anchovy (Engraulis encrasicolus),Bay of Biscay,FALSE,input_mass_unit_tonnes_unverified
+ANCHOSA,MARAM-ANCHOSA-1984-2011-deMoor,Agulhas Current,Anchovy (Engraulis encrasicolus),South Africa,FALSE,input_mass_unit_tonnes_unverified
+APOLLPJPN,FAJ-APOLLPJPN-1975-2014-KUROTA,Kuroshio Current,Walleye pollock (Theragra chalcogramma),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+ARFLOUNDBSAI,AFSC-ARFLOUNDBSAI-1970-2010-STACHURA,East Bering Sea,Arrowtooth flounder (Reinhardtius stomias),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+ARFLOUNDGA,AFSC-ARFLOUNDGA-1958-2010-STACHURA,Gulf of Alaska,Arrowtooth flounder (Atheresthes stomias),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+ARFLOUNDPCOAST,NWFSC-ARFLOUNDPCOAST-1916-2007-BRANCH,California Current,Arrowtooth flounder (Reinhardtius stomias),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+ARGANCHONARG,INIDEP-ARGANCHONARG-1989-2007-Parma,Patagonian Shelf,Argentine anchoita (Engraulis anchoita),Northern Argentina,FALSE,input_mass_unit_tonnes_unverified
+ARGANCHOSARG,INIDEP-ARGANCHOSARG-1992-2007-Parma,Patagonian Shelf,Argentine anchoita (Engraulis anchoita),Southern Argentina,FALSE,input_mass_unit_tonnes_unverified
+ARGHAKENARG,INIDEP-ARGHAKENARG-1986-2011-CHING,Patagonian Shelf,Argentine hake (Merluccius hubbsi),Northern Argentina,FALSE,input_mass_unit_tonnes_unverified
+ATKABSAI,AFSC-ATKABSAI-1976-2011-STACHURA,East Bering Sea,Atka mackerel (Pleurogrammus monopterygius),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+AUROCKPCOAST,NWFSC-AUROCKPCOAST-1916-2013-SISIMP2016,n.a.,Aurora rockfish (Sebastes aurora),Pacific Coast,TRUE,metric_tonnes
+AUSSALMONNZ,NIWA-AUSSALMONNZ-1929-2013-FU,South Pacific Ocean,Australian salmon (Arripis trutta),New Zealand,FALSE,input_mass_unit_tonnes_unverified
+BIGEYECWPAC,SPC-BIGEYECWPAC-1952-2012-PONS,North Pacific Ocean,Bigeye tuna (Thunnus obesus),Central Western Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+BKINGCRABSMI,AFSC-BKINGCRABSMI-1960-2008-JENSEN,East Bering Sea,Blue king crab (Paralithodes platypus),Saint Matthews Island,FALSE,input_mass_unit_tonnes_unverified
+BLUEFISHATLC,NEFSC-BLUEFISHATLC-1981-2007-SHEPHERD,Southeast U.S. Continental Shelf,Bluefish (Pomatomus saltatrix),Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+BLUEROCKCAL,NWFSC-BLUEROCKCAL-1916-2007-BRANCH,California Current,Blue rockfish (Sebastes mystinus),California,FALSE,input_mass_unit_tonnes_unverified
+BMACKECS,FAJ-BMACKECS-1992-2014-KUROTA,East China Sea,Blue mackerel (Scomber australasicus),East China Sea,FALSE,input_mass_unit_tonnes_unverified
+BMACKPJPN,FAJ-BMACKPJPN-1982-2014-KUROTA,North Pacific Ocean,Blue mackerel (Scomber australasicus),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+BMARLINATL,ICCAT-BMARLINATL-1956-2010-CHING,North Atlantic Ocean,Blue marlin (Makaira nigricans),Atlantic Ocean,FALSE,input_mass_unit_tonnes_unverified
+BMARLINIO,IOTC-BMARLINIO-1950-2014-PONS,Indian Ocean,Indo-Pacific blue marlin (Makaira mazara),Indian Ocean,FALSE,input_mass_unit_tonnes_unverified
+BOCACCBCW,DFO-PAC-BOCACCBCW-1935-2012-CHING,Gulf of Alaska,Bocaccio (Sebastes paucispinis),British Columbia Waters,FALSE,input_mass_unit_tonnes_unverified
+BOCACCSPCOAST,PFMC-BOCACCSPCOAST-1930-2009-CHING,California Current,Bocaccio (Sebastes paucispinis),Southern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+BSBASSMATLC,NEFSC-BSBASSMATLC-1968-2007-SHEPHERD,Northeast U.S. Continental Shelf,Black sea bass (Centropristis striata),Mid-Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+BSBASSSATL,SEFSC-BSBASSSATL-1950-2010-HIVELY,Southeast U.S. Continental Shelf,Black sea bass (Centropristis striata),South Atlantic,FALSE,input_mass_unit_tonnes_unverified
+BWHITNEA,WGNPBW-BWHITNEA-1980-2012-CHING,Norwegian Sea,Blue whiting (Micromesistius poutassou),Northeast Atlantic,FALSE,input_mass_unit_tonnes_unverified
+CABEZORECOAST,NWFSC-CABEZORECOAST-1973-2009-STACHURA,California Current,Cabezon (Scorpaenichthys marmoratus),Oregon Coast,FALSE,input_mass_unit_tonnes_unverified
+CABEZSCAL,PFMC-CABEZSCAL-1930-2009-CHING,California Current,Cabezon (Scorpaenichthys marmoratus),Southern California,FALSE,input_mass_unit_tonnes_unverified
+CALSCORPSCAL,SWFSC-CALSCORPSCAL-1990-2005-STANTON,California Current,California scorpionfish (Scorpaena guttata),Southern California,FALSE,input_mass_unit_tonnes_unverified
+CAPENOR,AFWG-CAPENOR-1965-2007-MINTO,Barents Sea,Capelin (Mallotus villosus),Barents Sea,FALSE,input_mass_unit_tonnes_unverified
+CHAKESA,MARAM-CHAKESA-1917-2015-Rademeyer,Benguela Current,Shallow-water cape hake (Merluccius capensis),South Africa,FALSE,input_mass_unit_tonnes_unverified
+CHERRCHVX,IFOP-CHERRCHVX-1960-2012-CHING,Humboldt Current,Chilean herring (Clupea bentincki),Chilean EEZ and offshore region V-X,FALSE,input_mass_unit_tonnes_unverified
+CHILISPCOAST,NWFSC-CHILISPCOAST-1892-2007-BRANCH,California Current,Chilipepper rockfish (Sebastes goodei),Southern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+CHSQUIDSA,MARAM-CHSQUIDSA-1971-2013-GLAZER,Benguela Current,Cape Hope squid (Loligo reynaudii),South Africa,FALSE,input_mass_unit_tonnes_unverified
+CHTRACCH,IFOP-CHTRACCH-1950-2010-RICARD,Humboldt Current,Chilean jack mackerel (Trachurus murphyi),Chilean EEZ and offshore,FALSE,input_mass_unit_tonnes_unverified
+CMACKPJPN,FAJ-CMACKPJPN-1970-2009-ONO,Kuroshio Current,Chub mackerel (Scomber japonicus),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+CMACKTSST,FAJ-CMACKTSST-1973-2014-KUROTA,East China Sea,Chub mackerel (Scomber japonicus),Tsushima Strait,FALSE,input_mass_unit_tonnes_unverified
+COD3M,NAFO-SC-COD3M-1960-2012-CHING,Labrador - Newfoundland,Atlantic cod (Gadus morhua),Flemish Cap,FALSE,input_mass_unit_tonnes_unverified
+COD3NO,NAFO-SC-COD3NO-1953-2011-CHING,Labrador - Newfoundland,Atlantic cod (Gadus morhua),Southern Grand Banks,FALSE,input_mass_unit_tonnes_unverified
+COD3Pn4RS,DFO-COD3Pn4RS-1964-2015-WATSON,Labrador - Newfoundland,Atlantic cod (Gadus morhua),Northern Gulf of St. Lawrence,FALSE,input_mass_unit_tonnes_unverified
+COD4TVn,DFO-COD4TVn-1965-2015-WATSON,Scotian Shelf,Atlantic cod (Gadus morhua),Southern Gulf of St. Lawrence,FALSE,input_mass_unit_tonnes_unverified
+COD5Zjm,DFO-COD5Zjm-1978-2010-WATSON,Northeast U.S. Continental Shelf,Atlantic cod (Gadus morhua),Georges Bank,FALSE,input_mass_unit_tonnes_unverified
+CODBA2532,WGBFAS-CODBA2532-1966-2012-CHING,Baltic Sea,Atlantic cod (Gadus morhua),Eastern Baltic,FALSE,input_mass_unit_tonnes_unverified
+CODFAPL,NWWG-CODFAPL-1959-2012-CHING,Faroe Plateau,Atlantic cod (Gadus morhua),Faroe Plateau,FALSE,input_mass_unit_tonnes_unverified
+CODICE,NWWG-CODICE-1952-2012-CHING,Iceland Shelf and Sea,Atlantic cod (Gadus morhua),Iceland Grounds,FALSE,input_mass_unit_tonnes_unverified
+CODIS,WGBFAS-CODIS-1968-2010-NEUBAUER,Celtic-Biscay Shelf,Atlantic cod (Gadus morhua),Irish Sea,FALSE,input_mass_unit_tonnes_unverified
+CODNEAR,AFWG-CODNEAR-1946-2011-CHING,Barents Sea,Atlantic cod (Gadus morhua),North-East Arctic,FALSE,input_mass_unit_tonnes_unverified
+CODVIIek,WGBFAS-CODVIIek-1971-2012-CHING,Celtic-Biscay Shelf,Atlantic cod (Gadus morhua),Celtic Sea,FALSE,input_mass_unit_tonnes_unverified
+CODVIa,WGCSE-CODVIa-1981-2012-CHING,Celtic-Biscay Shelf,Atlantic cod (Gadus morhua),West of Scotland,FALSE,input_mass_unit_tonnes_unverified
+CROCKPCOAST,NWFSC-CROCKPCOAST-1916-2011-STACHURA,California Current,Canary rockfish (Sebastes pinniger),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+CROCKWCVANISOGQCI,DFO-CROCKWCVANISOGQCI-1945-2009-STANTON,Gulf of Alaska,Canary rockfish (Sebastes pinniger),West Coast of Vancouver Island and Straight of Georgia and Queen Charlotte Islands,FALSE,input_mass_unit_tonnes_unverified
+CTRACSA,MARAM-CTRACSA-1949-2013-Furman,Agulhas Current,Cape horse mackerel (Trachurus capensis),South Africa South coast,FALSE,input_mass_unit_tonnes_unverified
+DEEPFLATHEADSE,CSIRO-DEEPFLATHEADSE-1978-2007-FULTON,South West Australian Shelf,Deepwater flathead (Platycephalus conatus),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+DKROCKPCOAST,NWFSC-DKROCKPCOAST-1928-2011-STACHURA,California Current,Darkblotched rockfish (Sebastes crameri),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+DSOLEGA,AFSC-DSOLEGA-1978-2009-STACHURA,Gulf of Alaska,Dover sole (Microstomus pacificus),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+DSOLEPCOAST,SWFSC-DSOLEPCOAST-1910-2011-STACHURA,California Current,Dover sole (Microstomus pacificus),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+DUSROCKGA,AFSC-DUSROCKGA-1973-2010-STACHURA,Gulf of Alaska,Dusky rockfish (Sebastes variabilis),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+ESOLEHS,DFO-PAC-ESOLEHS-1944-2001-COLLIE,Gulf of Alaska,English sole (Parophrys vetulus),Hecate Strait,FALSE,input_mass_unit_tonnes_unverified
+ESOLEPCOAST,NWFSC-ESOLEPCOAST-1876-2007-BRANCH,California Current,English sole (Parophrys vetulus),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+FLSOLEBSAI,AFSC-FLSOLEBSAI-1974-2010-STACHURA,East Bering Sea,Flathead sole (Hippoglossoides elassodon),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+FLSOLEGA,AFSC-FLSOLEGA-1978-2010-STACHURA,Gulf of Alaska,Flathead sole (Hippoglossoides elassodon),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+FMEG8c9a,WGHMM-FMEG8c9a-1986-2010-NEUBAUER,Iberian Coastal,Fourspotted megrim (Lepidorhombus boscii),VIIIc-IXa,FALSE,input_mass_unit_tonnes_unverified
+GAGGM,CVA_SS_10348_2022_SEDAR72_SRFS,Gulf of Mexico,Gag (Mycteroperca microlepis),Gulf of Mexico,TRUE,metric_tonnes
+GAGSATLC,SEFSC-GAGSATLC-1962-2005-JENSEN,Southeast U.S. Continental Shelf,Gag (Mycteroperca microlepis),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+GEMFISHSE,CSIRO-GEMFISHSE-1966-2007-FULTON,South West Australian Shelf,common gemfish (Rexea solandri),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+GHAL23KLMNO,NAFO-SC-GHAL23KLMNO-1960-2010-WATSON,n.a.,Greenland halibut (Reinhardtius hippoglossoides),Labrador Shelf - Grand Banks,FALSE,input_mass_unit_tonnes_unverified
+GHALNEAR,AFWG-GHALNEAR-1960-2010-NEUBAUER,Barents Sea,Greenland halibut (Reinhardtius hippoglossoides),North-East Arctic,FALSE,input_mass_unit_tonnes_unverified
+GOPHERSPCOAST,SWFSC-GOPHERSPCOAST-1965-2005-STANTON,California Current,Gopher rockfish (Sebastes carnatus),Southern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+GRAMBERGM,SEFSC-GRAMBERGM-1986-2004-JENSEN,Gulf of Mexico,Greater amberjack (Seriola dumerili),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+GRAMBERSATLC,SEFSC-GRAMBERSATLC-1946-2006-JENSEN,Southeast U.S. Continental Shelf,Greater amberjack (Seriola dumerili),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+GRNSTROCKPCOAST,PFMC-GRNSTROCKPCOAST-1916-2009-STANTON,California Current,Greenstriped rockfish (Sebastes elongatus),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+GRSNAPGM,CVA_SS_10221_2022_SEDAR75_base,Gulf of Mexico,Gray snapper (Lutjanus griseus),Gulf of Mexico,TRUE,metric_tonnes
+GTRIGGM,SEFSC-GTRIGGM-1962-2010-HIVELY,Gulf of Mexico,Gray triggerfish (Balistes capriscus),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+HAD4X5Y,DFO-HAD4X5Y-1970-2014-WATSON,Northeast U.S. Continental Shelf,Haddock (Melanogrammus aeglefinus),"Western Scotian Shelf, Bay of Fundy and Gulf of Maine",FALSE,input_mass_unit_tonnes_unverified
+HADFAPL,NWWG-HADFAPL-1955-2012-CHING,Faroe Plateau,Haddock (Melanogrammus aeglefinus),Faroe Plateau,FALSE,input_mass_unit_tonnes_unverified
+HADICE,NWWG-HADICE-1977-2012-CHING,Iceland Shelf and Sea,Haddock (Melanogrammus aeglefinus),Iceland Grounds,FALSE,input_mass_unit_tonnes_unverified
+HADIS,WGNSDS-HADIS-1972-2012-CHING,Celtic-Biscay Shelf,Haddock (Melanogrammus aeglefinus),Irish Sea,FALSE,input_mass_unit_tonnes_unverified
+HADNEAR,AFWG-HADNEAR-1947-2012-CHING,Barents Sea,Haddock (Melanogrammus aeglefinus),North-East Arctic,FALSE,input_mass_unit_tonnes_unverified
+HADROCK,WGNSSK-HADROCK-1990-2012-CHING,North Atlantic Ocean,Haddock (Melanogrammus aeglefinus),Rockall Bank,FALSE,input_mass_unit_tonnes_unverified
+HADVIIb-k,WGSSDS-HADVIIb-k-1987-2012-CHING,Celtic-Biscay Shelf,Haddock (Melanogrammus aeglefinus),ICES VIIb-k,FALSE,input_mass_unit_tonnes_unverified
+HAKENRTN,WGHMM-HAKENRTN-1961-2011-CHING,Celtic-Biscay Shelf,Hake (Merluccius merluccius),IIIa-IV-VI-VII-VIIIabd,FALSE,input_mass_unit_tonnes_unverified
+HAKESOTH,WGHMM-HAKESOTH-1972-2011-CHING,Iberian Coastal,Hake (Merluccius merluccius),VIIIc-IXa,FALSE,input_mass_unit_tonnes_unverified
+HERR2224IIIa,HAWG-HERR2224IIIa-1991-2011-NEUBAUER,North Sea,Herring (Clupea harengus),22-24-IIIa,FALSE,input_mass_unit_tonnes_unverified
+HERR4RSP,DFO-QUE-HERR4RSP-1963-2004-PREFONTAINE,Labrador - Newfoundland,Herring (Clupea harengus),NAFO division 4R,FALSE,input_mass_unit_tonnes_unverified
+HERR4VWX,DFO-HERR4VWX-1963-2012-WATSON,Scotian Shelf,Herring (Clupea harengus),Scotian Shelf and Bay of Fundy,FALSE,input_mass_unit_tonnes_unverified
+HERRCC,DFO-HERRCC-1951-2015-WATSON,Gulf of Alaska,Pacific herring (Clupea pallasii),Central Coast,FALSE,input_mass_unit_tonnes_unverified
+HERRIsum,NWWG-HERRIsum-1984-2011-NEUBAUER,Iceland Shelf and Sea,Herring (Clupea harengus),Iceland Grounds,FALSE,input_mass_unit_tonnes_unverified
+HERRNIRS,HAWG-HERRNIRS-1960-2010-NEUBAUER,Celtic-Biscay Shelf,Herring (Clupea harengus),Irish Sea,FALSE,input_mass_unit_tonnes_unverified
+HERRNORSS,WGWIDE-HERRNORSS-1988-2014-HIVELY,Greenland Sea,Herring (Clupea harengus),IIab-Vab-XIVa,FALSE,input_mass_unit_tonnes_unverified
+HERRNWATLC,NEFSC-HERRNWATLC-1964-2011-HIVELY,Northeast U.S. Continental Shelf,Herring (Clupea harengus),Northwestern Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+HERRRIGA,WGBFAS-HERRRIGA-1976-2011-NEUBAUER,Baltic Sea,Herring (Clupea harengus),Gulf of Riga East of Gotland,FALSE,input_mass_unit_tonnes_unverified
+HERRSIRS,HAWG-HERRSIRS-1957-2010-NEUBAUER,Celtic-Biscay Shelf,Herring (Clupea harengus),ICES VIIa-g-h-j,FALSE,input_mass_unit_tonnes_unverified
+HERRTOG,ADFG-HERRTOG-1990-2010-HIVELY,East Bering Sea,Pacific herring (Clupea pallasii),Togiak District,FALSE,input_mass_unit_tonnes_unverified
+HERRVIaVIIbc,HAWG-HERRVIaVIIbc-1956-2010-NEUBAUER,Celtic-Biscay Shelf,Herring (Clupea harengus),"VIa, VIIb and VIIc",FALSE,input_mass_unit_tonnes_unverified
+HERRWCVANI,DFO-HERRWCVANI-1951-2015-WATSON,Gulf of Alaska,Pacific herring (Clupea pallasii),West Coast of Vancouver Island,FALSE,input_mass_unit_tonnes_unverified
+JANCHOPJPN,FAJ-JANCHOPJPN-1978-2014-KUROTA,Kuroshio Current,Japanese anchovy (Engraulis japonicus),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+JANCHOSETO,FAJ-JANCHOSETO-1955-2014-KUROTA,Kuroshio Current,Japanese anchovy (Engraulis japonicus),Inland Sea of Japan,FALSE,input_mass_unit_tonnes_unverified
+JANCHOTSST,FAJ-JANCHOTSST-1977-2014-KUROTA,East China Sea,Japanese anchovy (Engraulis japonicus),Tsushima Strait,FALSE,input_mass_unit_tonnes_unverified
+JMACKPJPN,FAJ-JMACKPJPN-1982-2009-ONO,Kuroshio Current,Japanese jack mackerel (Trachurus japonicus),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+JMACKTSST,FAJ-JMACKTSST-1973-2010-ONO,East China Sea,Japanese jack mackerel (Trachurus japonicus),Tsushima Strait,FALSE,input_mass_unit_tonnes_unverified
+KELPGREENLINGORECOAST,NWFSC-KELPGREENLINGORECOAST-1979-2005-STANTON,California Current,Kelp greenling (Hexagrammos decagrammus),Oregon Coast,FALSE,input_mass_unit_tonnes_unverified
+LINGCODNPCOAST,NWFSC-LINGCODNPCOAST-1928-2009-STACHURA,California Current,Lingcod (Ophiodon elongatus),Northern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+LINGCODSPCOAST,NWFSC-LINGCODSPCOAST-1928-2009-STACHURA,California Current,Lingcod (Ophiodon elongatus),Southern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+LISQUIDATLC,SEFSC-LISQUIDATLC-1963-2009-HIVELY,Northeast U.S. Continental Shelf,Longfin inshore squid (Loligo pealeii),Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+LSTHORNHPCOAST,NWFSC-LSTHORNHPCOAST-1964-2012-HIVELY,California Current,Longspine thornyhead (Sebastolobus altivelis),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+MACK5YCHATT,CVA_SS_10164_2025_ASAP_Run8,Northeast U.S. Continental Shelf,Atlantic mackerel (Scomber scombrus),Gulf of Maine / Cape Hatteras,TRUE,metric_tonnes
+MACKNEICES,WGMHSA-MACKNEICES-1972-2007-JENNINGS,Iceland Shelf and Sea,Mackerel (Scomber scombrus),IIa-IIIabd-IV-Vb-VI-VII-VIIIabcde-XII-XIV-Ixa,FALSE,input_mass_unit_tonnes_unverified
+MACKNWATLSA3-4,DFO-MACKNWATLSA3-4-1968-2014-WATSON,Labrador - Newfoundland,Mackerel (Scomber scombrus),Northwest Atlantic (NAFO Subareas 3 and 4),FALSE,input_mass_unit_tonnes_unverified
+MEG8c9a,WGHMM-MEG8c9a-1985-2010-NEUBAUER,Iberian Coastal,Megrim (Lepidorhombus whiffiagonis),VIIIc-IXa,FALSE,input_mass_unit_tonnes_unverified
+MENATGM,SEFSC-MENATGM-1948-2011-HIVELY,Gulf of Mexico,Gulf menhaden (Brevoortia patronus),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+MENATLAN,NMFS-MENATLAN-1940-2005-STANTON,Northeast U.S. Continental Shelf,Atlantic menhaden (Brevoortia tyrannus),Atlantic,FALSE,input_mass_unit_tonnes_unverified
+MONKGOMNGB,NEFSC-MONKGOMNGB-1980-2009-HIVELY,Northeast U.S. Continental Shelf,Monkfish (Lophius americanus),Gulf of Maine / Northern Georges Bank,FALSE,input_mass_unit_tonnes_unverified
+MONKSGBMATL,NEFSC-MONKSGBMATL-1980-2009-HIVELY,Northeast U.S. Continental Shelf,Monkfish (Lophius americanus),Southern Georges Bank / Mid-Atlantic,FALSE,input_mass_unit_tonnes_unverified
+MUTSNAPSATLCGM,SEFSC-MUTSNAPSATLCGM-1981-2006-JENSEN,Gulf of Mexico,Mutton snapper (Lutjanus analis),Southern Atlantic coast and Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+NROCKBSAI,AFSC-NROCKBSAI-1974-2011-STACHURA,East Bering Sea,Northern rockfish (Sebastes polyspinis),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+NROCKGA,AFSC-NROCKGA-1959-2010-STACHURA,Gulf of Alaska,Northern rockfish (Sebastes polyspinis),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+NRSOLEEBSAI,AFSC-NRSOLEEBSAI-1975-2012-HIVELY,East Bering Sea,Northern rock sole (Lepidopsetta polyxystra),Eastern Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+NZLINGESE,CSIRO-NZLINGESE-1968-2007-FULTON,Southeast Australian Shelf,New Zealand ling (Genypterus blacodes),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+NZLINGLIN6b,NZMFishMIDDEPTHSWG-NZLINGLIN6b-1980-2006-JENSEN,New Zealand Shelf,New Zealand ling (Genypterus blacodes),New Zealand Areas LIN 6b,FALSE,input_mass_unit_tonnes_unverified
+NZLINGLIN72,NZMFishMIDDEPTHSWG-NZLINGLIN72-1968-2010-FU,New Zealand Shelf,New Zealand ling (Genypterus blacodes),New Zealand Areas LIN 72,FALSE,input_mass_unit_tonnes_unverified
+NZLINGLIN7WC,NZMFishMIDDEPTHSWG-NZLINGLIN7WC-1968-2012-FU,New Zealand Shelf,New Zealand ling (Genypterus blacodes),New Zealand Areas LIN 7WC-WCSI,FALSE,input_mass_unit_tonnes_unverified
+OFLOUNECS,FAJ-OFLOUNECS-1986-2010-ONO,East China Sea,Olive flounder (Paralichthys olivaceus),East China Sea,FALSE,input_mass_unit_tonnes_unverified
+PACBTUNA,ISC-PACBTUNA-1952-2012-PONS,South Pacific Ocean,Pacific bluefin tuna (Thunnus orientalis),Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+PANCHPERUNC,IMARPE-PANCHPERUNC-1959-2008-HIVELY,Humboldt Current,Peruvian anchoveta (Engraulis ringens),North-Central Peruvian coast,FALSE,input_mass_unit_tonnes_unverified
+PANDALGOM,ASMFC-PANDALGOM-1960-2009-IDOINE,Northeast U.S. Continental Shelf,Northern shrimp (Pandalus borealis),Gulf of Maine,FALSE,input_mass_unit_tonnes_unverified
+PATGRENADIERCH,IFOP-PATGRENADIERCH-1977-2012-CHING,Humboldt Current,Patagonian grenadier (Macruronus magellanicus),Chilean EEZ and offshore,FALSE,input_mass_unit_tonnes_unverified
+PATGRENADIERSARG,INIDEP-PATGRENADIERSARG-1983-2006-Parma,Patagonian Shelf,Patagonian grenadier (Macruronus magellanicus),Southern Argentina,FALSE,input_mass_unit_tonnes_unverified
+PAUAPAU5B,NZMFishSHELLFISHWG-PAUAPAU5B-1965-2013-FU,New Zealand Shelf,Blackfoot abalone (Haliotis iris),New Zealand Area PAU 5B (Stewart Island),FALSE,input_mass_unit_tonnes_unverified
+PAUAPAU5D,NZMFishSHELLFISHWG-PAUAPAU5D-1965-2012-FU,New Zealand Shelf,Blackfoot abalone (Haliotis iris),New Zealand Area PAU 5D (Otago),FALSE,input_mass_unit_tonnes_unverified
+PCODGA,AFSC-PCODGA-1977-2014-HIVELY,Gulf of Alaska,Pacific cod (Gadus macrocephalus),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+PCODWCVANI,DFO-PAC-PCODWCVANI-1956-2002-COLLIE,Gulf of Alaska,Pacific cod (Gadus macrocephalus),West Coast of Vancouver Island,FALSE,input_mass_unit_tonnes_unverified
+PERCHEBSAI,AFSC-PERCHEBSAI-1960-2011-STACHURA,East Bering Sea,Pacific ocean perch (Sebastes alutus),Eastern Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+PERCHWCVANI,DFO-PERCHWCVANI-1939-2013-WATSON,Gulf of Alaska,Pacific ocean perch (Sebastes alutus),West Coast of Vancouver Island,FALSE,input_mass_unit_tonnes_unverified
+PHAKEPCOAST,PFMC-PHAKEPCOAST-1966-2016-WATSON,California Current,Pacific hake (Merluccius productus),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+PILCHPJPN,FAJ-PILCHPJPN-1976-2009-ONO,Kuroshio Current,Japanese pilchard (Sardinops melanostictus),Pacific Coast of Japan,FALSE,input_mass_unit_tonnes_unverified
+PILCHTSST,FAJ-PILCHTSST-1960-2010-ONO,East China Sea,Japanese pilchard (Sardinops melanostictus),Tsushima Strait,FALSE,input_mass_unit_tonnes_unverified
+PLAIC7d,WGNSSK-PLAIC7d-1979-2010-NEUBAUER,Celtic-Biscay Shelf,European Plaice (Pleuronectes platessa),Eastern English Channel,FALSE,input_mass_unit_tonnes_unverified
+PLAICCELT,WGSSDS-PLAICCELT-1992-2010-NEUBAUER,Celtic-Biscay Shelf,European Plaice (Pleuronectes platessa),Celtic Sea,FALSE,input_mass_unit_tonnes_unverified
+PLAICECHW,WGSSDS-PLAICECHW-1979-2010-NEUBAUER,Celtic-Biscay Shelf,European Plaice (Pleuronectes platessa),Western English Channel,FALSE,input_mass_unit_tonnes_unverified
+PLAICIS,WGNSDS-PLAICIS-1992-2010-NEUBAUER,Celtic-Biscay Shelf,European Plaice (Pleuronectes platessa),Irish Sea,FALSE,input_mass_unit_tonnes_unverified
+PLAICNS,WGNSSK-PLAICNS-1956-2010-NEUBAUER,North Sea,European Plaice (Pleuronectes platessa),North Sea,FALSE,input_mass_unit_tonnes_unverified
+POLL5YZ,NEFSC-POLL5YZ-1960-2009-CHING,Northeast U.S. Continental Shelf,Pollock (Pollachius virens),Gulf of Maine / Georges Bank,FALSE,input_mass_unit_tonnes_unverified
+POLLFAPL,NWWG-POLLFAPL-1958-2012-CHING,Faroe Plateau,Pollock (Pollachius virens),Faroe Plateau,FALSE,input_mass_unit_tonnes_unverified
+POLLIEG,NWWG-POLLIEG-1977-2012-CHING,Iceland Shelf and Sea,Pollock (Pollachius virens),Iceland Grounds,FALSE,input_mass_unit_tonnes_unverified
+POLLNEAR,AFWG-POLLNEAR-1957-2012-CHING,Barents Sea,Pollock (Pollachius virens),North-East Arctic,FALSE,input_mass_unit_tonnes_unverified
+POLLNS-VI-IIIa,WGNSSK-POLLNS-VI-IIIa-1964-2012-CHING,North Sea,Pollock (Pollachius virens),"IIIa, VI and North Sea",FALSE,input_mass_unit_tonnes_unverified
+POPERCHPCOAST,NWFSC-POPERCHPCOAST-1940-2011-STACHURA,California Current,Pacific ocean perch (Sebastes alutus),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+PSOLEPCOAST,PFMC-PSOLEPCOAST-1930-2011-CHING,California Current,Petrale sole (Eopsetta jordani),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+PTOOTHFISHCH,IFOP-PTOOTHFISHCH-1989-2011-CHING,Humboldt Current,Patagonian toothfish (Dissostichus eleginoides),Chilean EEZ and offshore,FALSE,input_mass_unit_tonnes_unverified
+PTOOTHFISHMI,CSIRO-PTOOTHFISHMI-1975-2010-FAY,South Pacific Ocean,Patagonian toothfish (Dissostichus eleginoides),Macquarie Island,FALSE,input_mass_unit_tonnes_unverified
+QUAHATLC,NEFSC-QUAHATLC-1978-2008-CHUTE,Northeast U.S. Continental Shelf,Ocean quahog (Arctica islandica),Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+RBRMSETOW,FAJ-RBRMSETOW-1977-2010-ONO,Kuroshio Current,Red seabream (Pagrus major),Inland Sea of Japan (West),FALSE,input_mass_unit_tonnes_unverified
+RDSHRMPMEDGSA1,STECF-RDSHRMPMEDGSA1-2002-2014-OSIO,Mediterranean Sea,Red shrimp (Aristeus antennatus),Northern Alboran Sea,FALSE,input_mass_unit_tonnes_unverified
+REDDEEPI-II,AFWG-REDDEEPI-II-1985-2006-MINTO,Barents Sea,Deepwater redfish (Sebastes mentella),North-East Arctic,FALSE,input_mass_unit_tonnes_unverified
+REDFISHSPP3LN,NAFO-SC-REDFISHSPP3LN-1959-2013-WATSON,Labrador - Newfoundland,Sebastes species (Sebastes spp),N and SW Grand Banks,FALSE,input_mass_unit_tonnes_unverified
+REDFISHSPP3M,NAFO-SC-REDFISHSPP3M-1988-2014-WATSON,Labrador - Newfoundland,Sebastes species (Sebastes spp),Flemish Cap,FALSE,input_mass_unit_tonnes_unverified
+REYEROCKGA,AFSC-REYEROCKGA-1974-2010-STACHURA,Gulf of Alaska,Rougheye rockfish (Sebastes aleutianus),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+RGROUPGM,SEFSC-RGROUPGM-1986-2005-JENSEN,Gulf of Mexico,Red grouper (Epinephelus morio),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+RGROUPSATL,SEFSC-RGROUPSATL-1976-2009-HIVELY,Southeast U.S. Continental Shelf,Red grouper (Epinephelus morio),South Atlantic,FALSE,input_mass_unit_tonnes_unverified
+RHERRTSST,FAJ-RHERRTSST-1975-2014-KUROTA,Sea of Japan,Round herring (Etrumeus teres),Tsushima Strait,FALSE,input_mass_unit_tonnes_unverified
+RKCRABBB,AFSC-RKCRABBB-1960-2008-JENSEN,East Bering Sea,Red king crab (Paralithodes camtschaticus),Bristol Bay,FALSE,input_mass_unit_tonnes_unverified
+RKCRABPI,AFSC-RKCRABPI-1981-2009-JENSEN,East Bering Sea,Red king crab (Paralithodes camtschaticus),Pribilof Islands,FALSE,input_mass_unit_tonnes_unverified
+RPORGYSATLC,SEFSC-RPORGYSATLC-1972-2012-HIVELY,Southeast U.S. Continental Shelf,Common seabream (Pagrus pagrus),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA1,NZMFishLOBSTERWG-RROCKLOBSTERCRA1-1945-2001-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA1,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA2,NZMFishLOBSTERWG-RROCKLOBSTERCRA2-1945-2001-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA2,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA3,NZMFishLOBSTERWG-RROCKLOBSTERCRA3-1945-2007-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA3,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA4,NZMFishLOBSTERWG-RROCKLOBSTERCRA4-1945-2005-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA4,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA5,NZMFishLOBSTERWG-RROCKLOBSTERCRA5-1945-2002-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA5,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA7,NZMFishLOBSTERWG-RROCKLOBSTERCRA7-1976-2005-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA7,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERCRA8,NZMFishLOBSTERWG-RROCKLOBSTERCRA8-1976-2005-JENSEN,New Zealand Shelf,Red rock lobster (Jasus edwardsii),New Zealand Area CRA8,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERSAUSNZ,SARDI-RROCKLOBSTERSAUSNZ-1966-2010-BANOBI,South West Australian Shelf,Red rock lobster (Jasus edwardsii),South Australia Northern Zone,FALSE,input_mass_unit_tonnes_unverified
+RROCKLOBSTERSAUSSZ,SARDI-RROCKLOBSTERSAUSSZ-1965-2010-BANOBI,Southeast Australian Shelf,Red rock lobster (Jasus edwardsii),South Australia Southern Zone,FALSE,input_mass_unit_tonnes_unverified
+RSNAPSATLC,SEFSC-RSNAPSATLC-1954-2010-HIVELY,Southeast U.S. Continental Shelf,Red snapper (Lutjanus campechanus),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+RSOLEHSTR,DFO-PAC-RSOLEHSTR-1945-2014-OSGOOD,Gulf of Alaska,Rock sole (Lepidopsetta bilineata),Hecate Strait,FALSE,input_mass_unit_tonnes_unverified
+SABLEFEBSAIGA,AFSC-SABLEFEBSAIGA-1958-2010-STACHURA,Gulf of Alaska,Sablefish (Anoplopoma fimbria),Eastern Bering Sea / Aleutian Islands / Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+SABLEFPCAN,DFO-PAC-SABLEFPCAN-1913-2010-HIVELY,Gulf of Alaska,Sablefish (Anoplopoma fimbria),Pacific Coast of Canada,FALSE,input_mass_unit_tonnes_unverified
+SAILEATL,ICCAT-SAILEATL-1956-2010-CHING,North Atlantic Ocean,Sailfish (Istiophorus albicans),Eastern Atlantic,FALSE,input_mass_unit_tonnes_unverified
+SAILWATL,ICCAT-SAILWATL-1956-2010-CHING,North Atlantic Ocean,Sailfish (Istiophorus albicans),Western Atlantic,FALSE,input_mass_unit_tonnes_unverified
+SARDPVIIIc-IXa,WGMHSA-SARDPVIIIc-IXa-1978-2011-NEUBAUER,Iberian Coastal,European pilchard (Sardina pilchardus),VIIIc-IXa,FALSE,input_mass_unit_tonnes_unverified
+SAURNWPAC,FAJ-SAURNWPAC-1980-2010-ONO,n.a.,Pacific saury (Cololabis saira),Northwest Pacific,FALSE,input_mass_unit_tonnes_unverified
+SBELLYROCKPCOAST,SWFSC-SBELLYROCKPCOAST-1950-2005-BRANCH,California Current,Shortbelly rockfish (Sebastes jordani),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+SCALL5ZMAB,NEFSC-SCALL5ZMAB-1964-2013-HIVELY,Northeast U.S. Continental Shelf,Sea scallop (Placopecten magellanicus),Georges Bank and Mid-Atlantic Bight,FALSE,input_mass_unit_tonnes_unverified
+SCUPNWATLC,CVA_SS_10286_2025_ASAP_Run26,Northeast U.S. Continental Shelf,Scup (Stenotomus chrysops),Atlantic Coast,TRUE,metric_tonnes
+SEELNSSA1,WGNSSK-SEELNSSA1-1983-2011-NEUBAUER,North Sea,Sand eel (Ammodytes marinus),North Sea,FALSE,input_mass_unit_tonnes_unverified
+SEELNSSA2,WGNSSK-SEELNSSA2-1983-2011-NEUBAUER,North Sea,Sand eel (Ammodytes marinus),North Sea,FALSE,input_mass_unit_tonnes_unverified
+SEELNSSA3,WGNSSK-SEELNSSA3-1983-2011-NEUBAUER,North Sea,Sand eel (Ammodytes marinus),North Sea,FALSE,input_mass_unit_tonnes_unverified
+SFLOUNMATLC,CVA_SS_10191_2023_ASAP_F2023_NEWSET_ESS_V1,Northeast U.S. Continental Shelf,Summer flounder (Paralichthys dentatus),Mid-Atlantic Coast,TRUE,metric_tonnes
+SHAKE4VWX,DFO-MAR-SHAKE4VWX-1969-2015-OSGOOD,Scotian Shelf,Silver Hake (Merluccius bilinearis),Scotian Shelf and Bay of Fundy,FALSE,input_mass_unit_tonnes_unverified
+SILVERFISHSE,CSIRO-SILVERFISHSE-1978-2006-FULTON,Southeast Australian Shelf,Silverfish (Seriolella punctata),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+SKJCIO,IOTC-SKJCIO-1950-2014-PONS,Indian Ocean,Skipjack tuna (Katsuwonus pelamis),Indian Ocean,FALSE,input_mass_unit_tonnes_unverified
+SKJCWPAC,SPC-SKJCWPAC-1950-2012-PONS,North Pacific Ocean,Skipjack tuna (Katsuwonus pelamis),Central Western Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+SKJEATL,ICCAT-SKJEATL-1950-2010-CHING,North Atlantic Ocean,Skipjack tuna (Katsuwonus pelamis),Eastern Atlantic,FALSE,input_mass_unit_tonnes_unverified
+SKJWATL,ICCAT-SKJWATL-1950-2014-PONS,North Brazil Shelf,Skipjack tuna (Katsuwonus pelamis),Western Atlantic,FALSE,input_mass_unit_tonnes_unverified
+SMULLMEDGSA5,STECF-SMULLMEDGSA5-2000-2012-OSIO,Mediterranean Sea,Surmullet (Mullus surmuletus),Balearic Island,FALSE,input_mass_unit_tonnes_unverified
+SNOWCRABBS,AFSC-SNOWCRABBS-1978-2013-HIVELY,East Bering Sea,Snow crab (Chionoecetes opilio),Bering Sea,FALSE,input_mass_unit_tonnes_unverified
+SNOWGROUPSATLC,SEFSC-SNOWGROUPSATLC-1974-2013-HIVELY,Southeast U.S. Continental Shelf,Snowy grouper (Epinephelus niveatus),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+SNROCKPCOAST,NWFSC-SNROCKPCOAST-1905-2009-STANTON,California Current,Splitnose Rockfish (Sebastes diploproa),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+SOLECS,WGSSDS-SOLECS-1970-2011-NEUBAUER,Celtic-Biscay Shelf,common European sole (Solea vulgaris),Celtic Sea,FALSE,input_mass_unit_tonnes_unverified
+SOLEIS,WGNSDS-SOLEIS-1968-2011-NEUBAUER,Celtic-Biscay Shelf,common European sole (Solea vulgaris),Irish Sea,FALSE,input_mass_unit_tonnes_unverified
+SOLENS,WGNSSK-SOLENS-1956-2010-NEUBAUER,North Sea,common European sole (Solea vulgaris),North Sea,FALSE,input_mass_unit_tonnes_unverified
+SOLEVIId,WGNSSK-SOLEVIId-1981-2011-NEUBAUER,Celtic-Biscay Shelf,common European sole (Solea vulgaris),Eastern English Channel,FALSE,input_mass_unit_tonnes_unverified
+SOLEVIIe,WGSSDS-SOLEVIIe-1968-2010-NEUBAUER,Celtic-Biscay Shelf,common European sole (Solea vulgaris),Western English Channel,FALSE,input_mass_unit_tonnes_unverified
+SOUTHHAKECH,IFOP-SOUTHHAKECH-1977-2011-CHING,Humboldt Current,Southern hake (Merluccius australis),Chilean EEZ and offshore,FALSE,input_mass_unit_tonnes_unverified
+SOUTHHAKEWCSI,NIWA-SOUTHHAKEWCSI-1973-2012-FU,New Zealand Shelf,Southern hake (Merluccius australis),West Coast South Island,FALSE,input_mass_unit_tonnes_unverified
+SPANMACKSATLC,SEFSC-SPANMACKSATLC-1950-2012-HIVELY,Southeast U.S. Continental Shelf,Spanish mackerel (Scomberomorus maculatus),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+SPANMACKSETO,FAJ-SPANMACKSETO-1987-2010-ONO,Kuroshio Current,Japanese Spanish mackerel (Scomberomorus niphonius),Inland Sea of Japan,FALSE,input_mass_unit_tonnes_unverified
+SPHAKECH,IFOP-SPHAKECH-1968-2012-CHING,Humboldt Current,Peruvian hake (Merluccius gayi),Chilean EEZ and offshore,FALSE,input_mass_unit_tonnes_unverified
+SPRAT22-32,WGBFAS-SPRAT22-32-1973-2011-NEUBAUER,Baltic Sea,Sprat (Sprattus sprattus),Baltic Areas 22-32,FALSE,input_mass_unit_tonnes_unverified
+SPRBLKGSA29,STECF-SPRBLKGSA29-1995-2014-OSIO,Black Sea,Sprat (Sprattus sprattus),Black Sea,FALSE,input_mass_unit_tonnes_unverified
+SSLOBSTERSASC,MARAM-SSLOBSTERSASC-1973-2014-Johnston,Agulhas Current,Southern spiny lobster (Palinurus gilchristi),South Africa South coast,FALSE,input_mass_unit_tonnes_unverified
+SS_10190,CVA_SS_10190_2013_SS_base,n.a.,Pacific sanddab (Citharichthys sordidus),Pacific Coast,TRUE,metric_tonnes
+STFLOUNNPCOAST,SWFSC-STFLOUNNPCOAST-1970-2005-STANTON,California Current,Starry flounder (Platichthys stellatus),Northern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+STFLOUNSPCOAST,SWFSC-STFLOUNSPCOAST-1970-2005-STANTON,California Current,Starry flounder (Platichthys stellatus),Southern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+STMARLINIO,IOTC-STMARLINIO-1950-2014-PONS,Indian Ocean,Striped marlin (Kajikia audax),Indian Ocean,FALSE,input_mass_unit_tonnes_unverified
+STMARLINNEPAC,IATTC-STMARLINNEPAC-1954-2009-BRANCH,North Pacific Ocean,Striped marlin (Kajikia audax),Northeast Pacific,FALSE,input_mass_unit_tonnes_unverified
+STMARLINSWPO,SPC-STMARLINSWPO-1952-2011-CHING,South Pacific Ocean,Striped marlin (Kajikia audax),Western Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+STMARLINWCNPAC,ISC-STMARLINWCNPAC-1951-2010-CHING,North Pacific Ocean,Striped marlin (Kajikia audax),Western and Central North Pacific,FALSE,input_mass_unit_tonnes_unverified
+SURFMATLC,NEFSC-SURFMATLC-1965-2008-JACOBSON,Northeast U.S. Continental Shelf,Atlantic surfclam (Spisula solidissima),Mid-Atlantic Coast,FALSE,input_mass_unit_tonnes_unverified
+SWHITSE,CSIRO-SWHITSE-1945-2007-FULTON,Southeast Australian Shelf,School whiting (Sillago flindersi),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+SWORDEPAC,IATTC-SWORDEPAC-1951-2012-PONS,South Pacific Ocean,Swordfish (Xiphias gladius),Eastern Pacific,FALSE,input_mass_unit_tonnes_unverified
+SWORDMED,ICCAT-SWORDMED-1950-2009-CHING,Mediterranean Sea,Swordfish (Xiphias gladius),Mediterranean Sea,FALSE,input_mass_unit_tonnes_unverified
+SWORDNPAC,ISC-SWORDNPAC-1951-2012-PONS,North Pacific Ocean,Swordfish (Xiphias gladius),North Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+TANNERCRABBSAI,AFSC-TANNERCRABBSAI-1949-2013-HIVELY,East Bering Sea,Tanner crab (Chionoecetes bairdi),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+TIGERFLATSE,CSIRO-TIGERFLATSE-1913-2006-FULTON,Southeast Australian Shelf,Tiger flathead (Neoplatycephalus richardsoni),Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+TILEGM,SEFSC-TILEGM-1965-2009-HIVELY,Gulf of Mexico,Tilefish (Lopholatilus chamaeleonticeps),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+TILEMATLC,CVA_SS_10385_2009_StockSMART2079,Northeast U.S. Continental Shelf,Golden tilefish (Lopholatilus chamaeleonticeps),Mid-Atlantic Coast,TRUE,metric_tonnes
+TILESATLC,SEFSC-TILESATLC-1961-2011-HIVELY,Southeast U.S. Continental Shelf,Tilefish (Lopholatilus chamaeleonticeps),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+TREVALLYTRE7,NZMFishINSHOREWG-TREVALLYTRE7-1944-2014-LANGLEY,New Zealand Shelf,Trevally (Pseudocaranx dentex),New Zealand Areas TRE 7,FALSE,input_mass_unit_tonnes_unverified
+VSNAPGM,SEFSC-VSNAPGM-1981-2004-JENSEN,Gulf of Mexico,Vermilion snapper (Rhomboplites aurorubens),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+VSNAPSATLC,SEFSC-VSNAPSATLC-1945-2012-HIVELY,Southeast U.S. Continental Shelf,Vermilion snapper (Rhomboplites aurorubens),Southern Atlantic coast,FALSE,input_mass_unit_tonnes_unverified
+WAREHOUESE,CSIRO-WAREHOUESE-1984-2006-FULTON,Southeast Australian Shelf,whario (Seriolella brama),Eastern half of Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+WAREHOUWSE,CSIRO-WAREHOUWSE-1984-2006-FULTON,Southeast Australian Shelf,whario (Seriolella brama),Western half of Southeast Australia,FALSE,input_mass_unit_tonnes_unverified
+WHAKE4T,DFO-SG-WHAKE4T-1960-2013-OSGOOD,Scotian Shelf,White hake (Urophycis tenuis),Southern Gulf of St. Lawrence,FALSE,input_mass_unit_tonnes_unverified
+WHAKEGBGOM,NEFSC-WHAKEGBGOM-1962-2011-HIVELY,Northeast U.S. Continental Shelf,White hake (Urophycis tenuis),Gulf of Maine / Georges Bank,FALSE,input_mass_unit_tonnes_unverified
+WHITNS-VIId,WGNSSK-WHITNS-VIId-1989-2012-CHING,North Sea,Whiting (Merlangius merlangus),IV and VIId,FALSE,input_mass_unit_tonnes_unverified
+WHITVIa,WGNSDS-WHITVIa-1980-2012-CHING,Celtic-Biscay Shelf,Whiting (Merlangius merlangus),West of Scotland,FALSE,input_mass_unit_tonnes_unverified
+WMARLINATL,ICCAT-WMARLINATL-1956-2011-CHING,North Atlantic Ocean,White Marlin (Tetrapturus albidus),Atlantic Ocean,FALSE,input_mass_unit_tonnes_unverified
+WPOLLAI,AFSC-WPOLLAI-1976-2013-CHING,East Bering Sea,Walleye pollock (Theragra chalcogramma),Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+WPOLLEBS,AFSC-WPOLLEBS-1963-2015-HIVELY,East Bering Sea,Walleye pollock (Theragra chalcogramma),Eastern Bering Sea,FALSE,input_mass_unit_tonnes_unverified
+WPOLLGA,AFSC-WPOLLGA-1970-2014-HIVELY,Gulf of Alaska,Walleye pollock (Theragra chalcogramma),Gulf of Alaska,FALSE,input_mass_unit_tonnes_unverified
+WPOLLWBS,VNIRO-WPOLLWBS-1970-2008-CHING,West Bering Sea,Walleye pollock (Theragra chalcogramma),Western Bering Sea,FALSE,input_mass_unit_tonnes_unverified
+WROCKPCOAST,NWFSC-WROCKPCOAST-1916-2011-STACHURA,California Current,Widow rockfish (Sebastes entomelas),Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+YEGROUPGM,SEFSC-YEGROUPGM-1975-2009-HIVELY,Gulf of Mexico,Yellowedge grouper (Epinephelus flavolimbatus),Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
+YELL3LNO,NAFO-SC-YELL3LNO-1960-2015-WATSON,Labrador - Newfoundland,Yellowtail flounder (Limanda ferruginea),Grand Banks,FALSE,input_mass_unit_tonnes_unverified
+YELLGB,TRAC-YELLGB-1935-2015-WATSON,Northeast U.S. Continental Shelf,Yellowtail flounder (Limanda ferruginea),Georges Bank,FALSE,input_mass_unit_tonnes_unverified
+YELLSNEMATL,NEFSC-YELLSNEMATL-1935-2011-HIVELY,Northeast U.S. Continental Shelf,Yellowtail flounder (Limanda ferruginea),Southern New England /Mid Atlantic,FALSE,input_mass_unit_tonnes_unverified
+YFINCWPAC,SPC-YFINCWPAC-1952-2012-PONS,North Pacific Ocean,Yellowfin tuna (Thunnus albacares),Central Western Pacific Ocean,FALSE,input_mass_unit_tonnes_unverified
+YSOLEBSAI,AFSC-YSOLEBSAI-1949-2010-STACHURA,East Bering Sea,Yellowfin sole (Limanda aspera),Bering Sea and Aleutian Islands,FALSE,input_mass_unit_tonnes_unverified
+YTROCKNPCOAST,NWFSC-YTROCKNPCOAST-1967-2005-STANTON,California Current,Yellowtail rockfish (Sebastes flavidus),Northern Pacific Coast,FALSE,input_mass_unit_tonnes_unverified
+YTSNAPSATLCGM,SEFSC-YTSNAPSATLCGM-1950-2011-HIVELY,Gulf of Mexico,Yellowtail snapper (Ocyurus chrysurus),Southern Atlantic coast and Gulf of Mexico,FALSE,input_mass_unit_tonnes_unverified
