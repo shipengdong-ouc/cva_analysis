@@ -1,0 +1,105 @@
+figure,item,region,included
+Figure1_v2,Prioritize stock assessments,Atlantic HMS,0
+Figure1_v2,Prioritize stock assessments,South Atlantic,1
+Figure1_v2,Prioritize stock assessments,California,0
+Figure1_v2,Prioritize stock assessments,California Current,0
+Figure1_v2,Prioritize stock assessments,Gulf of Mexico,0
+Figure1_v2,Prioritize stock assessments,Northeast U.S. Shelf,0
+Figure1_v2,Prioritize stock assessments,Pacific Islands,0
+Figure1_v2,Prioritize stock assessments,Eastern Bering Sea,0
+Figure1_v2,Identify need for precautionary approach,Atlantic HMS,0
+Figure1_v2,Identify need for precautionary approach,South Atlantic,0
+Figure1_v2,Identify need for precautionary approach,California,0
+Figure1_v2,Identify need for precautionary approach,California Current,1
+Figure1_v2,Identify need for precautionary approach,Gulf of Mexico,0
+Figure1_v2,Identify need for precautionary approach,Northeast U.S. Shelf,0
+Figure1_v2,Identify need for precautionary approach,Pacific Islands,0
+Figure1_v2,Identify need for precautionary approach,Eastern Bering Sea,0
+Figure1_v2,Prioritize fishing communities,Atlantic HMS,0
+Figure1_v2,Prioritize fishing communities,South Atlantic,0
+Figure1_v2,Prioritize fishing communities,California,1
+Figure1_v2,Prioritize fishing communities,California Current,1
+Figure1_v2,Prioritize fishing communities,Gulf of Mexico,0
+Figure1_v2,Prioritize fishing communities,Northeast U.S. Shelf,0
+Figure1_v2,Prioritize fishing communities,Pacific Islands,0
+Figure1_v2,Prioritize fishing communities,Eastern Bering Sea,0
+Figure1_v2,Identify habitats or life stages requiring protection,Atlantic HMS,1
+Figure1_v2,Identify habitats or life stages requiring protection,South Atlantic,0
+Figure1_v2,Identify habitats or life stages requiring protection,California,0
+Figure1_v2,Identify habitats or life stages requiring protection,California Current,1
+Figure1_v2,Identify habitats or life stages requiring protection,Gulf of Mexico,0
+Figure1_v2,Identify habitats or life stages requiring protection,Northeast U.S. Shelf,0
+Figure1_v2,Identify habitats or life stages requiring protection,Pacific Islands,0
+Figure1_v2,Identify habitats or life stages requiring protection,Eastern Bering Sea,0
+Figure1_v2,Identify environmental variables to include in stock assessment,Atlantic HMS,0
+Figure1_v2,Identify environmental variables to include in stock assessment,South Atlantic,1
+Figure1_v2,Identify environmental variables to include in stock assessment,California,0
+Figure1_v2,Identify environmental variables to include in stock assessment,California Current,0
+Figure1_v2,Identify environmental variables to include in stock assessment,Gulf of Mexico,1
+Figure1_v2,Identify environmental variables to include in stock assessment,Northeast U.S. Shelf,0
+Figure1_v2,Identify environmental variables to include in stock assessment,Pacific Islands,0
+Figure1_v2,Identify environmental variables to include in stock assessment,Eastern Bering Sea,0
+Figure1_v2,Inform strategic planning,Atlantic HMS,1
+Figure1_v2,Inform strategic planning,South Atlantic,1
+Figure1_v2,Inform strategic planning,California,1
+Figure1_v2,Inform strategic planning,California Current,0
+Figure1_v2,Inform strategic planning,Gulf of Mexico,0
+Figure1_v2,Inform strategic planning,Northeast U.S. Shelf,0
+Figure1_v2,Inform strategic planning,Pacific Islands,0
+Figure1_v2,Inform strategic planning,Eastern Bering Sea,0
+Figure1_v2,Identify management interventions,Atlantic HMS,1
+Figure1_v2,Identify management interventions,South Atlantic,0
+Figure1_v2,Identify management interventions,California,1
+Figure1_v2,Identify management interventions,California Current,0
+Figure1_v2,Identify management interventions,Gulf of Mexico,0
+Figure1_v2,Identify management interventions,Northeast U.S. Shelf,0
+Figure1_v2,Identify management interventions,Pacific Islands,1
+Figure1_v2,Identify management interventions,Eastern Bering Sea,0
+Figure1_v2,Assess vulnerability of fishing communities,Atlantic HMS,1
+Figure1_v2,Assess vulnerability of fishing communities,South Atlantic,1
+Figure1_v2,Assess vulnerability of fishing communities,California,0
+Figure1_v2,Assess vulnerability of fishing communities,California Current,0
+Figure1_v2,Assess vulnerability of fishing communities,Gulf of Mexico,1
+Figure1_v2,Assess vulnerability of fishing communities,Northeast U.S. Shelf,0
+Figure1_v2,Assess vulnerability of fishing communities,Pacific Islands,0
+Figure1_v2,Assess vulnerability of fishing communities,Eastern Bering Sea,0
+Figure1_v2,Guide management actions,Atlantic HMS,0
+Figure1_v2,Guide management actions,South Atlantic,1
+Figure1_v2,Guide management actions,California,0
+Figure1_v2,Guide management actions,California Current,1
+Figure1_v2,Guide management actions,Gulf of Mexico,1
+Figure1_v2,Guide management actions,Northeast U.S. Shelf,1
+Figure1_v2,Guide management actions,Pacific Islands,0
+Figure1_v2,Guide management actions,Eastern Bering Sea,0
+Figure1_v2,Prioritize species,Atlantic HMS,1
+Figure1_v2,Prioritize species,South Atlantic,1
+Figure1_v2,Prioritize species,California,1
+Figure1_v2,Prioritize species,California Current,1
+Figure1_v2,Prioritize species,Gulf of Mexico,0
+Figure1_v2,Prioritize species,Northeast U.S. Shelf,0
+Figure1_v2,Prioritize species,Pacific Islands,0
+Figure1_v2,Prioritize species,Eastern Bering Sea,0
+Figure1_v2,Contribute to ecosystem-based fishery management,Atlantic HMS,1
+Figure1_v2,Contribute to ecosystem-based fishery management,South Atlantic,1
+Figure1_v2,Contribute to ecosystem-based fishery management,California,1
+Figure1_v2,Contribute to ecosystem-based fishery management,California Current,0
+Figure1_v2,Contribute to ecosystem-based fishery management,Gulf of Mexico,0
+Figure1_v2,Contribute to ecosystem-based fishery management,Northeast U.S. Shelf,1
+Figure1_v2,Contribute to ecosystem-based fishery management,Pacific Islands,0
+Figure1_v2,Contribute to ecosystem-based fishery management,Eastern Bering Sea,0
+Figure1_v2,Prioritize research and data needs,Atlantic HMS,1
+Figure1_v2,Prioritize research and data needs,South Atlantic,0
+Figure1_v2,Prioritize research and data needs,California,1
+Figure1_v2,Prioritize research and data needs,California Current,1
+Figure1_v2,Prioritize research and data needs,Gulf of Mexico,1
+Figure1_v2,Prioritize research and data needs,Northeast U.S. Shelf,1
+Figure1_v2,Prioritize research and data needs,Pacific Islands,1
+Figure1_v2,Prioritize research and data needs,Eastern Bering Sea,0
+Figure1_v2,Inform management documents,Atlantic HMS,1
+Figure1_v2,Inform management documents,South Atlantic,1
+Figure1_v2,Inform management documents,California,1
+Figure1_v2,Inform management documents,California Current,0
+Figure1_v2,Inform management documents,Gulf of Mexico,1
+Figure1_v2,Inform management documents,Northeast U.S. Shelf,1
+Figure1_v2,Inform management documents,Pacific Islands,0
+Figure1_v2,Inform management documents,Eastern Bering Sea,1

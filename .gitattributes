@@ -1,0 +1,7 @@
+# Preserve quoted multiline CSVs and frozen input checksums on every platform.
+*.csv -text
+*.rds binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.tiff binary

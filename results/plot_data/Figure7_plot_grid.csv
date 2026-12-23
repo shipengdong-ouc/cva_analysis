@@ -1,0 +1,142 @@
+endpoint,predictor_id,estimate,conf_low,conf_high,n,p_value,q_value,display_group,display_label,display_order,base_order,theta_or_lat_estimate,exposure_sort_estimate,sort_coefficient,label_fontface,family_display_rank,figure_display_order,display_label_wrapped,panel_title
+absolute_msy_change,exposure_currents,4.511272009633283,-2.06003529069943,11.082579309965995,60,0.17446120699747034,0.545420164489471,Exposure subscores,Currents,22,22,,4.511272009633283,4.511272009633283,plain,1,16,Currents,"Historical absolute
+MSY change"
+absolute_msy_change,exposure_ocean_acidification,-0.1275435700582635,-4.525869402662923,4.270782262546395,76,0.9540354422222409,0.9540354422222409,Exposure subscores,Ocean acidification,20,20,,-0.1275435700582635,-0.1275435700582635,plain,3,18,Ocean acidification,"Historical absolute
+MSY change"
+absolute_msy_change,exposure_score,2.9972600658761333,-3.989207227661377,9.983727359413644,84,0.3956071583823054,0.3956071583823054,Aggregate CVA scores,Exposure,3,3,,2.9972600658761333,,plain,2,2,Exposure,"Historical absolute
+MSY change"
+absolute_msy_change,exposure_sea_level_rise,-1.472544877422586,-4.50916691728515,1.5640771624399779,63,0.33573340376202243,0.5875334565835393,Exposure subscores,Sea level rise,23,23,,-1.472544877422586,-1.472544877422586,plain,5,20,Sea level rise,"Historical absolute
+MSY change"
+absolute_msy_change,harm_air_temperature,-2.376640673297437,-5.65473370407723,0.9014523574823556,63,0.1520952139534792,0.545420164489471,Exposure subscores,Air temperature,17,17,,-2.376640673297437,-2.376640673297437,plain,6,21,Air temperature,"Historical absolute
+MSY change"
+absolute_msy_change,harm_precipitation,-0.3725073823613545,-3.5635794863638406,2.818564721641132,63,0.816064769479159,0.9540354422222409,Exposure subscores,Precipitation,21,21,,-0.3725073823613545,-0.3725073823613545,plain,4,19,Precipitation,"Historical absolute
+MSY change"
+absolute_msy_change,harm_salinity,-4.884710041652311,-12.996694037310686,3.227273954006063,76,0.2337514990669161,0.545420164489471,Exposure subscores,Salinity,18,18,,-4.884710041652311,-4.884710041652311,plain,7,22,Salinity,"Historical absolute
+MSY change"
+absolute_msy_change,harm_sea_surface_temperature,0.5636025066066143,-16.314803038932205,17.442008052145432,76,0.9470807904706589,0.9540354422222409,Exposure subscores,Sea surface temperature,19,19,,0.5636025066066143,0.5636025066066143,plain,2,17,Sea surface temperature,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_adult_mobility,2.786044590457992,-0.32920157900521474,5.901290759921198,76,0.07879898821366778,0.18911757171280266,Sensitivity subscores,Adult mobility,9,9,0.030408998120725516,2.786044590457992,0.030408998120725516,plain,3,6,Adult mobility,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_complexity_in_reproductive_strategy,-2.5248426057614477,-5.615749752649872,0.5660645411269773,76,0.10774461293975801,0.21548922587951602,Sensitivity subscores,Complexity in reproductive strategy,7,7,-0.02988061943432691,-2.5248426057614477,-0.02988061943432691,plain,10,13,"Complexity in reproductive
+strategy","Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_dispersal_of_early_life_stages,1.9940947165116565,-2.135025642675239,6.123215075698552,76,0.33869717395231735,0.5080457609284761,Sensitivity subscores,Dispersal of early life stages,8,8,0.0065024405082104685,1.9940947165116565,0.0065024405082104685,plain,7,10,Dispersal of early life stages,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_early_life_history_survival_and_settlement_requirements,-3.1761876836242595,-6.0665289308404935,-0.28584643640802554,76,0.03173825787573719,0.1728310672085468,Sensitivity subscores,Early life history survival and settlement requirements,12,12,-0.0546174990979877,-3.1761876836242595,-0.0546174990979877,plain,12,15,"Early life history survival
+and settlement requirements","Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_habitat_specificity,-0.4274252668864177,-3.7371197923524297,2.882269258579594,76,0.7974561458660366,0.9569473750392439,Sensitivity subscores,Habitat specificity,5,5,-0.0416656534984739,-0.4274252668864177,-0.0416656534984739,plain,11,14,Habitat specificity,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_other_stressors,-2.0017325490524676,-5.562005162516897,1.5585400644119618,76,0.26590346252913394,0.455834507192801,Sensitivity subscores,Other stressors,11,11,-0.014657913529918838,-2.0017325490524676,-0.014657913529918838,plain,8,11,Other stressors,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_population_growth_rate,3.038659745647738,-0.18690169191832595,6.264221183213802,76,0.06442010214476626,0.18911757171280266,Sensitivity subscores,Population growth rate,6,6,0.025758218314657647,3.038659745647738,0.025758218314657647,plain,4,7,Population growth rate,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_prey_specificity,-0.012592727147102556,-2.966538827142996,2.941353372848791,76,0.9932390220611063,0.9932390220611063,Sensitivity subscores,Prey specificity,13,13,-0.029340466580084202,-0.012592727147102556,-0.029340466580084202,plain,9,12,Prey specificity,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_score,2.0078309000529635,-0.7387460678271811,4.754407867933108,84,0.14954982260749294,0.23423683139933865,Aggregate CVA scores,Sensitivity,4,4,0.014132656492042999,2.0078309000529635,0.014132656492042999,plain,3,3,Sensitivity,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_sensitivity_to_ocean_acidification,3.265546013321735,0.3483934023862414,6.182698624257228,76,0.028781612655158374,0.1728310672085468,Sensitivity subscores,Sensitivity to ocean acidification,15,15,0.06367009180879017,3.265546013321735,0.06367009180879017,plain,1,4,"Sensitivity to ocean
+acidification","Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_sensitivity_to_temperature,2.912654520040976,0.09149023954902846,5.733818800532923,76,0.0432077668021367,0.1728310672085468,Sensitivity subscores,Sensitivity to temperature,16,16,0.03776110610846045,2.912654520040976,0.03776110610846045,plain,2,5,Sensitivity to temperature,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_spawning_cycle,0.2216949130537993,-3.585840838860449,4.029230664968047,76,0.9078660809485157,0.9903993610347444,Sensitivity subscores,Spawning cycle,14,14,0.01450395108069811,0.2216949130537993,0.01450395108069811,plain,6,9,Spawning cycle,"Historical absolute
+MSY change"
+absolute_msy_change,sensitivity_stock_size_status,0.9865726590968551,-2.258332785806979,4.231478104000689,76,0.5461480232260453,0.7281973643013937,Sensitivity subscores,Stock size/status,10,10,0.017222584466910273,0.9865726590968551,0.017222584466910273,plain,5,8,Stock size/status,"Historical absolute
+MSY change"
+absolute_msy_change,vulnerability_score,2.2064751337983957,-0.8614715973588121,5.274421864955603,84,0.1561578875995591,0.23423683139933865,Aggregate CVA scores,Vulnerability,2,2,,2.2064751337983957,,plain,1,1,Vulnerability,"Historical absolute
+MSY change"
+absolute_projected_msy_change,exposure_currents,6.896617752619031,-9.042065128557455,22.83530063379552,60,0.38963075278112447,0.9513456327542069,Exposure subscores,Currents,22,22,,4.511272009633283,4.511272009633283,plain,1,16,Currents,"Projected
+absolute MSY change"
+absolute_projected_msy_change,exposure_ocean_acidification,-3.967565050014788,-15.572063613490062,7.636933513460487,76,0.4974782260147492,0.9513456327542069,Exposure subscores,Ocean acidification,20,20,,-0.1275435700582635,-0.1275435700582635,plain,3,18,Ocean acidification,"Projected
+absolute MSY change"
+absolute_projected_msy_change,exposure_score,13.890153354476046,-4.726990209931499,32.50729691888359,84,0.1414508196238875,0.4243524588716625,Aggregate CVA scores,Exposure,3,3,,2.9972600658761333,,plain,2,2,Exposure,"Projected
+absolute MSY change"
+absolute_projected_msy_change,exposure_sea_level_rise,0.9583870382933517,-6.711427056730813,8.628201133317518,63,0.8033737444301312,0.9513456327542069,Exposure subscores,Sea level rise,23,23,,-1.472544877422586,-1.472544877422586,plain,5,20,Sea level rise,"Projected
+absolute MSY change"
+absolute_projected_msy_change,harm_air_temperature,0.6513429583662851,-7.712476897664709,9.01516281439728,63,0.876663976264495,0.9513456327542069,Exposure subscores,Air temperature,17,17,,-2.376640673297437,-2.376640673297437,plain,6,21,Air temperature,"Projected
+absolute MSY change"
+absolute_projected_msy_change,harm_precipitation,1.9074382537370413,-6.080156920469565,9.895033427943648,63,0.6344396638226074,0.9513456327542069,Exposure subscores,Precipitation,21,21,,-0.3725073823613545,-0.3725073823613545,plain,4,19,Precipitation,"Projected
+absolute MSY change"
+absolute_projected_msy_change,harm_salinity,0.6660349216777521,-21.03085384195814,22.362923685313646,76,0.9513456327542069,0.9513456327542069,Exposure subscores,Salinity,18,18,,-4.884710041652311,-4.884710041652311,plain,7,22,Salinity,"Projected
+absolute MSY change"
+absolute_projected_msy_change,harm_sea_surface_temperature,4.471096455242446,-40.19803872362131,49.1402316341062,76,0.842317106243208,0.9513456327542069,Exposure subscores,Sea surface temperature,19,19,,0.5636025066066143,0.5636025066066143,plain,2,17,Sea surface temperature,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_adult_mobility,4.220077764562225,-4.153580624558806,12.593736153683256,76,0.31822006810529924,0.6525062402441035,Sensitivity subscores,Adult mobility,9,9,0.030408998120725516,2.786044590457992,0.030408998120725516,plain,3,6,Adult mobility,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_complexity_in_reproductive_strategy,-5.539120544204666,-13.77055097439975,2.6923098859904186,76,0.1838519039416478,0.6404653426303973,Sensitivity subscores,Complexity in reproductive strategy,7,7,-0.02988061943432691,-2.5248426057614477,-0.02988061943432691,plain,10,13,"Complexity in reproductive
+strategy","Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_dispersal_of_early_life_stages,2.837897758703049,-8.14487793573814,13.820673453144238,76,0.6078621907876425,0.7538334932775465,Sensitivity subscores,Dispersal of early life stages,8,8,0.0065024405082104685,1.9940947165116565,0.0065024405082104685,plain,7,10,Dispersal of early life stages,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_early_life_history_survival_and_settlement_requirements,-9.324060893265628,-16.913916508346684,-1.7342052781845725,76,0.016793630269443485,0.20152356323332182,Sensitivity subscores,Early life history survival and settlement requirements,12,12,-0.0546174990979877,-3.1761876836242595,-0.0546174990979877,plain,12,15,"Early life history survival
+and settlement requirements","Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_habitat_specificity,-5.749213222826305,-14.405437249346047,2.9070108036934377,76,0.1895473177794005,0.6404653426303973,Sensitivity subscores,Habitat specificity,5,5,-0.0416656534984739,-0.4274252668864177,-0.0416656534984739,plain,11,14,Habitat specificity,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_other_stressors,-0.4511666830915683,-9.96085448301453,9.058521116831393,76,0.924870413019391,0.9427627393754837,Sensitivity subscores,Other stressors,11,11,-0.014657913529918838,-2.0017325490524676,-0.014657913529918838,plain,8,11,Other stressors,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_population_growth_rate,2.7095717245999893,-6.020744450350804,11.439887899550783,76,0.5378510739754834,0.7538334932775465,Sensitivity subscores,Population growth rate,6,6,0.025758218314657647,3.038659745647738,0.025758218314657647,plain,4,7,Population growth rate,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_prey_specificity,-3.5320674369488687,-11.305627033704354,4.241492159806617,76,0.36785649759770445,0.6525062402441035,Sensitivity subscores,Prey specificity,13,13,-0.029340466580084202,-0.012592727147102556,-0.029340466580084202,plain,9,12,Prey specificity,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_score,1.3730117801146895,-6.109623855551393,8.855647415780773,84,0.7158285191795845,0.7158285191795845,Aggregate CVA scores,Sensitivity,4,4,0.014132656492042999,2.0078309000529635,0.014132656492042999,plain,3,3,Sensitivity,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_sensitivity_to_ocean_acidification,4.976483704698936,-2.9302057104843735,12.883173119882244,76,0.21348844754346577,0.6404653426303973,Sensitivity subscores,Sensitivity to ocean acidification,15,15,0.06367009180879017,3.265546013321735,0.06367009180879017,plain,1,4,"Sensitivity to ocean
+acidification","Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_sensitivity_to_temperature,3.3842763921356274,-4.2670243109284876,11.035577095199743,76,0.3806286401423937,0.6525062402441035,Sensitivity subscores,Sensitivity to temperature,16,16,0.03776110610846045,2.912654520040976,0.03776110610846045,plain,2,5,Sensitivity to temperature,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_spawning_cycle,-0.36409952280168584,-10.444034096147915,9.715835050544543,76,0.9427627393754837,0.9427627393754837,Sensitivity subscores,Spawning cycle,14,14,0.01450395108069811,0.2216949130537993,0.01450395108069811,plain,6,9,Spawning cycle,"Projected
+absolute MSY change"
+absolute_projected_msy_change,sensitivity_stock_size_status,-2.0965340693263,-10.69460334736363,6.501535208711031,76,0.6281945777312887,0.7538334932775465,Sensitivity subscores,Stock size/status,10,10,0.017222584466910273,0.9865726590968551,0.017222584466910273,plain,5,8,Stock size/status,"Projected
+absolute MSY change"
+absolute_projected_msy_change,vulnerability_score,2.4788171402779313,-5.86404683210176,10.821681112657622,84,0.5558260864308557,0.7158285191795845,Aggregate CVA scores,Vulnerability,2,2,,2.2064751337983957,,plain,1,1,Vulnerability,"Projected
+absolute MSY change"
+absolute_theta,exposure_currents,,,,,,,Exposure subscores,Currents,22,22,,4.511272009633283,4.511272009633283,plain,1,16,Currents,"Absolute
+warming effect (theta)"
+absolute_theta,exposure_ocean_acidification,,,,,,,Exposure subscores,Ocean acidification,20,20,,-0.1275435700582635,-0.1275435700582635,plain,3,18,Ocean acidification,"Absolute
+warming effect (theta)"
+absolute_theta,exposure_score,,,,,,,Aggregate CVA scores,Exposure,3,3,,2.9972600658761333,,plain,2,2,Exposure,"Absolute
+warming effect (theta)"
+absolute_theta,exposure_sea_level_rise,,,,,,,Exposure subscores,Sea level rise,23,23,,-1.472544877422586,-1.472544877422586,plain,5,20,Sea level rise,"Absolute
+warming effect (theta)"
+absolute_theta,harm_air_temperature,,,,,,,Exposure subscores,Air temperature,17,17,,-2.376640673297437,-2.376640673297437,plain,6,21,Air temperature,"Absolute
+warming effect (theta)"
+absolute_theta,harm_precipitation,,,,,,,Exposure subscores,Precipitation,21,21,,-0.3725073823613545,-0.3725073823613545,plain,4,19,Precipitation,"Absolute
+warming effect (theta)"
+absolute_theta,harm_salinity,,,,,,,Exposure subscores,Salinity,18,18,,-4.884710041652311,-4.884710041652311,plain,7,22,Salinity,"Absolute
+warming effect (theta)"
+absolute_theta,harm_sea_surface_temperature,,,,,,,Exposure subscores,Sea surface temperature,19,19,,0.5636025066066143,0.5636025066066143,plain,2,17,Sea surface temperature,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_adult_mobility,0.030408998120725516,-0.03766718070661583,0.09848517694806687,76,0.37595974523901765,0.6494514086761035,Sensitivity subscores,Adult mobility,9,9,0.030408998120725516,2.786044590457992,0.030408998120725516,plain,3,6,Adult mobility,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_complexity_in_reproductive_strategy,-0.02988061943432691,-0.09718228518618235,0.037421046317528545,76,0.3788466550610604,0.6494514086761035,Sensitivity subscores,Complexity in reproductive strategy,7,7,-0.02988061943432691,-2.5248426057614477,-0.02988061943432691,plain,10,13,"Complexity in reproductive
+strategy","Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_dispersal_of_early_life_stages,0.0065024405082104685,-0.08280488640051926,0.09580976741694021,76,0.8849358598103665,0.8849358598103665,Sensitivity subscores,Dispersal of early life stages,8,8,0.0065024405082104685,1.9940947165116565,0.0065024405082104685,plain,7,10,Dispersal of early life stages,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_early_life_history_survival_and_settlement_requirements,-0.0546174990979877,-0.1174978532510694,0.008262855055093998,76,0.08759915760901071,0.5255949456540643,Sensitivity subscores,Early life history survival and settlement requirements,12,12,-0.0546174990979877,-3.1761876836242595,-0.0546174990979877,plain,12,15,"Early life history survival
+and settlement requirements","Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_habitat_specificity,-0.0416656534984739,-0.11211114396559034,0.028779836968642544,76,0.24208033680566987,0.6494514086761035,Sensitivity subscores,Habitat specificity,5,5,-0.0416656534984739,-0.4274252668864177,-0.0416656534984739,plain,11,14,Habitat specificity,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_other_stressors,-0.014657913529918838,-0.09177473896085508,0.062458911901017405,76,0.7057130409733757,0.7903228715499521,Sensitivity subscores,Other stressors,11,11,-0.014657913529918838,-2.0017325490524676,-0.014657913529918838,plain,8,11,Other stressors,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_population_growth_rate,0.025758218314657647,-0.04503439613078128,0.09655083276009657,76,0.4703734125390331,0.7055601188085496,Sensitivity subscores,Population growth rate,6,6,0.025758218314657647,3.038659745647738,0.025758218314657647,plain,4,7,Population growth rate,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_prey_specificity,-0.029340466580084202,-0.09242230820184817,0.033741375041679775,76,0.35670227220432404,0.6494514086761035,Sensitivity subscores,Prey specificity,13,13,-0.029340466580084202,-0.012592727147102556,-0.029340466580084202,plain,9,12,Prey specificity,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_score,0.014132656492042999,-0.04987411846757063,0.07813943145165662,84,0.6614093154101943,0.6614093154101943,Aggregate CVA scores,Sensitivity,4,4,0.014132656492042999,2.0078309000529635,0.014132656492042999,plain,3,3,Sensitivity,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_sensitivity_to_ocean_acidification,0.06367009180879017,5.875988839322555e-4,0.1267525847336481,76,0.04796120515748604,0.5255949456540643,Sensitivity subscores,Sensitivity to ocean acidification,15,15,0.06367009180879017,3.265546013321735,0.06367009180879017,plain,1,4,"Sensitivity to ocean
+acidification","Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_sensitivity_to_temperature,0.03776110610846045,-0.024033620696469707,0.09955583291339061,76,0.22697343801433587,0.6494514086761035,Sensitivity subscores,Sensitivity to temperature,16,16,0.03776110610846045,2.912654520040976,0.03776110610846045,plain,2,5,Sensitivity to temperature,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_spawning_cycle,0.01450395108069811,-0.06724588396527918,0.09625378612667541,76,0.7244626322541228,0.7903228715499521,Sensitivity subscores,Spawning cycle,14,14,0.01450395108069811,0.2216949130537993,0.01450395108069811,plain,6,9,Spawning cycle,"Absolute
+warming effect (theta)"
+absolute_theta,sensitivity_stock_size_status,0.017222584466910273,-0.05256684468750279,0.08701201362132334,76,0.6240622122992443,0.7903228715499521,Sensitivity subscores,Stock size/status,10,10,0.017222584466910273,0.9865726590968551,0.017222584466910273,plain,5,8,Stock size/status,"Absolute
+warming effect (theta)"
+absolute_theta,vulnerability_score,,,,,,,Aggregate CVA scores,Vulnerability,2,2,,2.2064751337983957,,plain,1,1,Vulnerability,"Absolute
+warming effect (theta)"

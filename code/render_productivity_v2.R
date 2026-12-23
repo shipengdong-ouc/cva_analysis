@@ -1,0 +1,22 @@
+#!/usr/bin/env Rscript
+entry <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
+root <- dirname(dirname(normalizePath(entry)))
+setwd(root)
+for (script in c("analysis_settings", "productivity_magnitude", "figure_export",
+                 "plot_layout", "plot_regional_boxplots", "check_results"))
+  source(file.path("code", paste0(script, ".R")))
+suppressPackageStartupMessages(library(png))
+source_info <- subset(csv("data/sources.csv"), id == "productivity")
+stopifnot(nrow(source_info) == 1, digest::digest(file = source_info$path, algo = "sha256") == source_info$sha256)
+inputs <- list(grouped = list(productivity = readRDS(source_info$path)))
+endpoints <- magnitude_endpoints
+figures <- figure_index()
+pdf_pages <- list()
+draw_regional(6, export = FALSE)
+draw_regional(6, temperature_row = TRUE)
+check_productivity_v2()
+save_table(figures, file.path(results_dir, "figure_manifest.csv"))
+sizes <- tempfile(fileext = ".csv")
+write.csv(data.frame(figure = names(pdf_pages), do.call(rbind, pdf_pages)), sizes, row.names = FALSE)
+python <- Sys.getenv("CVA_PYTHON", if (file.exists(".venv/bin/python")) ".venv/bin/python" else "python3")
+stopifnot(system2(python, c("code/finalize_figures.py", shQuote(sizes))) == 0L)

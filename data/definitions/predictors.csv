@@ -1,0 +1,30 @@
+predictor_id,display_group,display_label,display_order,base_order,distribution_label,productivity_label
+dist_change_score,Aggregate CVA scores,Potential for distribution change,1,1,Potential for distribution change,NA
+vulnerability_score,Aggregate CVA scores,Vulnerability,2,2,Vulnerability,Vulnerability
+exposure_score,Aggregate CVA scores,Exposure,3,3,Exposure,Exposure
+sensitivity_score,Aggregate CVA scores,Sensitivity,4,4,Sensitivity,Sensitivity
+sensitivity_habitat_specificity,Sensitivity subscores,Habitat specificity,5,5,Habitat specificity,Habitat specificity
+sensitivity_population_growth_rate,Sensitivity subscores,Population growth rate,6,6,Population growth rate,Population growth rate
+sensitivity_complexity_in_reproductive_strategy,Sensitivity subscores,Complexity in reproductive strategy,7,7,"Complexity in reproductive
+strategy","Complexity in reproductive
+strategy"
+sensitivity_dispersal_of_early_life_stages,Sensitivity subscores,Dispersal of early life stages,8,8,Dispersal of early life stages,Dispersal of early life stages
+sensitivity_adult_mobility,Sensitivity subscores,Adult mobility,9,9,Adult mobility,Adult mobility
+sensitivity_stock_size_status,Sensitivity subscores,Stock size/status,10,10,Stock size/status,Stock size/status
+sensitivity_other_stressors,Sensitivity subscores,Other stressors,11,11,Other stressors,Other stressors
+sensitivity_early_life_history_survival_and_settlement_requirements,Sensitivity subscores,Early life history survival and settlement requirements,12,12,"Early life history survival
+and settlement requirements","Early life history survival
+and settlement requirements"
+sensitivity_prey_specificity,Sensitivity subscores,Prey specificity,13,13,Prey specificity,Prey specificity
+sensitivity_spawning_cycle,Sensitivity subscores,Spawning cycle,14,14,Spawning cycle,Spawning cycle
+sensitivity_sensitivity_to_ocean_acidification,Sensitivity subscores,Sensitivity to ocean acidification,15,15,"Sensitivity to ocean
+acidification","Sensitivity to ocean
+acidification"
+sensitivity_sensitivity_to_temperature,Sensitivity subscores,Sensitivity to temperature,16,16,Sensitivity to temperature,Sensitivity to temperature
+harm_air_temperature,Exposure subscores,Air temperature,17,17,Air temperature,Air temperature
+harm_salinity,Exposure subscores,Salinity,18,18,Salinity,Salinity
+harm_sea_surface_temperature,Exposure subscores,Sea surface temperature,19,19,Sea surface temperature,Sea surface temperature
+exposure_ocean_acidification,Exposure subscores,Ocean acidification,20,20,Ocean acidification,Ocean acidification
+harm_precipitation,Exposure subscores,Precipitation,21,21,Precipitation,Precipitation
+exposure_currents,Exposure subscores,Currents,22,22,Currents,Currents
+exposure_sea_level_rise,Exposure subscores,Sea level rise,23,23,Sea level rise,Sea level rise

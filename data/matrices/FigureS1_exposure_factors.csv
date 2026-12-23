@@ -1,0 +1,29 @@
+Exposure factor,Pacific Islands,Atlantic HMS,Eastern Bering Sea,Northeast U.S. Shelf,California Current,California,Gulf of Mexico,South Atlantic
+Wave height,1,0,0,0,0,0,0,0
+Variability in surface temperature,0,0,0,1,0,0,0,0
+Variability in surface salinity,0,0,0,1,0,0,0,0
+Variability in precipitation,0,0,0,1,0,0,0,0
+Variability in pH,0,0,0,1,0,0,0,0
+Variability in air temperature,0,0,0,1,0,0,0,0
+Surface temperature gradient,0,1,0,0,0,0,0,0
+Secondary productivity,0,0,1,0,0,0,0,0
+Sea surface height,0,0,1,0,0,0,0,0
+Salinity,0,0,1,0,0,0,0,0
+Phenology of primary productivity,0,0,1,0,0,0,0,0
+Hypoxia,0,0,0,0,0,0,1,0
+Chlorophyll,1,0,0,0,0,0,0,0
+Wind stress,1,1,0,0,0,0,0,0
+Upwelling,0,0,0,0,1,1,0,0
+Bottom salinity,1,1,0,0,0,0,0,0
+Surface DO,1,1,0,0,0,0,1,0
+Subsurface DO,0,1,0,0,1,1,0,0
+Mixed layer depth,1,1,1,0,0,0,0,0
+Bottom temperature,1,1,1,0,0,0,0,0
+Primary productivity,1,1,1,0,0,0,1,0
+Currents,1,0,1,1,1,0,0,1
+Sea level rise,1,0,0,1,1,1,1,1
+Air temperature,0,0,1,1,1,1,1,1
+Surface salinity,1,1,0,1,1,1,1,1
+Precipitation,1,1,1,1,1,1,0,1
+pH,1,1,1,1,1,1,1,1
+Surface temperature,1,1,1,1,1,1,1,1

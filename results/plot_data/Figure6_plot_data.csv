@@ -1,0 +1,253 @@
+endpoint,panel,empirical_record_id,cva_assessment_id,species,assessment_group,region,reference,stock_id,score,x
+absolute_theta,A,FREE2019::ALBANATL,HMS2025_33,Thunnus alalunga,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,ALBANATL,Low,0.025234682348433
+absolute_theta,A,FREE2019::ALPLAICBSAI,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ALPLAICBSAI,High,0.171482613758305
+absolute_theta,A,FREE2019::ARFLOUNDBSAI,CVA_BASE_0004,Atheresthes stomias,Bering Sea,Bering Sea,Spencer et al. 2019,ARFLOUNDBSAI,Low,0.30713555948175
+absolute_theta,A,FREE2019::ARFLOUNDPCOAST,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,ARFLOUNDPCOAST,Low,0.537932373664481
+absolute_theta,A,FREE2019::BLUEFISHATLC,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,BLUEFISHATLC,Low,0.00761236680235806
+absolute_theta,A,FREE2019::BMARLINATL,HMS2025_15,Makaira nigricans,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,BMARLINATL,Moderate,1.04331151550005
+absolute_theta,A,FREE2019::BOCACCSPCOAST,CVA_BASE_0495 | CVA_BASE_0496,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,BOCACCSPCOAST,High,0.182168127706907
+absolute_theta,A,FREE2019::BSBASSMATLC,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,BSBASSMATLC,Moderate,0.106921453283955
+absolute_theta,A,FREE2019::BSBASSSATL,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,BSBASSSATL,Low,0.232185135118865
+absolute_theta,A,FREE2019::CHILISPCOAST,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,CHILISPCOAST,Moderate,0.439248451600349
+absolute_theta,A,Free_TableS3::COD5Zjm,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,COD5Zjm,Moderate,0.149328465920149
+absolute_theta,A,FREE2019::CROCKPCOAST,CVA_BASE_0497 | CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,CROCKPCOAST,High,0.0158543193188378
+absolute_theta,A,FREE2019::DKROCKPCOAST,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,DKROCKPCOAST,Moderate,0.12678680608621
+absolute_theta,A,FREE2019::DSOLEPCOAST,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,DSOLEPCOAST,Low,0.0528514730409609
+absolute_theta,A,FREE2019::ESOLEPCOAST,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,ESOLEPCOAST,Low,0.0684713858244556
+absolute_theta,A,FREE2019::FLSOLEBSAI,CVA_BASE_0014,Hippoglossoides elassodon,Bering Sea,Bering Sea,Spencer et al. 2019,FLSOLEBSAI,High,0.0851712183949845
+absolute_theta,A,Free_TableS3::GAGSATLC,CVA_BASE_0397,Mycteroperca microlepis,US Southeast,US Southeast,Craig et al. 2025,GAGSATLC,High,0.363689578448177
+absolute_theta,A,FREE2019::GOPHERSPCOAST,CVA_BASE_0483,Sebastes carnatus,California Current,California Current,McClure et al. 2023,GOPHERSPCOAST,Moderate,0.147852762611756
+absolute_theta,A,Free_TableS3::GRAMBERGM,CVA_BASE_0118,Seriola dumerili,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRAMBERGM,Low,0.158320725641699
+absolute_theta,A,Free_TableS3::GRAMBERSATLC,CVA_BASE_0414,Seriola dumerili,US Southeast,US Southeast,Craig et al. 2025,GRAMBERSATLC,Low,0.351254280759082
+absolute_theta,A,Free_TableS3::GTRIGGM,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GTRIGGM,Low,0.398320382314878
+absolute_theta,A,FREE2019::HAD4X5Y,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,HAD4X5Y,Low,0.0221205344279009
+absolute_theta,A,FREE2019::HERRNWATLC,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,HERRNWATLC,Low,0.168574943336579
+absolute_theta,A,FREE2019::HERRTOG,CVA_BASE_0011,Clupea pallasii pallasii,Bering Sea,Bering Sea,Spencer et al. 2019,HERRTOG,High,0.0510405670436944
+absolute_theta,A,FREE2019::KELPGREENLINGORECOAST,CVA_BASE_0446,Hexagrammos decagrammus,California Current,California Current,McClure et al. 2023,KELPGREENLINGORECOAST,Moderate,0.467610273261813
+absolute_theta,A,FREE2019::LINGCODNPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODNPCOAST,Moderate,0.0687966213616177
+absolute_theta,A,FREE2019::LINGCODSPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODSPCOAST,Moderate,0.322418024629851
+absolute_theta,A,FREE2019::LISQUIDATLC,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,LISQUIDATLC,Low,0.162580901359359
+absolute_theta,A,Free_TableS3::MENATGM,CVA_BASE_0055,Brevoortia patronus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MENATGM,Low,0.223818605582339
+absolute_theta,A,FREE2019::MENATLAN,CVA_BASE_0281,Brevoortia tyrannus,US Northeast,US Northeast,Hare et al. 2016,MENATLAN,Low,0.129945546722498
+absolute_theta,A,FREE2019::MONKGOMNGB,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKGOMNGB,Low,0.472967754341258
+absolute_theta,A,FREE2019::MONKSGBMATL,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKSGBMATL,Low,0.100031737983572
+absolute_theta,A,Free_TableS3::MUTSNAPSATLCGM,CVA_BASE_0089,Lutjanus analis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MUTSNAPSATLCGM,Low,0.0384543514300364
+absolute_theta,A,FREE2019::NRSOLEEBSAI,CVA_BASE_0017,Lepidopsetta polyxystra,Bering Sea,Bering Sea,Spencer et al. 2019,NRSOLEEBSAI,High,0.16496339770602
+absolute_theta,A,FREE2019::PANDALGOM,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,PANDALGOM,High,0.245483924949073
+absolute_theta,A,FREE2019::PERCHEBSAI,CVA_BASE_0032,Sebastes alutus,Bering Sea,Bering Sea,Spencer et al. 2019,PERCHEBSAI,High,0.597995360425776
+absolute_theta,A,Free_TableS3::PHAKEPCOAST,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,PHAKEPCOAST,Low,1.08440055011383
+absolute_theta,A,FREE2019::POLL5YZ,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,POLL5YZ,Moderate,0.0131009105145413
+absolute_theta,A,FREE2019::POPERCHPCOAST,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,POPERCHPCOAST,High,0.0614757410737606
+absolute_theta,A,FREE2019::PSOLEPCOAST,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,PSOLEPCOAST,Moderate,0.0547231660743219
+absolute_theta,A,Free_TableS3::QUAHATLC,CVA_BASE_0279,Arctica islandica,US Northeast,US Northeast,Hare et al. 2016,QUAHATLC,Very high,0.687315753128009
+absolute_theta,A,Free_TableS3::RGROUPGM,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,RGROUPGM,Moderate,0.0543178062075147
+absolute_theta,A,FREE2019::RGROUPSATL,CVA_BASE_0374,Epinephelus morio,US Southeast,US Southeast,Craig et al. 2025,RGROUPSATL,High,0.236911825693319
+absolute_theta,A,FREE2019::RKCRABBB,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABBB,High,0.515893119763127
+absolute_theta,A,FREE2019::RKCRABPI,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABPI,High,0.200270929686684
+absolute_theta,A,FREE2019::RPORGYSATLC,CVA_BASE_0401,Pagrus pagrus,US Southeast,US Southeast,Craig et al. 2025,RPORGYSATLC,Moderate,0.369089404149741
+absolute_theta,A,FREE2019::RSNAPSATLC,CVA_BASE_0391,Lutjanus campechanus,US Southeast,US Southeast,Craig et al. 2025,RSNAPSATLC,Moderate,0.67153799388724
+absolute_theta,A,Free_TableS3::SAILWATL,HMS2025_54,Istiophorus platypterus,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SAILWATL,Moderate,0.352717375038994
+absolute_theta,A,FREE2019::SBELLYROCKPCOAST,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,SBELLYROCKPCOAST,Moderate,0.102589393248323
+absolute_theta,A,FREE2019::SCALL5ZMAB,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,SCALL5ZMAB,High,0.1609836956348
+absolute_theta,A,FREE2019::SKJWATL,HMS2025_55,Katsuwonus pelamis,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SKJWATL,Low,0.244224673238271
+absolute_theta,A,Free_TableS3::SNOWCRABBS,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,SNOWCRABBS,High,0.157305061890986
+absolute_theta,A,FREE2019::SNOWGROUPSATLC,CVA_BASE_0383,Hyporthodus niveatus,US Southeast,US Southeast,Craig et al. 2025,SNOWGROUPSATLC,High,0.264672224409928
+absolute_theta,A,FREE2019::SPANMACKSATLC,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SPANMACKSATLC,Low,0.476541494706618
+absolute_theta,A,FREE2019::STFLOUNNPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNNPCOAST,Low,0.0506866774842476
+absolute_theta,A,FREE2019::STFLOUNSPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNSPCOAST,Low,0.572084696909615
+absolute_theta,A,FREE2019::SURFMATLC,CVA_BASE_0342,Spisula solidissima,US Northeast,US Northeast,Hare et al. 2016,SURFMATLC,High,0.0742496628717989
+absolute_theta,A,Free_TableS3::TANNERCRABBSAI,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,TANNERCRABBSAI,High,1.28741952162307
+absolute_theta,A,FREE2019::TILEGM,CVA_BASE_0088,Lopholatilus chamaeleonticeps,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,TILEGM,Moderate,0.340821851278476
+absolute_theta,A,FREE2019::TILESATLC,CVA_BASE_0389,Lopholatilus chamaeleonticeps,US Southeast,US Southeast,Craig et al. 2025,TILESATLC,High,0.420312851103884
+absolute_theta,A,Free_TableS3::VSNAPGM,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,VSNAPGM,Low,0.369054494386712
+absolute_theta,A,FREE2019::VSNAPSATLC,CVA_BASE_0410,Rhomboplites aurorubens,US Southeast,US Southeast,Craig et al. 2025,VSNAPSATLC,Low,0.574298980817337
+absolute_theta,A,FREE2019::WHAKEGBGOM,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,WHAKEGBGOM,Moderate,0.265188533046057
+absolute_theta,A,FREE2019::WMARLINATL,HMS2025_57,Kajikia albida,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,WMARLINATL,Moderate,1.44536034244539
+absolute_theta,A,FREE2019::WPOLLAI,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLAI,Low,0.0624808099691286
+absolute_theta,A,FREE2019::WPOLLEBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLEBS,Low,0.00953243778656083
+absolute_theta,A,FREE2019::WPOLLWBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLWBS,Low,0.0463401710948147
+absolute_theta,A,FREE2019::WROCKPCOAST,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WROCKPCOAST,Moderate,0.139143128563719
+absolute_theta,A,FREE2019::YEGROUPGM,CVA_BASE_0082,Hyporthodus flavolimbatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YEGROUPGM,High,0.263997132396199
+absolute_theta,A,Free_TableS3::YELLGB,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLGB,Low,0.0762084739095855
+absolute_theta,A,FREE2019::YELLSNEMATL,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLSNEMATL,Low,0.598514078247103
+absolute_theta,A,FREE2019::YSOLEBSAI,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,YSOLEBSAI,High,0.137228556619172
+absolute_theta,A,FREE2019::YTROCKNPCOAST,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,YTROCKNPCOAST,High,0.40700663781341
+absolute_theta,A,FREE2019::YTSNAPSATLCGM,CVA_BASE_0102,Ocyurus chrysurus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YTSNAPSATLCGM,Low,0.129677086230422
+absolute_theta,A,Free_TableS3::ACADREDGOMGB,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,ACADREDGOMGB,Moderate,0.00911179041214116
+absolute_theta,A,Free_TableS3::AMPL5YZ,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,AMPL5YZ,Low,0.450228373019448
+absolute_theta,A,Free_TableS3::AUROCKPCOAST,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,AUROCKPCOAST,Moderate,0.619254889063738
+absolute_theta,A,Free_TableS3::GAGGM,CVA_BASE_0099,Mycteroperca microlepis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GAGGM,High,0.0405395192487999
+absolute_theta,A,Free_TableS3::GRSNAPGM,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRSNAPGM,Low,0.79398838182246
+absolute_theta,A,Free_TableS3::MACK5YCHATT,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,MACK5YCHATT,Moderate,0.187939876160568
+absolute_theta,A,Free_TableS3::SCUPNWATLC,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,SCUPNWATLC,Low,0.257221390010844
+absolute_theta,A,Free_TableS3::SFLOUNMATLC,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,SFLOUNMATLC,Low,0.370450774848836
+absolute_theta,A,Free_TableS3::SS_10190,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,SS_10190,Low,0.129307005772806
+absolute_theta,A,Free_TableS3::TILEMATLC,CVA_BASE_0313,Lopholatilus chamaeleonticeps,US Northeast,US Northeast,Hare et al. 2016,TILEMATLC,High,0.0483059633447991
+absolute_msy_change,B,FREE2019::ALBANATL,HMS2025_33,Thunnus alalunga,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,ALBANATL,Low,0.9490158809931207
+absolute_msy_change,B,FREE2019::ALPLAICBSAI,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ALPLAICBSAI,Low,6.25006319133133
+absolute_msy_change,B,FREE2019::ARFLOUNDBSAI,CVA_BASE_0004,Atheresthes stomias,Bering Sea,Bering Sea,Spencer et al. 2019,ARFLOUNDBSAI,Low,13.745748363756466
+absolute_msy_change,B,FREE2019::ARFLOUNDPCOAST,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,ARFLOUNDPCOAST,Low,5.3215411010958436
+absolute_msy_change,B,FREE2019::BLUEFISHATLC,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,BLUEFISHATLC,Moderate,0.21141797940699866
+absolute_msy_change,B,FREE2019::BMARLINATL,HMS2025_15,Makaira nigricans,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,BMARLINATL,High,50.91529145992143
+absolute_msy_change,B,FREE2019::BOCACCSPCOAST,CVA_BASE_0495 | CVA_BASE_0496,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,BOCACCSPCOAST,High,2.2940592158084434
+absolute_msy_change,B,FREE2019::BSBASSMATLC,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,BSBASSMATLC,High,4.169941446941246
+absolute_msy_change,B,FREE2019::BSBASSSATL,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,BSBASSSATL,Moderate,14.649289575521026
+absolute_msy_change,B,FREE2019::CHILISPCOAST,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,CHILISPCOAST,Moderate,3.011647606366833
+absolute_msy_change,B,Free_TableS3::COD5Zjm,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,COD5Zjm,Moderate,8.494519777202196
+absolute_msy_change,B,FREE2019::CROCKPCOAST,CVA_BASE_0497 | CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,CROCKPCOAST,High,0.14045585335699012
+absolute_msy_change,B,FREE2019::DKROCKPCOAST,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,DKROCKPCOAST,Moderate,1.2289478517272623
+absolute_msy_change,B,FREE2019::DSOLEPCOAST,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,DSOLEPCOAST,Low,0.4901144681884328
+absolute_msy_change,B,FREE2019::ESOLEPCOAST,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,ESOLEPCOAST,Low,0.6411887028215736
+absolute_msy_change,B,FREE2019::FLSOLEBSAI,CVA_BASE_0014,Hippoglossoides elassodon,Bering Sea,Bering Sea,Spencer et al. 2019,FLSOLEBSAI,Moderate,3.103296901404033
+absolute_msy_change,B,Free_TableS3::GAGSATLC,CVA_BASE_0397,Mycteroperca microlepis,US Southeast,US Southeast,Craig et al. 2025,GAGSATLC,Very high,28.176903807307717
+absolute_msy_change,B,FREE2019::GOPHERSPCOAST,CVA_BASE_0483,Sebastes carnatus,California Current,California Current,McClure et al. 2023,GOPHERSPCOAST,Moderate,2.524923501586992
+absolute_msy_change,B,Free_TableS3::GRAMBERGM,CVA_BASE_0118,Seriola dumerili,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRAMBERGM,Low,2.300195766510976
+absolute_msy_change,B,Free_TableS3::GRAMBERSATLC,CVA_BASE_0414,Seriola dumerili,US Southeast,US Southeast,Craig et al. 2025,GRAMBERSATLC,Moderate,21.3041148958624
+absolute_msy_change,B,Free_TableS3::GTRIGGM,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GTRIGGM,Low,5.726250369678023
+absolute_msy_change,B,FREE2019::HAD4X5Y,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,HAD4X5Y,Low,1.241392174548391
+absolute_msy_change,B,FREE2019::HERRNWATLC,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,HERRNWATLC,Low,10.738097566520738
+absolute_msy_change,B,FREE2019::HERRTOG,CVA_BASE_0011,Clupea pallasii pallasii,Bering Sea,Bering Sea,Spencer et al. 2019,HERRTOG,Low,2.1149824441078944
+absolute_msy_change,B,FREE2019::KELPGREENLINGORECOAST,CVA_BASE_0446,Hexagrammos decagrammus,California Current,California Current,McClure et al. 2023,KELPGREENLINGORECOAST,Moderate,1.900620995119081
+absolute_msy_change,B,FREE2019::LINGCODNPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODNPCOAST,Moderate,0.10304335374020153
+absolute_msy_change,B,FREE2019::LINGCODSPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODSPCOAST,Moderate,4.190154873806033
+absolute_msy_change,B,FREE2019::LISQUIDATLC,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,LISQUIDATLC,Low,6.710687998824295
+absolute_msy_change,B,Free_TableS3::MENATGM,CVA_BASE_0055,Brevoortia patronus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MENATGM,Low,2.9098407802312853
+absolute_msy_change,B,FREE2019::MENATLAN,CVA_BASE_0281,Brevoortia tyrannus,US Northeast,US Northeast,Hare et al. 2016,MENATLAN,Moderate,0.38460163650999835
+absolute_msy_change,B,FREE2019::MONKGOMNGB,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKGOMNGB,Low,47.53773840973336
+absolute_msy_change,B,FREE2019::MONKSGBMATL,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKSGBMATL,Low,4.824953624387201
+absolute_msy_change,B,Free_TableS3::MUTSNAPSATLCGM,CVA_BASE_0089,Lutjanus analis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MUTSNAPSATLCGM,Moderate,1.62916521461118
+absolute_msy_change,B,FREE2019::NRSOLEEBSAI,CVA_BASE_0017,Lepidopsetta polyxystra,Bering Sea,Bering Sea,Spencer et al. 2019,NRSOLEEBSAI,Low,5.7287223062909485
+absolute_msy_change,B,FREE2019::PANDALGOM,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,PANDALGOM,High,17.796058767631337
+absolute_msy_change,B,FREE2019::PERCHEBSAI,CVA_BASE_0032,Sebastes alutus,Bering Sea,Bering Sea,Spencer et al. 2019,PERCHEBSAI,Moderate,27.052100539992125
+absolute_msy_change,B,Free_TableS3::PHAKEPCOAST,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,PHAKEPCOAST,Low,11.627579143459347
+absolute_msy_change,B,FREE2019::POLL5YZ,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,POLL5YZ,Moderate,1.002366116651173
+absolute_msy_change,B,FREE2019::POPERCHPCOAST,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,POPERCHPCOAST,High,0.05737117954081771
+absolute_msy_change,B,FREE2019::PSOLEPCOAST,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,PSOLEPCOAST,Moderate,0.0479883323314792
+absolute_msy_change,B,Free_TableS3::QUAHATLC,CVA_BASE_0279,Arctica islandica,US Northeast,US Northeast,Hare et al. 2016,QUAHATLC,Very high,57.50570711458904
+absolute_msy_change,B,Free_TableS3::RGROUPGM,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,RGROUPGM,Moderate,0.7947195937470524
+absolute_msy_change,B,FREE2019::RGROUPSATL,CVA_BASE_0374,Epinephelus morio,US Southeast,US Southeast,Craig et al. 2025,RGROUPSATL,Very high,17.55120259374829
+absolute_msy_change,B,FREE2019::RKCRABBB,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABBB,Low,21.107172961203506
+absolute_msy_change,B,FREE2019::RKCRABPI,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABPI,Low,10.007834678205842
+absolute_msy_change,B,FREE2019::RPORGYSATLC,CVA_BASE_0401,Pagrus pagrus,US Southeast,US Southeast,Craig et al. 2025,RPORGYSATLC,High,22.254909168945474
+absolute_msy_change,B,FREE2019::RSNAPSATLC,CVA_BASE_0391,Lutjanus campechanus,US Southeast,US Southeast,Craig et al. 2025,RSNAPSATLC,High,58.139096551175086
+absolute_msy_change,B,Free_TableS3::SAILWATL,HMS2025_54,Istiophorus platypterus,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SAILWATL,High,13.921674896897724
+absolute_msy_change,B,FREE2019::SBELLYROCKPCOAST,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,SBELLYROCKPCOAST,Moderate,0.851735540848151
+absolute_msy_change,B,FREE2019::SCALL5ZMAB,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,SCALL5ZMAB,High,11.781481402424125
+absolute_msy_change,B,FREE2019::SKJWATL,HMS2025_55,Katsuwonus pelamis,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SKJWATL,Low,8.918990834496828
+absolute_msy_change,B,Free_TableS3::SNOWCRABBS,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,SNOWCRABBS,Low,4.35630947352729
+absolute_msy_change,B,FREE2019::SNOWGROUPSATLC,CVA_BASE_0383,Hyporthodus niveatus,US Southeast,US Southeast,Craig et al. 2025,SNOWGROUPSATLC,Very high,16.51928212143804
+absolute_msy_change,B,FREE2019::SPANMACKSATLC,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SPANMACKSATLC,Moderate,30.40659969416603
+absolute_msy_change,B,FREE2019::STFLOUNNPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNNPCOAST,Low,0.07071803131404762
+absolute_msy_change,B,FREE2019::STFLOUNSPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNSPCOAST,Low,10.461442560115284
+absolute_msy_change,B,FREE2019::SURFMATLC,CVA_BASE_0342,Spisula solidissima,US Northeast,US Northeast,Hare et al. 2016,SURFMATLC,High,3.924816735720613
+absolute_msy_change,B,Free_TableS3::TANNERCRABBSAI,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,TANNERCRABBSAI,Moderate,33.59185643554889
+absolute_msy_change,B,FREE2019::TILEGM,CVA_BASE_0088,Lopholatilus chamaeleonticeps,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,TILEGM,Moderate,5.0174984413192565
+absolute_msy_change,B,FREE2019::TILESATLC,CVA_BASE_0389,Lopholatilus chamaeleonticeps,US Southeast,US Southeast,Craig et al. 2025,TILESATLC,Very high,33.22759407574817
+absolute_msy_change,B,Free_TableS3::VSNAPGM,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,VSNAPGM,Low,5.43540572651275
+absolute_msy_change,B,FREE2019::VSNAPSATLC,CVA_BASE_0410,Rhomboplites aurorubens,US Southeast,US Southeast,Craig et al. 2025,VSNAPSATLC,Moderate,47.98935908119496
+absolute_msy_change,B,FREE2019::WHAKEGBGOM,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,WHAKEGBGOM,Moderate,23.255598902161793
+absolute_msy_change,B,FREE2019::WMARLINATL,HMS2025_57,Kajikia albida,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,WMARLINATL,High,43.206340201043844
+absolute_msy_change,B,FREE2019::WPOLLAI,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLAI,Low,2.3362284780194047
+absolute_msy_change,B,FREE2019::WPOLLEBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLEBS,Low,0.32087349415969496
+absolute_msy_change,B,FREE2019::WPOLLWBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLWBS,Low,1.3227012998162546
+absolute_msy_change,B,FREE2019::WROCKPCOAST,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WROCKPCOAST,Moderate,1.3581097568622187
+absolute_msy_change,B,FREE2019::YEGROUPGM,CVA_BASE_0082,Hyporthodus flavolimbatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YEGROUPGM,High,3.8814213738425503
+absolute_msy_change,B,Free_TableS3::YELLGB,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLGB,Low,4.6251341839930955
+absolute_msy_change,B,FREE2019::YELLSNEMATL,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLSNEMATL,Low,29.313355290311776
+absolute_msy_change,B,FREE2019::YSOLEBSAI,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,YSOLEBSAI,Low,5.224033650142836
+absolute_msy_change,B,FREE2019::YTROCKNPCOAST,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,YTROCKNPCOAST,High,2.1864756921613075
+absolute_msy_change,B,FREE2019::YTSNAPSATLCGM,CVA_BASE_0102,Ocyurus chrysurus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YTSNAPSATLCGM,Low,5.673024002328737
+absolute_msy_change,B,Free_TableS3::ACADREDGOMGB,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,ACADREDGOMGB,Moderate,0.7301417229367164
+absolute_msy_change,B,Free_TableS3::AMPL5YZ,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,AMPL5YZ,Low,28.771160670105374
+absolute_msy_change,B,Free_TableS3::AUROCKPCOAST,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,AUROCKPCOAST,Moderate,2.5064433534218526
+absolute_msy_change,B,Free_TableS3::GAGGM,CVA_BASE_0099,Mycteroperca microlepis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GAGGM,High,0.592899270224804
+absolute_msy_change,B,Free_TableS3::GRSNAPGM,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRSNAPGM,Low,11.722669019901529
+absolute_msy_change,B,Free_TableS3::MACK5YCHATT,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,MACK5YCHATT,Moderate,10.712954866526928
+absolute_msy_change,B,Free_TableS3::SCUPNWATLC,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,SCUPNWATLC,Moderate,9.84824378581038
+absolute_msy_change,B,Free_TableS3::SFLOUNMATLC,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,SFLOUNMATLC,Moderate,1.1816695566697815
+absolute_msy_change,B,Free_TableS3::SS_10190,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,SS_10190,Low,0.8678139137339743
+absolute_msy_change,B,Free_TableS3::TILEMATLC,CVA_BASE_0313,Lopholatilus chamaeleonticeps,US Northeast,US Northeast,Hare et al. 2016,TILEMATLC,High,2.7563203377625287
+absolute_projected_msy_change,C,FREE2019::ALBANATL,HMS2025_33,Thunnus alalunga,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,ALBANATL,Low,2.2498197633131856
+absolute_projected_msy_change,C,FREE2019::ALPLAICBSAI,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ALPLAICBSAI,Low,28.037124057008906
+absolute_projected_msy_change,C,FREE2019::ARFLOUNDBSAI,CVA_BASE_0004,Atheresthes stomias,Bering Sea,Bering Sea,Spencer et al. 2019,ARFLOUNDBSAI,Low,57.4357569981776
+absolute_projected_msy_change,C,FREE2019::ARFLOUNDPCOAST,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,ARFLOUNDPCOAST,Low,96.61268072789102
+absolute_projected_msy_change,C,FREE2019::BLUEFISHATLC,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,BLUEFISHATLC,Moderate,0.8818981006764507
+absolute_projected_msy_change,C,FREE2019::BMARLINATL,HMS2025_15,Makaira nigricans,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,BMARLINATL,High,147.80024453706838
+absolute_projected_msy_change,C,FREE2019::BOCACCSPCOAST,CVA_BASE_0495 | CVA_BASE_0496,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,BOCACCSPCOAST,High,25.984509430094445
+absolute_projected_msy_change,C,FREE2019::BSBASSMATLC,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,BSBASSMATLC,High,13.978061609311606
+absolute_projected_msy_change,C,FREE2019::BSBASSSATL,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,BSBASSSATL,Moderate,34.62502594829323
+absolute_projected_msy_change,C,FREE2019::CHILISPCOAST,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,CHILISPCOAST,Moderate,42.70279697568556
+absolute_projected_msy_change,C,Free_TableS3::COD5Zjm,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,COD5Zjm,Moderate,11.935448749797114
+absolute_projected_msy_change,C,FREE2019::CROCKPCOAST,CVA_BASE_0497 | CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,CROCKPCOAST,High,1.9326023449694498
+absolute_projected_msy_change,C,FREE2019::DKROCKPCOAST,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,DKROCKPCOAST,Moderate,16.85699678522912
+absolute_projected_msy_change,C,FREE2019::DSOLEPCOAST,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,DSOLEPCOAST,Low,6.715728878817977
+absolute_projected_msy_change,C,FREE2019::ESOLEPCOAST,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,ESOLEPCOAST,Low,8.78372480173974
+absolute_projected_msy_change,C,FREE2019::FLSOLEBSAI,CVA_BASE_0014,Hippoglossoides elassodon,Bering Sea,Bering Sea,Spencer et al. 2019,FLSOLEBSAI,Moderate,13.887070282438705
+absolute_projected_msy_change,C,Free_TableS3::GAGSATLC,CVA_BASE_0397,Mycteroperca microlepis,US Southeast,US Southeast,Craig et al. 2025,GAGSATLC,Very high,37.26955569041608
+absolute_projected_msy_change,C,FREE2019::GOPHERSPCOAST,CVA_BASE_0483,Sebastes carnatus,California Current,California Current,McClure et al. 2023,GOPHERSPCOAST,Moderate,18.023734565196776
+absolute_projected_msy_change,C,Free_TableS3::GRAMBERGM,CVA_BASE_0118,Seriola dumerili,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRAMBERGM,Low,15.099917612878011
+absolute_projected_msy_change,C,Free_TableS3::GRAMBERSATLC,CVA_BASE_0414,Seriola dumerili,US Southeast,US Southeast,Craig et al. 2025,GRAMBERSATLC,Moderate,56.78147890088434
+absolute_projected_msy_change,C,Free_TableS3::GTRIGGM,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GTRIGGM,Low,33.81311852560923
+absolute_projected_msy_change,C,FREE2019::HAD4X5Y,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,HAD4X5Y,Low,2.195889192193606
+absolute_projected_msy_change,C,FREE2019::HERRNWATLC,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,HERRNWATLC,Low,17.947989351048037
+absolute_projected_msy_change,C,FREE2019::HERRTOG,CVA_BASE_0011,Clupea pallasii pallasii,Bering Sea,Bering Sea,Spencer et al. 2019,HERRTOG,Low,6.875408252600251
+absolute_projected_msy_change,C,FREE2019::KELPGREENLINGORECOAST,CVA_BASE_0446,Hexagrammos decagrammus,California Current,California Current,McClure et al. 2023,KELPGREENLINGORECOAST,Moderate,44.68353946399969
+absolute_projected_msy_change,C,FREE2019::LINGCODNPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODNPCOAST,Moderate,9.193927218058487
+absolute_projected_msy_change,C,FREE2019::LINGCODSPCOAST,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,LINGCODSPCOAST,Moderate,50.203853174493354
+absolute_projected_msy_change,C,FREE2019::LISQUIDATLC,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,LISQUIDATLC,Low,16.88112653941029
+absolute_projected_msy_change,C,Free_TableS3::MENATGM,CVA_BASE_0055,Brevoortia patronus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MENATGM,Low,20.475907530065353
+absolute_projected_msy_change,C,FREE2019::MENATLAN,CVA_BASE_0281,Brevoortia tyrannus,US Northeast,US Northeast,Hare et al. 2016,MENATLAN,Moderate,15.183692695883838
+absolute_projected_msy_change,C,FREE2019::MONKGOMNGB,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKGOMNGB,Low,75.04529437477812
+absolute_projected_msy_change,C,FREE2019::MONKSGBMATL,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,MONKSGBMATL,Low,9.997161695179484
+absolute_projected_msy_change,C,Free_TableS3::MUTSNAPSATLCGM,CVA_BASE_0089,Lutjanus analis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,MUTSNAPSATLCGM,Moderate,4.5730111135983185
+absolute_projected_msy_change,C,FREE2019::NRSOLEEBSAI,CVA_BASE_0017,Lepidopsetta polyxystra,Bering Sea,Bering Sea,Spencer et al. 2019,NRSOLEEBSAI,Low,22.032157191158127
+absolute_projected_msy_change,C,FREE2019::PANDALGOM,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,PANDALGOM,High,28.489091546133704
+absolute_projected_msy_change,C,FREE2019::PERCHEBSAI,CVA_BASE_0032,Sebastes alutus,Bering Sea,Bering Sea,Spencer et al. 2019,PERCHEBSAI,Moderate,135.69728222003437
+absolute_projected_msy_change,C,Free_TableS3::PHAKEPCOAST,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,PHAKEPCOAST,Low,71.1784721553463
+absolute_projected_msy_change,C,FREE2019::POLL5YZ,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,POLL5YZ,Moderate,1.519052519561781
+absolute_projected_msy_change,C,FREE2019::POPERCHPCOAST,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,POPERCHPCOAST,High,7.132767603296641
+absolute_projected_msy_change,C,FREE2019::PSOLEPCOAST,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,PSOLEPCOAST,Moderate,6.32594821439421
+absolute_projected_msy_change,C,Free_TableS3::QUAHATLC,CVA_BASE_0279,Arctica islandica,US Northeast,US Northeast,Hare et al. 2016,QUAHATLC,Very high,101.7816643619257
+absolute_projected_msy_change,C,Free_TableS3::RGROUPGM,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,RGROUPGM,Moderate,5.766683482575397
+absolute_projected_msy_change,C,FREE2019::RGROUPSATL,CVA_BASE_0374,Epinephelus morio,US Southeast,US Southeast,Craig et al. 2025,RGROUPSATL,Very high,26.190582447315613
+absolute_projected_msy_change,C,FREE2019::RKCRABBB,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABBB,Low,54.13964346640906
+absolute_projected_msy_change,C,FREE2019::RKCRABPI,CVA_BASE_0026 | CVA_BASE_0027,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,RKCRABPI,Low,34.62669702616497
+absolute_projected_msy_change,C,FREE2019::RPORGYSATLC,CVA_BASE_0401,Pagrus pagrus,US Southeast,US Southeast,Craig et al. 2025,RPORGYSATLC,High,60.399581009486795
+absolute_projected_msy_change,C,FREE2019::RSNAPSATLC,CVA_BASE_0391,Lutjanus campechanus,US Southeast,US Southeast,Craig et al. 2025,RSNAPSATLC,High,57.753056237490576
+absolute_projected_msy_change,C,Free_TableS3::SAILWATL,HMS2025_54,Istiophorus platypterus,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SAILWATL,High,36.86038664971883
+absolute_projected_msy_change,C,FREE2019::SBELLYROCKPCOAST,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,SBELLYROCKPCOAST,Moderate,11.875457653422362
+absolute_projected_msy_change,C,FREE2019::SCALL5ZMAB,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,SCALL5ZMAB,High,18.65576563735876
+absolute_projected_msy_change,C,FREE2019::SKJWATL,HMS2025_55,Katsuwonus pelamis,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,SKJWATL,Low,24.04859406268049
+absolute_projected_msy_change,C,Free_TableS3::SNOWCRABBS,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,SNOWCRABBS,Low,22.166690779851695
+absolute_projected_msy_change,C,FREE2019::SNOWGROUPSATLC,CVA_BASE_0383,Hyporthodus niveatus,US Southeast,US Southeast,Craig et al. 2025,SNOWGROUPSATLC,Very high,40.34041909930849
+absolute_projected_msy_change,C,FREE2019::SPANMACKSATLC,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SPANMACKSATLC,Moderate,84.9085742230266
+absolute_projected_msy_change,C,FREE2019::STFLOUNNPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNNPCOAST,Low,6.282357305710064
+absolute_projected_msy_change,C,FREE2019::STFLOUNSPCOAST,CVA_BASE_0473,Platichthys stellatus,California Current,California Current,McClure et al. 2023,STFLOUNSPCOAST,Low,114.21016587757961
+absolute_projected_msy_change,C,FREE2019::SURFMATLC,CVA_BASE_0342,Spisula solidissima,US Northeast,US Northeast,Hare et al. 2016,SURFMATLC,High,8.377605271914708
+absolute_projected_msy_change,C,Free_TableS3::TANNERCRABBSAI,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,TANNERCRABBSAI,Moderate,87.92927403430775
+absolute_projected_msy_change,C,FREE2019::TILEGM,CVA_BASE_0088,Lopholatilus chamaeleonticeps,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,TILEGM,Moderate,42.05260647507526
+absolute_projected_msy_change,C,FREE2019::TILESATLC,CVA_BASE_0389,Lopholatilus chamaeleonticeps,US Southeast,US Southeast,Craig et al. 2025,TILESATLC,Very high,41.66648146002642
+absolute_projected_msy_change,C,Free_TableS3::VSNAPGM,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,VSNAPGM,Low,46.232527601805835
+absolute_projected_msy_change,C,FREE2019::VSNAPSATLC,CVA_BASE_0410,Rhomboplites aurorubens,US Southeast,US Southeast,Craig et al. 2025,VSNAPSATLC,Moderate,52.13147266212632
+absolute_projected_msy_change,C,FREE2019::WHAKEGBGOM,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,WHAKEGBGOM,Moderate,36.988099161073215
+absolute_projected_msy_change,C,FREE2019::WMARLINATL,HMS2025_57,Kajikia albida,Atlantic HMS,Atlantic HMS,Loughran et al. 2025,WMARLINATL,High,71.69489935284469
+absolute_projected_msy_change,C,FREE2019::WPOLLAI,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLAI,Low,8.587168595283169
+absolute_projected_msy_change,C,FREE2019::WPOLLEBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLEBS,Low,1.4475239448951607
+absolute_projected_msy_change,C,FREE2019::WPOLLWBS,CVA_BASE_0036,Theragra chalcogramma,Bering Sea,Bering Sea,Spencer et al. 2019,WPOLLWBS,Low,6.9885605471438295
+absolute_projected_msy_change,C,FREE2019::WROCKPCOAST,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WROCKPCOAST,Moderate,18.64150628219995
+absolute_projected_msy_change,C,FREE2019::YEGROUPGM,CVA_BASE_0082,Hyporthodus flavolimbatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YEGROUPGM,High,31.265957653706337
+absolute_projected_msy_change,C,Free_TableS3::YELLGB,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLGB,Low,6.531695571912037
+absolute_projected_msy_change,C,FREE2019::YELLSNEMATL,CVA_BASE_0310,Limanda ferruginea,US Northeast,US Northeast,Hare et al. 2016,YELLSNEMATL,Low,46.598334717607585
+absolute_projected_msy_change,C,FREE2019::YSOLEBSAI,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,YSOLEBSAI,Low,21.44841877760218
+absolute_projected_msy_change,C,FREE2019::YTROCKNPCOAST,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,YTROCKNPCOAST,High,69.02835422521161
+absolute_projected_msy_change,C,FREE2019::YTSNAPSATLCGM,CVA_BASE_0102,Ocyurus chrysurus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,YTSNAPSATLCGM,Low,13.998423080246924
+absolute_projected_msy_change,C,Free_TableS3::ACADREDGOMGB,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,ACADREDGOMGB,Moderate,1.1374094707235616
+absolute_projected_msy_change,C,Free_TableS3::AMPL5YZ,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,AMPL5YZ,Low,42.35063967105215
+absolute_projected_msy_change,C,Free_TableS3::AUROCKPCOAST,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,AUROCKPCOAST,Moderate,54.71544922907984
+absolute_projected_msy_change,C,Free_TableS3::GAGGM,CVA_BASE_0099,Mycteroperca microlepis,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GAGGM,High,4.273632282784406
+absolute_projected_msy_change,C,Free_TableS3::GRSNAPGM,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GRSNAPGM,Low,125.97460440094738
+absolute_projected_msy_change,C,Free_TableS3::MACK5YCHATT,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,MACK5YCHATT,Moderate,18.70827001726303
+absolute_projected_msy_change,C,Free_TableS3::SCUPNWATLC,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,SCUPNWATLC,Moderate,26.124737809079612
+absolute_projected_msy_change,C,Free_TableS3::SFLOUNMATLC,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,SFLOUNMATLC,Moderate,37.139570610382044
+absolute_projected_msy_change,C,Free_TableS3::SS_10190,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,SS_10190,Low,17.85419026827901
+absolute_projected_msy_change,C,Free_TableS3::TILEMATLC,CVA_BASE_0313,Lopholatilus chamaeleonticeps,US Northeast,US Northeast,Hare et al. 2016,TILEMATLC,High,4.2081936968810725

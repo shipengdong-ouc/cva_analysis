@@ -1,0 +1,24 @@
+display_group,display_label,historical_latitude,historical_depth,historical_southern_edge,historical_northern_edge,historical_habitat_occurrence,midcentury_projected,absolute_tha_change,absolute_theta,absolute_msy_change,absolute_projected_msy_change
+Aggregate CVA scores,Potential for distribution change,0.013,-0.050,0.004,-0.032,-0.140,-0.003,0.171,,,
+Aggregate CVA scores,Vulnerability,0.009,0.018,0.036,0.033,0.267**,-0.007,-0.233,,2.206,2.479
+Aggregate CVA scores,Exposure,0.249**,-0.031,0.193*,0.105,0.163,0.200,0.154,,2.997,13.890
+Aggregate CVA scores,Sensitivity,-0.030,0.028,0.011,0.025,0.276**,0.009,-0.193,0.014,2.008,1.373
+Sensitivity subscores,Sensitivity to temperature,-0.025,0.030,0.007,0.011,0.287**,0.048,-0.064,0.038,2.913*,3.384
+Sensitivity subscores,Adult mobility,-0.063*,-0.079,-0.023,-0.006,0.143,0.017,-0.187,0.030,2.786,4.220
+Sensitivity subscores,Dispersal of early life stages,0.058*,0.085,0.043,0.011,-0.030,0.033,-0.181,0.007,1.994,2.838
+Sensitivity subscores,Habitat specificity,0.029,0.055,0.046,0.045,0.205**,-0.004,-0.019,-0.042,-0.427,-5.749
+Sensitivity subscores,Other stressors,0.050,0.074,0.035,0.061*,0.099,-0.035,-0.200,-0.015,-2.002,-0.451
+Sensitivity subscores,Complexity in reproductive strategy,0.053*,0.053,0.059,0.069*,0.138,0.043,-0.306*,-0.030,-2.525,-5.539
+Sensitivity subscores,Spawning cycle,0.017,0.135,0.057,-0.001,0.088,0.051,-0.152,0.015,0.222,-0.364
+Sensitivity subscores,Sensitivity to ocean acidification,0.013,-0.010,0.028,0.014,0.224**,-0.031,0.011,0.064*,3.266*,4.976
+Sensitivity subscores,Early life history survival and settlement requirements,0.045,0.057,0.070*,0.035,0.001,-0.083,-0.005,-0.055,-3.176*,-9.324*
+Sensitivity subscores,Population growth rate,-0.069*,0.111,-0.010,-0.047,-0.037,0.113,-0.153,0.026,3.039,2.710
+Sensitivity subscores,Stock size/status,-0.062*,0.016,-0.057,0.046,0.246**,0.064,0.020,0.017,0.987,-2.097
+Sensitivity subscores,Prey specificity,0.005,-0.019,-0.030,0.033,-0.125,-0.029,-0.167,-0.029,-0.013,-3.532
+Exposure subscores,Salinity,0.243**,-0.380*,0.145,0.049,0.005,0.371,0.901*,,-4.885,0.666
+Exposure subscores,Sea surface temperature,0.069*,0.067,0.021,0.026,0.060,0.133,0.470**,,0.564,4.471
+Exposure subscores,Precipitation,0.126**,-0.203*,0.115**,0.033,0.014,-0.064,0.242,,-0.373,1.907
+Exposure subscores,Air temperature,0.056,-0.085,0.068*,0.018,0.025,-0.116,-0.277,,-2.377,0.651
+Exposure subscores,Ocean acidification,0.075,-0.215,0.116,0.080,0.184,0.506,-0.296,,-0.128,-3.968
+Exposure subscores,Currents,0.067,0.099,0.018,<0.001,0.068,0.048,0.804**,,4.511,6.897
+Exposure subscores,Sea level rise,0.022,-0.098,0.045,0.044,0.101,0.033,-0.383*,,-1.473,0.958

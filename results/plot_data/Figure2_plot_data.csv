@@ -1,0 +1,1071 @@
+endpoint,panel,empirical_record_id,cva_assessment_id,species,assessment_group,region,reference,DatasetCode,score,x
+historical_latitude,A,DISMAP20260601::EBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.08292316087597129
+historical_latitude,A,DISMAP20260601::EBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.16537916994773383
+historical_latitude,A,DISMAP20260601::EBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.18613723523634462
+historical_latitude,A,DISMAP20260601::EBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.6297024350189417
+historical_latitude,A,DISMAP20260601::EBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.08091216697619785
+historical_latitude,A,DISMAP20260601::EBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.1673204937441497
+historical_latitude,A,DISMAP20260601::EBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.11857909865341298
+historical_latitude,A,DISMAP20260601::EBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.4218438746268163
+historical_latitude,A,DISMAP20260601::EBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.7592141346094365
+historical_latitude,A,DISMAP20260601::EBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.20031227368368576
+historical_latitude,A,DISMAP20260601::EBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.16976153069499134
+historical_latitude,A,DISMAP20260601::ENBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.3700866450868432
+historical_latitude,A,DISMAP20260601::ENBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.3085176046082836
+historical_latitude,A,DISMAP20260601::ENBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.5553593492407458
+historical_latitude,A,DISMAP20260601::ENBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.05957893384528745
+historical_latitude,A,DISMAP20260601::ENBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.20088494438468274
+historical_latitude,A,DISMAP20260601::ENBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.36761171113147384
+historical_latitude,A,DISMAP20260601::ENBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.773762962491567
+historical_latitude,A,DISMAP20260601::ENBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.08496464846708562
+historical_latitude,A,DISMAP20260601::ENBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.6590702306460727
+historical_latitude,A,DISMAP20260601::ENBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.222692370801866
+historical_latitude,A,DISMAP20260601::ENBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.13158767054671472
+historical_latitude,A,DISMAP20260601::GMEX::Balistes capriscus,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.29772035159596655
+historical_latitude,A,DISMAP20260601::GMEX::Callinectes sapidus,CVA_BASE_0056,Callinectes sapidus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.15799553798817811
+historical_latitude,A,DISMAP20260601::GMEX::Epinephelus morio,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,Low,0.24803844999135194
+historical_latitude,A,DISMAP20260601::GMEX::Haemulon aurolineatum,CVA_BASE_0080,Haemulon aurolineatum,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.36593847187897666
+historical_latitude,A,DISMAP20260601::GMEX::Lagodon rhomboides,CVA_BASE_0086,Lagodon rhomboides,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,1.277455677456203
+historical_latitude,A,DISMAP20260601::GMEX::Lutjanus campechanus,CVA_BASE_0090,Lutjanus campechanus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.46840964431664744
+historical_latitude,A,DISMAP20260601::GMEX::Lutjanus griseus,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.7069792756076794
+historical_latitude,A,DISMAP20260601::GMEX::Lutjanus synagris,CVA_BASE_0092,Lutjanus synagris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.7134292008177034
+historical_latitude,A,DISMAP20260601::GMEX::Micropogonias undulatus,CVA_BASE_0095,Micropogonias undulatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.01675892742978391
+historical_latitude,A,DISMAP20260601::GMEX::Pristipomoides aquilonaris,CVA_BASE_0109,Pristipomoides aquilonaris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.049864771380942585
+historical_latitude,A,DISMAP20260601::GMEX::Rhizoprionodon terraenovae,CVA_BASE_0112,Rhizoprionodon terraenovae,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.5981879041375926
+historical_latitude,A,DISMAP20260601::GMEX::Rhomboplites aurorubens,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.20419555769707642
+historical_latitude,A,DISMAP20260601::HI::Aphareus rutilans,CVA_BASE_0525,Aphareus rutilans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.20737176777031863
+historical_latitude,A,DISMAP20260601::HI::Etelis carbunculus,CVA_BASE_0546,Etelis carbunculus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.37951791514754163
+historical_latitude,A,DISMAP20260601::HI::Etelis coruscans,CVA_BASE_0547,Etelis coruscans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.036753217286360496
+historical_latitude,A,DISMAP20260601::HI::Hyporthodus quernus,CVA_BASE_0552,Hyporthodus quernus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.286824670854422
+historical_latitude,A,DISMAP20260601::HI::Pristipomoides filamentosus,CVA_BASE_0578,Pristipomoides filamentosus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.2540632477619269
+historical_latitude,A,DISMAP20260601::HI::Pristipomoides sieboldii,CVA_BASE_0580,Pristipomoides sieboldii,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.1665480914278774
+historical_latitude,A,DISMAP20260601::HI::Pristipomoides zonatus,CVA_BASE_0581,Pristipomoides zonatus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.17980497753947589
+historical_latitude,A,DISMAP20260601::NBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.6125986246348987
+historical_latitude,A,DISMAP20260601::NBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,1.2218489915468354
+historical_latitude,A,DISMAP20260601::NBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.3643408046160559
+historical_latitude,A,DISMAP20260601::NBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.22208185297660776
+historical_latitude,A,DISMAP20260601::NBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.18023298491851136
+historical_latitude,A,DISMAP20260601::NBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.2137069612990885
+historical_latitude,A,DISMAP20260601::NBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.018912412599526363
+historical_latitude,A,DISMAP20260601::NBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.25624222253923534
+historical_latitude,A,DISMAP20260601::NBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.1485259060558235
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,0.3829042494541781
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.4272863637473492
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.71606166168052
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.9059825959300838
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.2480636161896257
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.4120163801788621
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.08322410408889169
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.513177412818763
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.16083860877576228
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.09900127755032173
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.009866619797563203
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.3193172167731291
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.4454259634404565
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,1.9122363107552047
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.54351793679146
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,5.497712799353849e-4
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,1.068859839195305
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.004479985715271
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.69058563530578
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.18804140767839073
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.48424959715497806
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.43418682928319186
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.5628334426384214
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Mustelus canis,CVA_BASE_0322,Mustelus canis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,1.6481833393418484
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Pandalus borealis,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.419603949646401
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.9359534006175423
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.7831694082418821
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.1261904119578574
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.321665099069385
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Pomatomus saltatrix,CVA_BASE_0332,Pomatomus saltatrix,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.012475105081122706
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5263039240398868
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.1720583238041229
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.06710303368999604
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.4377675851682383
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Stenotomus chrysops,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.8852948686434203
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.1706111668537318
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.0338671235594461
+historical_latitude,A,DISMAP20260601::NEUS_FAL::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.2547611802953753
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Alosa aestivalis,CVA_BASE_0270,Alosa aestivalis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,3.140700176258676
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.7197587858031227
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Alosa sapidissima,CVA_BASE_0273,Alosa sapidissima,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,0.986428243119768
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.140999926305291
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.21784100617752955
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.3015388347125807
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.6527208918313292
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.3933617177799675
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.33438050765326466
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8032113275852524
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.28356925150675494
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.10977388982819036
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.04437916224758709
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.880655350140394
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.6972738377769687
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,1.2428999078516796
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.5935451470011586
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.49923377104652644
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.094810124809861
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.7338588768412535
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.32551813430824694
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.5357001516097952
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.33665260406186803
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.5182208344356098
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.1433807454695426
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8090521652252747
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.45183941044538756
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,1.3787305598021078
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.6283068134432241
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.7819558222977676
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Scomber scombrus,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.9367869737099142
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.21422820559858735
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.22498891974193924
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.6660363709394588
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.5112419684431089
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.07778266269819767
+historical_latitude,A,DISMAP20260601::NEUS_SPR::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,1.1119710951248365
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.010561585138646
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,4.236380363514218
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.047019087446905417
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.3337206342058643
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.013905039151019594
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.58748753356857
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.3991226781770081
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.8255024202802019
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.7047094519741393
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.27432867108180403
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.051246910092562
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.37035892127213543
+historical_latitude,A,DISMAP20260601::SEUS_FAL::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.3443364007302847
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,1.7513604974918344
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,1.4371004805500505
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.16258105964126202
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.27692248317540447
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.7322284468983291
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.7898307593673337
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.31964187456637205
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.6234443569223984
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.7373767204101362
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.7528306562897811
+historical_latitude,A,DISMAP20260601::SEUS_SPR::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.9974783650998233
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,2.0530738138470532
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Callinectes sapidus,CVA_BASE_0359,Callinectes sapidus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,Moderate,0.11812515615387298
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.5012572986942843
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.05101970979837489
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.23391361887717466
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.05337340460165052
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.4229962367970792
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.15110866192763694
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.28730087543252125
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.0881860066618856
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.30226509868155205
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.5083637310625058
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.8520102251577448
+historical_latitude,A,DISMAP20260601::SEUS_SUM::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.064183154318058655
+historical_latitude,A,DISMAP20260601::WC_ANN::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,1.4363873561003473
+historical_latitude,A,DISMAP20260601::WC_ANN::Apostichopus californicus,CVA_BASE_0426,Apostichopus californicus,California,California,Frawley et al. 2025,WC_ANN,High,0.7738629911781061
+historical_latitude,A,DISMAP20260601::WC_ANN::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.8380228740954223
+historical_latitude,A,DISMAP20260601::WC_ANN::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.2108671978093142
+historical_latitude,A,DISMAP20260601::WC_ANN::Coryphaenoides acrolepis,CVA_BASE_0437,Coryphaenoides acrolepis,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.6724385337959973
+historical_latitude,A,DISMAP20260601::WC_ANN::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.5084443088586212
+historical_latitude,A,DISMAP20260601::WC_ANN::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,2.0348652126362055
+historical_latitude,A,DISMAP20260601::WC_ANN::Genyonemus lineatus,CVA_BASE_0444,Genyonemus lineatus,California,California,Frawley et al. 2025,WC_ANN,High,0.45068619736726134
+historical_latitude,A,DISMAP20260601::WC_ANN::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.520126638538464
+historical_latitude,A,DISMAP20260601::WC_ANN::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_ANN,High,1.3657810873784726
+historical_latitude,A,DISMAP20260601::WC_ANN::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.21417184010262247
+historical_latitude,A,DISMAP20260601::WC_ANN::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_ANN,High,4.027625102067098
+historical_latitude,A,DISMAP20260601::WC_ANN::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_ANN,High,0.13090244815541752
+historical_latitude,A,DISMAP20260601::WC_ANN::Pandalus platyceros,CVA_BASE_0465,Pandalus platyceros,California,California,Frawley et al. 2025,WC_ANN,Low,0.13323960813148972
+historical_latitude,A,DISMAP20260601::WC_ANN::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.9202715373678316
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.1693103915241494
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes aurora,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.5231803482694772
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.37322251217836566
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.11584072353510777
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.13425907086344324
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,2.6585945172310446
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,1.7532359920751048
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.3079895874708356
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.01734324069217763
+historical_latitude,A,DISMAP20260601::WC_ANN::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.9472991359908676
+historical_latitude,A,DISMAP20260601::WC_ANN::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.2995812937780329
+historical_latitude,A,DISMAP20260601::WC_TRI::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,0.9829160723904948
+historical_latitude,A,DISMAP20260601::WC_TRI::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.27624768262086263
+historical_latitude,A,DISMAP20260601::WC_TRI::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.8599886659727574
+historical_latitude,A,DISMAP20260601::WC_TRI::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,1.253767268456258
+historical_latitude,A,DISMAP20260601::WC_TRI::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,1.121735009341954
+historical_latitude,A,DISMAP20260601::WC_TRI::Gadus macrocephalus,CVA_BASE_0443,Gadus macrocephalus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.05237013996643469
+historical_latitude,A,DISMAP20260601::WC_TRI::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_TRI,High,2.021458987026371
+historical_latitude,A,DISMAP20260601::WC_TRI::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_TRI,High,0.8572558334142428
+historical_latitude,A,DISMAP20260601::WC_TRI::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.9930678199680543
+historical_latitude,A,DISMAP20260601::WC_TRI::Oncorhynchus tshawytscha,CVA_BASE_0462,Oncorhynchus tshawytscha,California Current,California Current,McClure et al. 2023,WC_TRI,High,3.451992676868649
+historical_latitude,A,DISMAP20260601::WC_TRI::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.00942082505525832
+historical_latitude,A,DISMAP20260601::WC_TRI::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_TRI,High,0.2680655218348136
+historical_latitude,A,DISMAP20260601::WC_TRI::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.3451570289911103
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.14925047037718286
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.7791345518785775
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes entomelas,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.6332720374664262
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.6436525238409416
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.3772728914051058
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.04247498076399836
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.7828618670484886
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.6656525021279336
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.098719765602766
+historical_latitude,A,DISMAP20260601::WC_TRI::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.36816728293796785
+historical_latitude,A,DISMAP20260601::WC_TRI::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.7039775739242842
+historical_latitude,A,DISMAP20260601::WC_TRI::Thaleichthys pacificus,CVA_BASE_0508,Thaleichthys pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,1.4065833043413036
+historical_depth,B,DISMAP20260601::EBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,24.393623333333323
+historical_depth,B,DISMAP20260601::EBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,6.001156666666674
+historical_depth,B,DISMAP20260601::EBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,15.78949333333334
+historical_depth,B,DISMAP20260601::EBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,23.777924666666678
+historical_depth,B,DISMAP20260601::EBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,1.2565713333333335
+historical_depth,B,DISMAP20260601::EBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,6.261326
+historical_depth,B,DISMAP20260601::EBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,6.272163666666671
+historical_depth,B,DISMAP20260601::EBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,6.500188999999999
+historical_depth,B,DISMAP20260601::EBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,9.913858000000005
+historical_depth,B,DISMAP20260601::EBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,12.848924666666662
+historical_depth,B,DISMAP20260601::EBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,9.313395333333332
+historical_depth,B,DISMAP20260601::ENBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,2.017266666666657
+historical_depth,B,DISMAP20260601::ENBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,4.583197999999996
+historical_depth,B,DISMAP20260601::ENBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,2.7769293333333422
+historical_depth,B,DISMAP20260601::ENBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,4.747200666666664
+historical_depth,B,DISMAP20260601::ENBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.7264599999999959
+historical_depth,B,DISMAP20260601::ENBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.1404923333333272
+historical_depth,B,DISMAP20260601::ENBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.8086170000000052
+historical_depth,B,DISMAP20260601::ENBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.3278740000000013
+historical_depth,B,DISMAP20260601::ENBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.2693939999999984
+historical_depth,B,DISMAP20260601::ENBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,4.794333999999999
+historical_depth,B,DISMAP20260601::ENBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,6.477445000000003
+historical_depth,B,DISMAP20260601::GMEX::Balistes capriscus,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,1.953240666666666
+historical_depth,B,DISMAP20260601::GMEX::Callinectes sapidus,CVA_BASE_0056,Callinectes sapidus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.7273016666666656
+historical_depth,B,DISMAP20260601::GMEX::Epinephelus morio,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,Low,4.417129333333335
+historical_depth,B,DISMAP20260601::GMEX::Haemulon aurolineatum,CVA_BASE_0080,Haemulon aurolineatum,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,1.7361766666666654
+historical_depth,B,DISMAP20260601::GMEX::Lagodon rhomboides,CVA_BASE_0086,Lagodon rhomboides,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,11.030541333333336
+historical_depth,B,DISMAP20260601::GMEX::Lutjanus campechanus,CVA_BASE_0090,Lutjanus campechanus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,2.60682933333333
+historical_depth,B,DISMAP20260601::GMEX::Lutjanus griseus,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,8.488131999999997
+historical_depth,B,DISMAP20260601::GMEX::Lutjanus synagris,CVA_BASE_0092,Lutjanus synagris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,6.898754
+historical_depth,B,DISMAP20260601::GMEX::Micropogonias undulatus,CVA_BASE_0095,Micropogonias undulatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,2.8453203333333335
+historical_depth,B,DISMAP20260601::GMEX::Pristipomoides aquilonaris,CVA_BASE_0109,Pristipomoides aquilonaris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,3.59992166666666
+historical_depth,B,DISMAP20260601::GMEX::Rhizoprionodon terraenovae,CVA_BASE_0112,Rhizoprionodon terraenovae,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,20.717880333333333
+historical_depth,B,DISMAP20260601::GMEX::Rhomboplites aurorubens,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,15.280854999999995
+historical_depth,B,DISMAP20260601::HI::Aphareus rutilans,CVA_BASE_0525,Aphareus rutilans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,40.00749333333334
+historical_depth,B,DISMAP20260601::HI::Etelis carbunculus,CVA_BASE_0546,Etelis carbunculus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.003949999999974807
+historical_depth,B,DISMAP20260601::HI::Etelis coruscans,CVA_BASE_0547,Etelis coruscans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,6.317389999999989
+historical_depth,B,DISMAP20260601::HI::Hyporthodus quernus,CVA_BASE_0552,Hyporthodus quernus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,10.438500000000005
+historical_depth,B,DISMAP20260601::HI::Pristipomoides filamentosus,CVA_BASE_0578,Pristipomoides filamentosus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,21.185473333333334
+historical_depth,B,DISMAP20260601::HI::Pristipomoides sieboldii,CVA_BASE_0580,Pristipomoides sieboldii,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,8.147973333333312
+historical_depth,B,DISMAP20260601::HI::Pristipomoides zonatus,CVA_BASE_0581,Pristipomoides zonatus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,14.105793333333338
+historical_depth,B,DISMAP20260601::NBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,4.690007333333334
+historical_depth,B,DISMAP20260601::NBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,1.485079666666671
+historical_depth,B,DISMAP20260601::NBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.037718000000001695
+historical_depth,B,DISMAP20260601::NBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,1.3919486666666714
+historical_depth,B,DISMAP20260601::NBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,1.1286846666666719
+historical_depth,B,DISMAP20260601::NBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.07102899999999934
+historical_depth,B,DISMAP20260601::NBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.4951410000000003
+historical_depth,B,DISMAP20260601::NBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,2.5309273333333344
+historical_depth,B,DISMAP20260601::NBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.7170440000000013
+historical_depth,B,DISMAP20260601::NEUS_FAL::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,11.325520333333344
+historical_depth,B,DISMAP20260601::NEUS_FAL::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,21.573783333333324
+historical_depth,B,DISMAP20260601::NEUS_FAL::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,16.493746999999985
+historical_depth,B,DISMAP20260601::NEUS_FAL::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,12.30018066666667
+historical_depth,B,DISMAP20260601::NEUS_FAL::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,44.49548999999999
+historical_depth,B,DISMAP20260601::NEUS_FAL::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.7113913333333386
+historical_depth,B,DISMAP20260601::NEUS_FAL::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,3.3000766666666834
+historical_depth,B,DISMAP20260601::NEUS_FAL::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,14.237063
+historical_depth,B,DISMAP20260601::NEUS_FAL::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,6.988501333333332
+historical_depth,B,DISMAP20260601::NEUS_FAL::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,15.246263333333332
+historical_depth,B,DISMAP20260601::NEUS_FAL::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,6.471640000000008
+historical_depth,B,DISMAP20260601::NEUS_FAL::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,44.59947
+historical_depth,B,DISMAP20260601::NEUS_FAL::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,7.706105000000008
+historical_depth,B,DISMAP20260601::NEUS_FAL::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,21.517233333333337
+historical_depth,B,DISMAP20260601::NEUS_FAL::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,2.2676766666666737
+historical_depth,B,DISMAP20260601::NEUS_FAL::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,14.673032
+historical_depth,B,DISMAP20260601::NEUS_FAL::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,10.494116666666667
+historical_depth,B,DISMAP20260601::NEUS_FAL::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,48.05222666666667
+historical_depth,B,DISMAP20260601::NEUS_FAL::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,10.044183333333336
+historical_depth,B,DISMAP20260601::NEUS_FAL::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,11.33041666666665
+historical_depth,B,DISMAP20260601::NEUS_FAL::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,6.864850000000018
+historical_depth,B,DISMAP20260601::NEUS_FAL::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,3.6349400000000003
+historical_depth,B,DISMAP20260601::NEUS_FAL::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,11.312043000000003
+historical_depth,B,DISMAP20260601::NEUS_FAL::Mustelus canis,CVA_BASE_0322,Mustelus canis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,13.309440999999996
+historical_depth,B,DISMAP20260601::NEUS_FAL::Pandalus borealis,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,8.070796666666666
+historical_depth,B,DISMAP20260601::NEUS_FAL::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,8.253726666666672
+historical_depth,B,DISMAP20260601::NEUS_FAL::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,20.298852999999994
+historical_depth,B,DISMAP20260601::NEUS_FAL::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,6.812565999999997
+historical_depth,B,DISMAP20260601::NEUS_FAL::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,3.768320000000017
+historical_depth,B,DISMAP20260601::NEUS_FAL::Pomatomus saltatrix,CVA_BASE_0332,Pomatomus saltatrix,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,5.901063333333333
+historical_depth,B,DISMAP20260601::NEUS_FAL::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,11.005382666666662
+historical_depth,B,DISMAP20260601::NEUS_FAL::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,9.955621666666666
+historical_depth,B,DISMAP20260601::NEUS_FAL::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,5.794083333333333
+historical_depth,B,DISMAP20260601::NEUS_FAL::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,41.23915
+historical_depth,B,DISMAP20260601::NEUS_FAL::Stenotomus chrysops,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,7.484908000000004
+historical_depth,B,DISMAP20260601::NEUS_FAL::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,54.816406666666666
+historical_depth,B,DISMAP20260601::NEUS_FAL::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,20.471219999999988
+historical_depth,B,DISMAP20260601::NEUS_FAL::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,3.611483666666672
+historical_depth,B,DISMAP20260601::NEUS_SPR::Alosa aestivalis,CVA_BASE_0270,Alosa aestivalis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,67.904279333333335
+historical_depth,B,DISMAP20260601::NEUS_SPR::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,71.044853
+historical_depth,B,DISMAP20260601::NEUS_SPR::Alosa sapidissima,CVA_BASE_0273,Alosa sapidissima,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,50.06483833333333
+historical_depth,B,DISMAP20260601::NEUS_SPR::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.21663999999998396
+historical_depth,B,DISMAP20260601::NEUS_SPR::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,11.557761999999997
+historical_depth,B,DISMAP20260601::NEUS_SPR::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.5279220000000038
+historical_depth,B,DISMAP20260601::NEUS_SPR::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,25.14788999999999
+historical_depth,B,DISMAP20260601::NEUS_SPR::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,56.92337433333333
+historical_depth,B,DISMAP20260601::NEUS_SPR::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,85.79654
+historical_depth,B,DISMAP20260601::NEUS_SPR::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,4.144090000000006
+historical_depth,B,DISMAP20260601::NEUS_SPR::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,6.544671333333326
+historical_depth,B,DISMAP20260601::NEUS_SPR::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,22.226110000000006
+historical_depth,B,DISMAP20260601::NEUS_SPR::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.2119566666666515
+historical_depth,B,DISMAP20260601::NEUS_SPR::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.3766099999999994
+historical_depth,B,DISMAP20260601::NEUS_SPR::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,21.189846666666654
+historical_depth,B,DISMAP20260601::NEUS_SPR::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,15.031210000000016
+historical_depth,B,DISMAP20260601::NEUS_SPR::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,18.52313000000001
+historical_depth,B,DISMAP20260601::NEUS_SPR::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,30.922380000000004
+historical_depth,B,DISMAP20260601::NEUS_SPR::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,7.301676999999998
+historical_depth,B,DISMAP20260601::NEUS_SPR::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,65.98756866666665
+historical_depth,B,DISMAP20260601::NEUS_SPR::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,14.751566666666662
+historical_depth,B,DISMAP20260601::NEUS_SPR::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,33.89212166666667
+historical_depth,B,DISMAP20260601::NEUS_SPR::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,12.785423333333313
+historical_depth,B,DISMAP20260601::NEUS_SPR::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,34.86777000000001
+historical_depth,B,DISMAP20260601::NEUS_SPR::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.36299999999999955
+historical_depth,B,DISMAP20260601::NEUS_SPR::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,7.490668333333332
+historical_depth,B,DISMAP20260601::NEUS_SPR::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.12527500000000202
+historical_depth,B,DISMAP20260601::NEUS_SPR::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,15.659400666666663
+historical_depth,B,DISMAP20260601::NEUS_SPR::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,45.18011000000001
+historical_depth,B,DISMAP20260601::NEUS_SPR::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,17.14960366666667
+historical_depth,B,DISMAP20260601::NEUS_SPR::Scomber scombrus,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,37.75615133333332
+historical_depth,B,DISMAP20260601::NEUS_SPR::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,7.097381333333331
+historical_depth,B,DISMAP20260601::NEUS_SPR::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,9.940303333333333
+historical_depth,B,DISMAP20260601::NEUS_SPR::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,4.267691999999997
+historical_depth,B,DISMAP20260601::NEUS_SPR::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,59.87231200000001
+historical_depth,B,DISMAP20260601::NEUS_SPR::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,18.437423333333328
+historical_depth,B,DISMAP20260601::NEUS_SPR::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,40.05202033333333
+historical_depth,B,DISMAP20260601::SEUS_FAL::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.3013316666666679
+historical_depth,B,DISMAP20260601::SEUS_FAL::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,2.7113293333333335
+historical_depth,B,DISMAP20260601::SEUS_FAL::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.5602079999999994
+historical_depth,B,DISMAP20260601::SEUS_FAL::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.29673700000000025
+historical_depth,B,DISMAP20260601::SEUS_FAL::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.3343971666666672
+historical_depth,B,DISMAP20260601::SEUS_FAL::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.5739336666666652
+historical_depth,B,DISMAP20260601::SEUS_FAL::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.22548850000000087
+historical_depth,B,DISMAP20260601::SEUS_FAL::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.5530445000000004
+historical_depth,B,DISMAP20260601::SEUS_FAL::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.0027178333333318
+historical_depth,B,DISMAP20260601::SEUS_FAL::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.2802316666666673
+historical_depth,B,DISMAP20260601::SEUS_FAL::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.2523894999999996
+historical_depth,B,DISMAP20260601::SEUS_FAL::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,2.1218115000000015
+historical_depth,B,DISMAP20260601::SEUS_FAL::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.4997216666666677
+historical_depth,B,DISMAP20260601::SEUS_SPR::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,2.0772536666666674
+historical_depth,B,DISMAP20260601::SEUS_SPR::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.5867556666666651
+historical_depth,B,DISMAP20260601::SEUS_SPR::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.6353516666666668
+historical_depth,B,DISMAP20260601::SEUS_SPR::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.5508083333333342
+historical_depth,B,DISMAP20260601::SEUS_SPR::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.8193379999999983
+historical_depth,B,DISMAP20260601::SEUS_SPR::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.8901484999999987
+historical_depth,B,DISMAP20260601::SEUS_SPR::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.41555466666666696
+historical_depth,B,DISMAP20260601::SEUS_SPR::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.5031686666666673
+historical_depth,B,DISMAP20260601::SEUS_SPR::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.13474283333333226
+historical_depth,B,DISMAP20260601::SEUS_SPR::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.9933131666666668
+historical_depth,B,DISMAP20260601::SEUS_SPR::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,3.0841216666666664
+historical_depth,B,DISMAP20260601::SEUS_SUM::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,5.255115333333336
+historical_depth,B,DISMAP20260601::SEUS_SUM::Callinectes sapidus,CVA_BASE_0359,Callinectes sapidus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,Moderate,0.8125623333333323
+historical_depth,B,DISMAP20260601::SEUS_SUM::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.9718634999999995
+historical_depth,B,DISMAP20260601::SEUS_SUM::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.16223450000000028
+historical_depth,B,DISMAP20260601::SEUS_SUM::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.8100400000000008
+historical_depth,B,DISMAP20260601::SEUS_SUM::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.30497283333333236
+historical_depth,B,DISMAP20260601::SEUS_SUM::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.682367666666666
+historical_depth,B,DISMAP20260601::SEUS_SUM::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.6544313333333331
+historical_depth,B,DISMAP20260601::SEUS_SUM::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,2.8812038333333323
+historical_depth,B,DISMAP20260601::SEUS_SUM::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.6524788333333316
+historical_depth,B,DISMAP20260601::SEUS_SUM::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.0960049999999999
+historical_depth,B,DISMAP20260601::SEUS_SUM::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.9623529999999985
+historical_depth,B,DISMAP20260601::SEUS_SUM::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.489721333333332
+historical_depth,B,DISMAP20260601::SEUS_SUM::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.0010936666666658823
+historical_depth,B,DISMAP20260601::WC_ANN::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,60.023276666666675
+historical_depth,B,DISMAP20260601::WC_ANN::Apostichopus californicus,CVA_BASE_0426,Apostichopus californicus,California,California,Frawley et al. 2025,WC_ANN,High,13.035210000000006
+historical_depth,B,DISMAP20260601::WC_ANN::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_ANN,High,13.743069999999989
+historical_depth,B,DISMAP20260601::WC_ANN::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.35383499999998946
+historical_depth,B,DISMAP20260601::WC_ANN::Coryphaenoides acrolepis,CVA_BASE_0437,Coryphaenoides acrolepis,California Current,California Current,McClure et al. 2023,WC_ANN,High,13.388233333333346
+historical_depth,B,DISMAP20260601::WC_ANN::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,44.31621666666666
+historical_depth,B,DISMAP20260601::WC_ANN::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,5.945389999999975
+historical_depth,B,DISMAP20260601::WC_ANN::Genyonemus lineatus,CVA_BASE_0444,Genyonemus lineatus,California,California,Frawley et al. 2025,WC_ANN,High,24.82490999999999
+historical_depth,B,DISMAP20260601::WC_ANN::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_ANN,High,105.34489000000002
+historical_depth,B,DISMAP20260601::WC_ANN::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_ANN,High,1.2310420000000022
+historical_depth,B,DISMAP20260601::WC_ANN::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_ANN,High,53.96771000000001
+historical_depth,B,DISMAP20260601::WC_ANN::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_ANN,High,10.963040000000007
+historical_depth,B,DISMAP20260601::WC_ANN::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_ANN,High,2.2321699999999964
+historical_depth,B,DISMAP20260601::WC_ANN::Pandalus platyceros,CVA_BASE_0465,Pandalus platyceros,California,California,Frawley et al. 2025,WC_ANN,Low,36.78810333333331
+historical_depth,B,DISMAP20260601::WC_ANN::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.3405400000000043
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_ANN,High,62.50883333333337
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes aurora,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.4998600000000124
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,14.47819666666669
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,23.429923333333306
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_ANN,High,79.52702333333332
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,6.487300000000005
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,47.175226666666674
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_ANN,High,17.64500000000001
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_ANN,High,4.0674000000000206
+historical_depth,B,DISMAP20260601::WC_ANN::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_ANN,High,53.20491666666669
+historical_depth,B,DISMAP20260601::WC_ANN::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_ANN,High,40.95661666666666
+historical_depth,B,DISMAP20260601::WC_TRI::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,16.289266666666634
+historical_depth,B,DISMAP20260601::WC_TRI::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_TRI,High,12.510566666666648
+historical_depth,B,DISMAP20260601::WC_TRI::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,9.141191333333339
+historical_depth,B,DISMAP20260601::WC_TRI::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.44330666666667184
+historical_depth,B,DISMAP20260601::WC_TRI::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,21.318579999999997
+historical_depth,B,DISMAP20260601::WC_TRI::Gadus macrocephalus,CVA_BASE_0443,Gadus macrocephalus,California Current,California Current,McClure et al. 2023,WC_TRI,High,5.715713333333355
+historical_depth,B,DISMAP20260601::WC_TRI::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_TRI,High,42.08490333333333
+historical_depth,B,DISMAP20260601::WC_TRI::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_TRI,High,24.804763333333327
+historical_depth,B,DISMAP20260601::WC_TRI::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,High,20.455833333333317
+historical_depth,B,DISMAP20260601::WC_TRI::Oncorhynchus tshawytscha,CVA_BASE_0462,Oncorhynchus tshawytscha,California Current,California Current,McClure et al. 2023,WC_TRI,High,33.80847
+historical_depth,B,DISMAP20260601::WC_TRI::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.1829999999999927
+historical_depth,B,DISMAP20260601::WC_TRI::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_TRI,High,7.905716666666649
+historical_depth,B,DISMAP20260601::WC_TRI::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_TRI,High,14.835116666666664
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_TRI,High,17.52023333333335
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,23.12424333333331
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes entomelas,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WC_TRI,High,77.75845666666666
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,84.07886666666664
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_TRI,High,35.44152333333335
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,60.29487333333333
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,13.39828
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_TRI,High,88.63504333333336
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_TRI,High,8.28115333333335
+historical_depth,B,DISMAP20260601::WC_TRI::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_TRI,High,52.968303333333324
+historical_depth,B,DISMAP20260601::WC_TRI::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_TRI,High,21.75275000000002
+historical_depth,B,DISMAP20260601::WC_TRI::Thaleichthys pacificus,CVA_BASE_0508,Thaleichthys pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,22.66742666666667
+historical_southern_edge,C,DISMAP20260601::EBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.046090295365637246
+historical_southern_edge,C,DISMAP20260601::EBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.3393513038569864
+historical_southern_edge,C,DISMAP20260601::EBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.5821541070931104
+historical_southern_edge,C,DISMAP20260601::EBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.15556212104014833
+historical_southern_edge,C,DISMAP20260601::EBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.2044897066532272
+historical_southern_edge,C,DISMAP20260601::EBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.2402779666161905
+historical_southern_edge,C,DISMAP20260601::EBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.5185868670767988
+historical_southern_edge,C,DISMAP20260601::EBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.28316438789747167
+historical_southern_edge,C,DISMAP20260601::EBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,1.1095755390154025
+historical_southern_edge,C,DISMAP20260601::EBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.31791570118666357
+historical_southern_edge,C,DISMAP20260601::EBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.22244468620340285
+historical_southern_edge,C,DISMAP20260601::ENBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.1449243333007857
+historical_southern_edge,C,DISMAP20260601::ENBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.1925224951506408
+historical_southern_edge,C,DISMAP20260601::ENBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.20520487539342724
+historical_southern_edge,C,DISMAP20260601::ENBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.03764371321243232
+historical_southern_edge,C,DISMAP20260601::ENBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.060089097648628353
+historical_southern_edge,C,DISMAP20260601::ENBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.25171050096702885
+historical_southern_edge,C,DISMAP20260601::ENBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.199653619120447
+historical_southern_edge,C,DISMAP20260601::ENBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.10074312240848116
+historical_southern_edge,C,DISMAP20260601::ENBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.20947343625476833
+historical_southern_edge,C,DISMAP20260601::ENBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.03627038193526744
+historical_southern_edge,C,DISMAP20260601::ENBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.024275640071508064
+historical_southern_edge,C,DISMAP20260601::GMEX::Balistes capriscus,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.04431272787676477
+historical_southern_edge,C,DISMAP20260601::GMEX::Callinectes sapidus,CVA_BASE_0056,Callinectes sapidus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.929724705256838
+historical_southern_edge,C,DISMAP20260601::GMEX::Epinephelus morio,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,Low,0.21062628085936907
+historical_southern_edge,C,DISMAP20260601::GMEX::Haemulon aurolineatum,CVA_BASE_0080,Haemulon aurolineatum,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.3087905221074294
+historical_southern_edge,C,DISMAP20260601::GMEX::Lagodon rhomboides,CVA_BASE_0086,Lagodon rhomboides,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,1.0010174631464608
+historical_southern_edge,C,DISMAP20260601::GMEX::Lutjanus campechanus,CVA_BASE_0090,Lutjanus campechanus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.358561932837393
+historical_southern_edge,C,DISMAP20260601::GMEX::Lutjanus griseus,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.1375716559977569
+historical_southern_edge,C,DISMAP20260601::GMEX::Lutjanus synagris,CVA_BASE_0092,Lutjanus synagris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.12661764089565608
+historical_southern_edge,C,DISMAP20260601::GMEX::Micropogonias undulatus,CVA_BASE_0095,Micropogonias undulatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.02877269866013421
+historical_southern_edge,C,DISMAP20260601::GMEX::Pristipomoides aquilonaris,CVA_BASE_0109,Pristipomoides aquilonaris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.20783353528411652
+historical_southern_edge,C,DISMAP20260601::GMEX::Rhizoprionodon terraenovae,CVA_BASE_0112,Rhizoprionodon terraenovae,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.5793785087841705
+historical_southern_edge,C,DISMAP20260601::GMEX::Rhomboplites aurorubens,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.17686829358891742
+historical_southern_edge,C,DISMAP20260601::HI::Aphareus rutilans,CVA_BASE_0525,Aphareus rutilans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.9513467533137003
+historical_southern_edge,C,DISMAP20260601::HI::Etelis carbunculus,CVA_BASE_0546,Etelis carbunculus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.15574255487435806
+historical_southern_edge,C,DISMAP20260601::HI::Etelis coruscans,CVA_BASE_0547,Etelis coruscans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.3580460305336075
+historical_southern_edge,C,DISMAP20260601::HI::Hyporthodus quernus,CVA_BASE_0552,Hyporthodus quernus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.09163728274521077
+historical_southern_edge,C,DISMAP20260601::HI::Pristipomoides filamentosus,CVA_BASE_0578,Pristipomoides filamentosus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.46454090592092
+historical_southern_edge,C,DISMAP20260601::HI::Pristipomoides sieboldii,CVA_BASE_0580,Pristipomoides sieboldii,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.041362635103293854
+historical_southern_edge,C,DISMAP20260601::HI::Pristipomoides zonatus,CVA_BASE_0581,Pristipomoides zonatus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.15618088194578306
+historical_southern_edge,C,DISMAP20260601::NBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.24501690709316648
+historical_southern_edge,C,DISMAP20260601::NBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.4850146590018696
+historical_southern_edge,C,DISMAP20260601::NBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.03354823707456234
+historical_southern_edge,C,DISMAP20260601::NBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,2.143147872786244e-4
+historical_southern_edge,C,DISMAP20260601::NBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.1322007790205859
+historical_southern_edge,C,DISMAP20260601::NBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.11151198495117143
+historical_southern_edge,C,DISMAP20260601::NBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.5145840413426583
+historical_southern_edge,C,DISMAP20260601::NBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.8344446161191925
+historical_southern_edge,C,DISMAP20260601::NBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.17084440964205783
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,0.10291050799454382
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.8168795011395034
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.8592602679497645
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.8744510890868966
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.15036424774139334
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.22236712433367245
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.6945499343357824
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.07832184136692888
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.20991298360456057
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.20752132781092314
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.26845299607195017
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5383123839155601
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.8993319197882244
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,2.851413749340935
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.7330248997686439
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.16815953813884477
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,2.2286163093651083
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5768244769291684
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.9786424792931214
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.06554232161695239
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.4948764157185437
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.3638840148256932
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.16221096535252144
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Mustelus canis,CVA_BASE_0322,Mustelus canis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,2.909657561510116
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Pandalus borealis,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.6232485241381696
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.6524744480128106
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,1.424834608397866
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.7871236205479946
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.17775264299174154
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Pomatomus saltatrix,CVA_BASE_0332,Pomatomus saltatrix,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.4718462564901813
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5631192602072375
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.1342607871580412
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.19320270010443608
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.6025513570874566
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Stenotomus chrysops,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,3.522696442875045
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.43203808132746246
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.10514176651475537
+historical_southern_edge,C,DISMAP20260601::NEUS_FAL::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.03368808267857304
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Alosa aestivalis,CVA_BASE_0270,Alosa aestivalis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,3.2611524838563852
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.6050167976980703
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Alosa sapidissima,CVA_BASE_0273,Alosa sapidissima,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,0.6087973618671043
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.14613192826085708
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.7312622637892616
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.087635181211027
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.66091160681205
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.030674509995201
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.8077636865357363
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.0660730104514542
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.6224566512298964
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.09042036250822605
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.20910356791418394
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.31325062704250684
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.9266978312085
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.36057085434723746
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.1923923670637251
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.1087996426429854
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.2257501967718554
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,3.8776636308925347
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.5054367754736262
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.5446784599779235
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8609930600564724
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.7166376439203646
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.2044813693538856
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.3938949291577885
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,1.0531466425653235
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,1.1739065727372378
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.3816886532291761
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8655719916274194
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Scomber scombrus,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.498957223254493
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.6270794959579149
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.45912319584825667
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.017451942835904788
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.6312784107741436
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.357430860844282
+historical_southern_edge,C,DISMAP20260601::NEUS_SPR::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.7148907330124388
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.7637783787754664
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,4.225313007613963
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.0772233775318014
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.13232154304463606
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.040690564637571924
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.4917685279024973
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.6075391946810917
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.8663267836557367
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.04212221585782672
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.28263466743707255
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.06623498745915768
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.016402177905242
+historical_southern_edge,C,DISMAP20260601::SEUS_FAL::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.06633807184167395
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.38468667538068857
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,3.203488459677125
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,1.1371259866780399
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.11238892413310708
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.20473222296941174
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.9807413882853737
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.8663912253789867
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.07092408346981927
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.1084780113252144
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.3850655546532771
+historical_southern_edge,C,DISMAP20260601::SEUS_SPR::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.4336126912174372
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.7105881190220167
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Callinectes sapidus,CVA_BASE_0359,Callinectes sapidus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,Moderate,0.9807457565259838
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.1865188161182445
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.17974021676055685
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.3245591217094947
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.09932864209058323
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.25293562264964464
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.7582997537412268
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.011883867142213234
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.2632696773017607
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.3069512169879616
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.02398471487551035
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,1.6182305252869256
+historical_southern_edge,C,DISMAP20260601::SEUS_SUM::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.4274712147307369
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,1.8661558395138655
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Apostichopus californicus,CVA_BASE_0426,Apostichopus californicus,California,California,Frawley et al. 2025,WC_ANN,High,0.3709940045276099
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.9897058002926755
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.5874782747605494
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Coryphaenoides acrolepis,CVA_BASE_0437,Coryphaenoides acrolepis,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.158320054466735
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.757197172461261
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,0.3540887041282872
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Genyonemus lineatus,CVA_BASE_0444,Genyonemus lineatus,California,California,Frawley et al. 2025,WC_ANN,High,1.0732408888134088
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.5564666742751285
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_ANN,High,0.5404389135750378
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.02477583084277768
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_ANN,High,3.7436558810362683
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_ANN,High,3.0516093442014025
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Pandalus platyceros,CVA_BASE_0465,Pandalus platyceros,California,California,Frawley et al. 2025,WC_ANN,Low,0.08749511492506912
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.923302057219523
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.26148934788854916
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes aurora,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.34347757014008096
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.5520847411854106
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.004092548867078
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.3037387856402347
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,6.7170684389248905
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,6.507184364465957e-4
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.7555565040458632
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_ANN,High,4.97000495964312
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.4728031583430834
+historical_southern_edge,C,DISMAP20260601::WC_ANN::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.5715128740242719
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,1.9419573460221926
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.5586685490378116
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.18674677607389611
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.3381825048651521
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,0.47062529778173
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Gadus macrocephalus,CVA_BASE_0443,Gadus macrocephalus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.13636860393091155
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.9060021146959016
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_TRI,High,2.3881548431734245
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.9460388817015968
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Oncorhynchus tshawytscha,CVA_BASE_0462,Oncorhynchus tshawytscha,California Current,California Current,McClure et al. 2023,WC_TRI,High,2.163376476982137
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.02353155754910574
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_TRI,High,2.531431986642353
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.37544332559664184
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.2480190242594347
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,1.5197874989046056
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes entomelas,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.013263441575602997
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,7.781938645874639
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.6547722705279284
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,2.068171399248577
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.3602172284668015
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.15548036223457729
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.712801711171096
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.6897700990774709
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.0183836650313296
+historical_southern_edge,C,DISMAP20260601::WC_TRI::Thaleichthys pacificus,CVA_BASE_0508,Thaleichthys pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.735284003768804
+historical_northern_edge,D,DISMAP20260601::EBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.7987396079713989
+historical_northern_edge,D,DISMAP20260601::EBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.047319281994546714
+historical_northern_edge,D,DISMAP20260601::EBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.16924177325889644
+historical_northern_edge,D,DISMAP20260601::EBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.50798631314278
+historical_northern_edge,D,DISMAP20260601::EBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.09666400988032109
+historical_northern_edge,D,DISMAP20260601::EBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,2.120578937865524
+historical_northern_edge,D,DISMAP20260601::EBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.41850121659589234
+historical_northern_edge,D,DISMAP20260601::EBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.7067700634076957
+historical_northern_edge,D,DISMAP20260601::EBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.12642503737770028
+historical_northern_edge,D,DISMAP20260601::EBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0.23164573471304806
+historical_northern_edge,D,DISMAP20260601::EBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,0.18505041170303826
+historical_northern_edge,D,DISMAP20260601::ENBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.44400958270777124
+historical_northern_edge,D,DISMAP20260601::ENBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.8645918082644428
+historical_northern_edge,D,DISMAP20260601::ENBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.7146055902533774
+historical_northern_edge,D,DISMAP20260601::ENBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.4001293764376115
+historical_northern_edge,D,DISMAP20260601::ENBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.5535556288104644
+historical_northern_edge,D,DISMAP20260601::ENBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.041592595616478434
+historical_northern_edge,D,DISMAP20260601::ENBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.14399324286728188
+historical_northern_edge,D,DISMAP20260601::ENBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.8953368404028268
+historical_northern_edge,D,DISMAP20260601::ENBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.2106875618432582
+historical_northern_edge,D,DISMAP20260601::ENBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.010431543615808891
+historical_northern_edge,D,DISMAP20260601::ENBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.12153336986364138
+historical_northern_edge,D,DISMAP20260601::GMEX::Balistes capriscus,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.1839385667413076
+historical_northern_edge,D,DISMAP20260601::GMEX::Callinectes sapidus,CVA_BASE_0056,Callinectes sapidus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.6084105650320168
+historical_northern_edge,D,DISMAP20260601::GMEX::Epinephelus morio,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,Low,0.23885868481849926
+historical_northern_edge,D,DISMAP20260601::GMEX::Haemulon aurolineatum,CVA_BASE_0080,Haemulon aurolineatum,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.2661227669408248
+historical_northern_edge,D,DISMAP20260601::GMEX::Lagodon rhomboides,CVA_BASE_0086,Lagodon rhomboides,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.1678742961080424
+historical_northern_edge,D,DISMAP20260601::GMEX::Lutjanus campechanus,CVA_BASE_0090,Lutjanus campechanus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.7351074657982473
+historical_northern_edge,D,DISMAP20260601::GMEX::Lutjanus griseus,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.25104950197205156
+historical_northern_edge,D,DISMAP20260601::GMEX::Lutjanus synagris,CVA_BASE_0092,Lutjanus synagris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,1.8927378741798186
+historical_northern_edge,D,DISMAP20260601::GMEX::Micropogonias undulatus,CVA_BASE_0095,Micropogonias undulatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.02615695958706965
+historical_northern_edge,D,DISMAP20260601::GMEX::Pristipomoides aquilonaris,CVA_BASE_0109,Pristipomoides aquilonaris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.5060439894746729
+historical_northern_edge,D,DISMAP20260601::GMEX::Rhizoprionodon terraenovae,CVA_BASE_0112,Rhizoprionodon terraenovae,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.02188072122370599
+historical_northern_edge,D,DISMAP20260601::GMEX::Rhomboplites aurorubens,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.27896229716994014
+historical_northern_edge,D,DISMAP20260601::HI::Aphareus rutilans,CVA_BASE_0525,Aphareus rutilans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.4434934695574775
+historical_northern_edge,D,DISMAP20260601::HI::Etelis carbunculus,CVA_BASE_0546,Etelis carbunculus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.11925793135194596
+historical_northern_edge,D,DISMAP20260601::HI::Etelis coruscans,CVA_BASE_0547,Etelis coruscans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.08376843356216312
+historical_northern_edge,D,DISMAP20260601::HI::Hyporthodus quernus,CVA_BASE_0552,Hyporthodus quernus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.3362061740157749
+historical_northern_edge,D,DISMAP20260601::HI::Pristipomoides filamentosus,CVA_BASE_0578,Pristipomoides filamentosus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.34252605700271843
+historical_northern_edge,D,DISMAP20260601::HI::Pristipomoides sieboldii,CVA_BASE_0580,Pristipomoides sieboldii,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,0.009048922110462598
+historical_northern_edge,D,DISMAP20260601::HI::Pristipomoides zonatus,CVA_BASE_0581,Pristipomoides zonatus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,0.03278390590254432
+historical_northern_edge,D,DISMAP20260601::NBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.32927207031609385
+historical_northern_edge,D,DISMAP20260601::NBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.7947379193916646
+historical_northern_edge,D,DISMAP20260601::NBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.4092353853681061
+historical_northern_edge,D,DISMAP20260601::NBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.3097363427728652
+historical_northern_edge,D,DISMAP20260601::NBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.11845149093546326
+historical_northern_edge,D,DISMAP20260601::NBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.036749520721571116
+historical_northern_edge,D,DISMAP20260601::NBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.038191593972115356
+historical_northern_edge,D,DISMAP20260601::NBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0.0042784722189281865
+historical_northern_edge,D,DISMAP20260601::NBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.02409149079565509
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,0.22876861628370193
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5213663298212268
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.1920713771756013
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.0389009062968384
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.04064730617014334
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.12613485765468369
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.36920611453172825
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.05399692762093622
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5138598916640618
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.06765935209912755
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.2608031942151001
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.001050093246149686
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.17003366771103146
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,1.410465760360033
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.0250032079315474
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.1139433885137322
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,0.3461086550623733
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.011981813436115374
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.441738793827092
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.3380499561192849
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.6949912226264487
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.22129218345505564
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,2.0087502132650172
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Mustelus canis,CVA_BASE_0322,Mustelus canis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.673439637159575
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Pandalus borealis,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.4204736316423876
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.21148140017609052
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.5602765605022029
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.26388867981552977
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5334923649437044
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Pomatomus saltatrix,CVA_BASE_0332,Pomatomus saltatrix,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.5675066765146468
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.06424182611152673
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.056649396358565696
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.1165671013424614
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,0.589603312346334
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Stenotomus chrysops,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.004426679071677597
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.32711506837698323
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,0.01679061326196063
+historical_northern_edge,D,DISMAP20260601::NEUS_FAL::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,0.3654202299997493
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Alosa aestivalis,CVA_BASE_0270,Alosa aestivalis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,2.2801959520534254
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.1912174101876474
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Alosa sapidissima,CVA_BASE_0273,Alosa sapidissima,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,1.0880013771692987
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.3196901129659224
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.8037154996993365
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.7448840181810326
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.9056932146539225
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.478811942219643
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8764833943844508
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.1521860930586243
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.3216270987648997
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.36437909527567314
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.49811987493642107
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.20215697894518314
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.40664440143835634
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.28116863179228346
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.8715353267762467
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.0769862222033808
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,0.1854181263600836
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.05002574226845269
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.11749983124106933
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.529811939974131
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.5269769086721396
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.6157914700673999
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.024070704999864745
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.1985126951691356
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.13672249327275665
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.6765695906259239
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.32006849422082695
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.051074326159081807
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Scomber scombrus,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.4125572068161532
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.4397171991294542
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.05551780714085197
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,0.11940026291334505
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.28682697130584245
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.02541394463630553
+historical_northern_edge,D,DISMAP20260601::NEUS_SPR::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,1.3922012513684834
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.6518531406252599
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.5908937205518328
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.09117601521636232
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.6511654903269388
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.007157386613002359
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.18721669549167785
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.079993951364699
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.1263994502385941
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.2656176322183583
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.338177633559404
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.24994044454550135
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.13197019075237648
+historical_northern_edge,D,DISMAP20260601::SEUS_FAL::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.719992783137414
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.47856431326846405
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.6535637172394644
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.2766944753416709
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.4967995355562067
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.18440350290376273
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.051296069888188356
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.25570433028854467
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.6134930927875644
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.7350683506681293
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.3337126314610046
+historical_northern_edge,D,DISMAP20260601::SEUS_SPR::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.21810465800824375
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,2.6629004578646516
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Callinectes sapidus,CVA_BASE_0359,Callinectes sapidus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,Moderate,0.1782989900134666
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.013356218473958847
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.23340250553828668
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.3660992329000621
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.04439512347031638
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.04453071791134988
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.19055632586029247
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.3883661722429963
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.20077462168221416
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.01973029343682242
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.15744765976094044
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.12083811228301045
+historical_northern_edge,D,DISMAP20260601::SEUS_SUM::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.34383462723943836
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,0.16874074469040323
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Apostichopus californicus,CVA_BASE_0426,Apostichopus californicus,California,California,Frawley et al. 2025,WC_ANN,High,1.6470237831095673
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.06573987954535454
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.5175102815130828
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Coryphaenoides acrolepis,CVA_BASE_0437,Coryphaenoides acrolepis,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.775624391333551
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.2815051149971737
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,0.3142660176843819
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Genyonemus lineatus,CVA_BASE_0444,Genyonemus lineatus,California,California,Frawley et al. 2025,WC_ANN,High,0.29092054149948865
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.7115285031567282
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_ANN,High,0.9910463442218145
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.13740760576304467
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.15501102806275213
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_ANN,High,0.15031359330551908
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Pandalus platyceros,CVA_BASE_0465,Pandalus platyceros,California,California,Frawley et al. 2025,WC_ANN,Low,0.24646647326608928
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.16404563190007337
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.03554231579965261
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes aurora,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.18320260710893876
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.8097033411794357
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.0763281380668488
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.9921396151608519
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,0.1333052777304573
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,6.951539118578232
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_ANN,High,8.392973122415754
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.04179163640948502
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.3606879069230118
+historical_northern_edge,D,DISMAP20260601::WC_ANN::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.2014391585508335
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,0.04217880673406427
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.009989953991343725
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.7088983617163365
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.11863959942574098
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,0.15429110279804092
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Gadus macrocephalus,CVA_BASE_0443,Gadus macrocephalus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.11222084143117428
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.6755061573076091
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_TRI,High,0.24748876703959155
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.024227872457529998
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Oncorhynchus tshawytscha,CVA_BASE_0462,Oncorhynchus tshawytscha,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.5817117675178665
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.2858007820899644
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_TRI,High,0.12291294119803808
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.3981658833293125
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.8166488501962235
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.24703875016717802
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes entomelas,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.2052427383215374
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.3675390350276899
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.11081770926450929
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.7138104187014562
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,1.6327998612479604
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_TRI,High,1.9293293817519128
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.1646824578646502
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.9065196557300936
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.10418766589575768
+historical_northern_edge,D,DISMAP20260601::WC_TRI::Thaleichthys pacificus,CVA_BASE_0508,Thaleichthys pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,0.30047625247119925
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,1.6774869845489593
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,11.20666131729603
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,0
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,3.997708956413426
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,4.371624560635656
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,14.62566563191467
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,12.67233483818153
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,3.4598000199925982
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,6.828012330569491
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,Very high,3.014289303690254
+historical_habitat_occurrence,E,DISMAP20260601::EBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,EBS,High,10.251069198702107
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Chionoecetes bairdi,CVA_BASE_0009,Chionoecetes bairdi,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,2.9118548174337677
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,5.896308620792579
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.06374075422065362
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,0.10206223485482724
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,3.4229362727256962
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,2.538268523814191
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,8.35177193519625
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,1.3489546323737556
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,0.169076683401026
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,Very high,2.229000695178618
+historical_habitat_occurrence,E,DISMAP20260601::ENBS::Reinhardtius hippoglossoides,CVA_BASE_0030,Reinhardtius hippoglossoides,Bering Sea,Bering Sea,Spencer et al. 2019,ENBS,High,13.410592519415895
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Balistes capriscus,CVA_BASE_0054,Balistes capriscus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,12.996648278751488
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Callinectes sapidus,CVA_BASE_0056,Callinectes sapidus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,7.886437166864512
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Epinephelus morio,CVA_BASE_0073,Epinephelus morio,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,Low,3.5111607662407174
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Haemulon aurolineatum,CVA_BASE_0080,Haemulon aurolineatum,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,6.00691292507507
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Lagodon rhomboides,CVA_BASE_0086,Lagodon rhomboides,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,2.1506878011312014
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Lutjanus campechanus,CVA_BASE_0090,Lutjanus campechanus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,11.686218373949675
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Lutjanus griseus,CVA_BASE_0091,Lutjanus griseus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,2.648208923957829
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Lutjanus synagris,CVA_BASE_0092,Lutjanus synagris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,16.0097060261155
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Micropogonias undulatus,CVA_BASE_0095,Micropogonias undulatus,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.09193957591415725
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Pristipomoides aquilonaris,CVA_BASE_0109,Pristipomoides aquilonaris,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,7.003700858878564
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Rhizoprionodon terraenovae,CVA_BASE_0112,Rhizoprionodon terraenovae,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,27.33980401741033
+historical_habitat_occurrence,E,DISMAP20260601::GMEX::Rhomboplites aurorubens,CVA_BASE_0113,Rhomboplites aurorubens,Gulf of Mexico,Gulf of Mexico,Quinlan et al. 2023,GMEX,High,0.7279519586621097
+historical_habitat_occurrence,E,DISMAP20260601::HI::Aphareus rutilans,CVA_BASE_0525,Aphareus rutilans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,6.022517764311945
+historical_habitat_occurrence,E,DISMAP20260601::HI::Etelis carbunculus,CVA_BASE_0546,Etelis carbunculus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,2.9346369820817175
+historical_habitat_occurrence,E,DISMAP20260601::HI::Etelis coruscans,CVA_BASE_0547,Etelis coruscans,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,1.6920549881645708
+historical_habitat_occurrence,E,DISMAP20260601::HI::Hyporthodus quernus,CVA_BASE_0552,Hyporthodus quernus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,5.013255003944134
+historical_habitat_occurrence,E,DISMAP20260601::HI::Pristipomoides filamentosus,CVA_BASE_0578,Pristipomoides filamentosus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,2.527078119274906
+historical_habitat_occurrence,E,DISMAP20260601::HI::Pristipomoides sieboldii,CVA_BASE_0580,Pristipomoides sieboldii,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,Moderate,10.973538297874184
+historical_habitat_occurrence,E,DISMAP20260601::HI::Pristipomoides zonatus,CVA_BASE_0581,Pristipomoides zonatus,Hawai'i Islands,Hawai'i Islands,Giddens et al. 2022,HI,High,5.37436308428213
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Chionoecetes opilio,CVA_BASE_0010,Chionoecetes opilio,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,3.4086261573841203
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Gadus macrocephalus,CVA_BASE_0013,Gadus macrocephalus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0.22527505682161664
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Hippoglossus stenolepis,CVA_BASE_0015,Hippoglossus stenolepis,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,1.3161158825619634
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Limanda aspera,CVA_BASE_0018,Limanda aspera,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,0
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Mallotus villosus,CVA_BASE_0019,Mallotus villosus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,13.126965290209258
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Myoxocephalus jaok,CVA_BASE_0020,Myoxocephalus jaok,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,5.3784419816159446
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Paralithodes camtschaticus,CVA_BASE_0026,Paralithodes camtschaticus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,3.185362484998433
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Platichthys stellatus,CVA_BASE_0028,Platichthys stellatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,High,3.5078544562222147
+historical_habitat_occurrence,E,DISMAP20260601::NBS::Pleuronectes quadrituberculatus,CVA_BASE_0029,Pleuronectes quadrituberculatus,Bering Sea,Bering Sea,Spencer et al. 2019,NBS,Very high,0
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,14.076948690009521
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,13.464132711457044
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,15.96893824276862
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,19.596415169600046
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,11.543497997669752
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,15.861285884996695
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,59.01201686436872
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,6.613482231327728
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,14.552972797583653
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,11.033715850811587
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,4.575808055234415
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,7.493871494361459
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.1363016123342007
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,2.8479326967469354
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,19.8856559368659
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,24.415183212796247
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Low,5.471238084865643
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.8689207602166857
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,8.656228237819096
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,10.239247357143466
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,2.1461245430663496
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,1.111662476465658
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,7.424791589039716
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Mustelus canis,CVA_BASE_0322,Mustelus canis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,11.421028501963276
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Pandalus borealis,CVA_BASE_0327,Pandalus borealis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,8.965697694196113
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,2.490305004999427
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,19.504352766307807
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,30.296849445719477
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,9.642861003827868
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Pomatomus saltatrix,CVA_BASE_0332,Pomatomus saltatrix,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,25.143265924734372
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,12.52748835971056
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,8.188368142220003
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,5.038889118196533
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Very high,4.046982552342904
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Stenotomus chrysops,CVA_BASE_0344,Stenotomus chrysops,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,8.329179104614488
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,5.554910087374809
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,High,19.07217353455056
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_FAL::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_FAL,Moderate,15.868400327522059
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Alosa aestivalis,CVA_BASE_0270,Alosa aestivalis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,22.11874166886624
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Alosa pseudoharengus,CVA_BASE_0272,Alosa pseudoharengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,8.434427236592068
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Alosa sapidissima,CVA_BASE_0273,Alosa sapidissima,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,25.797206619671346
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Amblyraja radiata,CVA_BASE_0274,Amblyraja radiata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,12.737153106432014
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Anarhichas lupus,CVA_BASE_0276,Anarhichas lupus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,19.224952678363668
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Centropristis striata,CVA_BASE_0289,Centropristis striata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,31.7642611333738
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Chaceon quinquedens,CVA_BASE_0290,Chaceon quinquedens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,3.0789595811326063
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Clupea harengus,CVA_BASE_0291,Clupea harengus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.7587395326251967
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Dipturus laevis,CVA_BASE_0296,Dipturus laevis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,75.24648003088127
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Doryteuthis pealeii,CVA_BASE_0297,Doryteuthis pealeii,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,21.409486613115213
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Gadus morhua,CVA_BASE_0298,Gadus morhua,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,21.136212587162852
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Glyptocephalus cynoglossus,CVA_BASE_0300,Glyptocephalus cynoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,11.221864158515283
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Hippoglossoides platessoides,CVA_BASE_0301,Hippoglossoides platessoides,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.15133283228689343
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Hippoglossus hippoglossus,CVA_BASE_0302,Hippoglossus hippoglossus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,5.5782240001195635
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Homarus americanus,CVA_BASE_0303,Homarus americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,15.249653369650584
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Illex illecebrosus,CVA_BASE_0304,Illex illecebrosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,21.82096968693527
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Leucoraja garmani,CVA_BASE_0308,Leucoraja garmani,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,12.336248970211122
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Leucoraja ocellata,CVA_BASE_0309,Leucoraja ocellata,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,37.269104342570046
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Limulus polyphemus,CVA_BASE_0311,Limulus polyphemus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Low,0.29392359432211523
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Lophius americanus,CVA_BASE_0312,Lophius americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,7.8389334467528275
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Malacoraja senta,CVA_BASE_0314,Malacoraja senta,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,0.1272912661055614
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Melanogrammus aeglefinus,CVA_BASE_0315,Melanogrammus aeglefinus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.659677802922599
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Merluccius albidus,CVA_BASE_0318,Merluccius albidus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,4.487217689913018
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Merluccius bilinearis,CVA_BASE_0319,Merluccius bilinearis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.1133387698160071
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Micropogonias undulatus,CVA_BASE_0320,Micropogonias undulatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,1.9681001103441134
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Paralichthys dentatus,CVA_BASE_0328,Paralichthys dentatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,11.737535385391284
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Peprilus triacanthus,CVA_BASE_0329,Peprilus triacanthus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,45.3046143216695
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Placopecten magellanicus,CVA_BASE_0330,Placopecten magellanicus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,20.0639028109291
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Pollachius virens,CVA_BASE_0331,Pollachius virens,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,32.4391867434826
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Pseudopleuronectes americanus,CVA_BASE_0333,Pseudopleuronectes americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,4.28263746786377
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Scomber scombrus,CVA_BASE_0337,Scomber scombrus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,44.72450926701411
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Scophthalmus aquosus,CVA_BASE_0340,Scophthalmus aquosus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,2.5045688587775228
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Sebastes fasciatus,CVA_BASE_0341,Sebastes fasciatus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,3.8995960135223386
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Squalus acanthias,CVA_BASE_0343,Squalus acanthias,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Very high,2.650901124161431
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Urophycis chuss,CVA_BASE_0347,Urophycis chuss,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,0.3326673449783213
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Urophycis tenuis,CVA_BASE_0348,Urophycis tenuis,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,High,16.750995950935565
+historical_habitat_occurrence,E,DISMAP20260601::NEUS_SPR::Zoarces americanus,CVA_BASE_0349,Zoarces americanus,US Northeast,US Northeast,Hare et al. 2016,NEUS_SPR,Moderate,9.709320735385884
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,66.6901425232233
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,5.922318380839053
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,50.63751238302084
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,3.231387567498656
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.5924076274565371
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,1.6507684269891465
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,2.1542400082264157
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,15.804776107496476
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0.3859448694460199
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_FAL::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_FAL,High,39.40673713211796
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,4.608726197777324
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,42.73683252557349
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,6.85087789665041
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,20.254556953112935
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,10.637048692838224
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0.12523601703293696
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SPR::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SPR,High,18.81059531472732
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Brevoortia tyrannus,CVA_BASE_0358,Brevoortia tyrannus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,12.129976006412878
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Callinectes sapidus,CVA_BASE_0359,Callinectes sapidus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,Moderate,8.451639437149506
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Caranx crysos,CVA_BASE_0360,Caranx crysos,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0.9512616176137634
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Centropristis striata,CVA_BASE_0366,Centropristis striata,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,29.9022860779246
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Cynoscion regalis,CVA_BASE_0371,Cynoscion regalis,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,7.297668637077981
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Lagodon rhomboides,CVA_BASE_0385,Lagodon rhomboides,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,9.66459094905031
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Leiostomus xanthurus,CVA_BASE_0386,Leiostomus xanthurus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Micropogonias undulatus,CVA_BASE_0394,Micropogonias undulatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Paralichthys lethostigma,CVA_BASE_0403,Paralichthys lethostigma,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,16.738695610327447
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Pomatomus saltatrix,CVA_BASE_0406,Pomatomus saltatrix,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,14.845516596131358
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Rhizoprionodon terraenovae,CVA_BASE_0409,Rhizoprionodon terraenovae,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Scomberomorus cavalla,CVA_BASE_0412,Scomberomorus cavalla,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,12.3997110982198
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Scomberomorus maculatus,CVA_BASE_0413,Scomberomorus maculatus,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,0
+historical_habitat_occurrence,E,DISMAP20260601::SEUS_SUM::Sphyrna tiburo,CVA_BASE_0419,Sphyrna tiburo,US Southeast,US Southeast,Craig et al. 2025,SEUS_SUM,High,17.88631215739931
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,0.9796014925212537
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Apostichopus californicus,CVA_BASE_0426,Apostichopus californicus,California,California,Frawley et al. 2025,WC_ANN,High,8.433605385119952
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_ANN,High,3.795821370581842
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.92801918341452
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Coryphaenoides acrolepis,CVA_BASE_0437,Coryphaenoides acrolepis,California Current,California Current,McClure et al. 2023,WC_ANN,High,3.116229555792116
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,3.107627127756807
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Very high,1.8602750626364295
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Genyonemus lineatus,CVA_BASE_0444,Genyonemus lineatus,California,California,Frawley et al. 2025,WC_ANN,High,0.7398088110369155
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.6204501220469449
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_ANN,High,2.19792036302246
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.23119025344903177
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_ANN,High,10.036882910201395
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_ANN,High,7.175500284955428
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Pandalus platyceros,CVA_BASE_0465,Pandalus platyceros,California,California,Frawley et al. 2025,WC_ANN,Low,11.618654365194574
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.5860726690108296
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_ANN,High,3.4312934825854624
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes aurora,CVA_BASE_0481,Sebastes aurora,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.681806940008813
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,1.760271836725924
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.1774895964385923
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_ANN,High,1.5516629568695817
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,12.415454261965447
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_ANN,Moderate,10.056238373280863
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_ANN,High,6.180844543372366
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_ANN,High,2.4635203286127503
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_ANN,High,0.12473520651203884
+historical_habitat_occurrence,E,DISMAP20260601::WC_ANN::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_ANN,High,7.319590954546918
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Anoplopoma fimbria,CVA_BASE_0425,Anoplopoma fimbria,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,0.5445395725453772
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Atheresthes stomias,CVA_BASE_0428,Atheresthes stomias,California Current,California Current,McClure et al. 2023,WC_TRI,High,3.673346735325589
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Citharichthys sordidus,CVA_BASE_0435,Citharichthys sordidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,7.835225094379316
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Doryteuthis opalescens,CVA_BASE_0439,Doryteuthis opalescens,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,33.580651960514665
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Eopsetta jordani,CVA_BASE_0441,Eopsetta jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Very high,1.0627844225825633
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Gadus macrocephalus,CVA_BASE_0443,Gadus macrocephalus,California Current,California Current,McClure et al. 2023,WC_TRI,High,3.2793542646282425
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Merluccius productus,CVA_BASE_0452,Merluccius productus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Metacarcinus magister,CVA_BASE_0454,Metacarcinus magister,California,California,Frawley et al. 2025,WC_TRI,High,34.61781414825454
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Microstomus pacificus,CVA_BASE_0455,Microstomus pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Oncorhynchus tshawytscha,CVA_BASE_0462,Oncorhynchus tshawytscha,California Current,California Current,McClure et al. 2023,WC_TRI,High,10.610634078352515
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Ophiodon elongatus,CVA_BASE_0463,Ophiodon elongatus,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.7279407247213654
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Pandalus jordani,CVA_BASE_0464,Pandalus jordani,California,California,Frawley et al. 2025,WC_TRI,High,34.891092970631796
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Parophrys vetulus,CVA_BASE_0472,Parophrys vetulus,California Current,California Current,McClure et al. 2023,WC_TRI,High,2.013207572977782
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes alutus,CVA_BASE_0480,Sebastes alutus,California Current,California Current,McClure et al. 2023,WC_TRI,High,4.110534604936078
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes crameri,CVA_BASE_0484,Sebastes crameri,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,4.651337536993605
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes entomelas,CVA_BASE_0486,Sebastes entomelas,California Current,California Current,McClure et al. 2023,WC_TRI,High,10.703089757115226
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes flavidus,CVA_BASE_0487,Sebastes flavidus,California Current,California Current,McClure et al. 2023,WC_TRI,High,19.61047713112125
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes goodei,CVA_BASE_0488,Sebastes goodei,California Current,California Current,McClure et al. 2023,WC_TRI,High,3.9343179821264505
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes helvomaculatus,CVA_BASE_0489,Sebastes helvomaculatus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,3.0300882475961854
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes jordani,CVA_BASE_0490,Sebastes jordani,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,15.779653336689115
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes paucispinis,CVA_BASE_0495,Sebastes paucispinis,California Current,California Current,McClure et al. 2023,WC_TRI,High,60.02165075093574
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastes pinniger,CVA_BASE_0498,Sebastes pinniger,California Current,California Current,McClure et al. 2023,WC_TRI,High,6.980001346892695
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Sebastolobus alascanus,CVA_BASE_0502,Sebastolobus alascanus,California Current,California Current,McClure et al. 2023,WC_TRI,High,4.3607029737396825
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Squalus suckleyi,CVA_BASE_0506,Squalus suckleyi,California Current,California Current,McClure et al. 2023,WC_TRI,High,0.7085235608858209
+historical_habitat_occurrence,E,DISMAP20260601::WC_TRI::Thaleichthys pacificus,CVA_BASE_0508,Thaleichthys pacificus,California Current,California Current,McClure et al. 2023,WC_TRI,Moderate,2.516065787291122

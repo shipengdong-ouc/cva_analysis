@@ -1,0 +1,337 @@
+figure,item,region,included
+Figure1,Prioritize stock assessments,Atlantic HMS,0
+Figure1,Prioritize stock assessments,South Atlantic,1
+Figure1,Prioritize stock assessments,California,0
+Figure1,Prioritize stock assessments,California Current,0
+Figure1,Prioritize stock assessments,Gulf of Mexico,0
+Figure1,Prioritize stock assessments,Northeast U.S. Shelf,0
+Figure1,Prioritize stock assessments,Pacific Islands,0
+Figure1,Prioritize stock assessments,Eastern Bering Sea,0
+Figure1,Inform management decisions,Atlantic HMS,0
+Figure1,Inform management decisions,South Atlantic,0
+Figure1,Inform management decisions,California,0
+Figure1,Inform management decisions,California Current,1
+Figure1,Inform management decisions,Gulf of Mexico,0
+Figure1,Inform management decisions,Northeast U.S. Shelf,0
+Figure1,Inform management decisions,Pacific Islands,0
+Figure1,Inform management decisions,Eastern Bering Sea,0
+Figure1,Identify need for precautionary approach,Atlantic HMS,0
+Figure1,Identify need for precautionary approach,South Atlantic,0
+Figure1,Identify need for precautionary approach,California,0
+Figure1,Identify need for precautionary approach,California Current,1
+Figure1,Identify need for precautionary approach,Gulf of Mexico,0
+Figure1,Identify need for precautionary approach,Northeast U.S. Shelf,0
+Figure1,Identify need for precautionary approach,Pacific Islands,0
+Figure1,Identify need for precautionary approach,Eastern Bering Sea,0
+Figure1,Prioritize fishing communities,Atlantic HMS,0
+Figure1,Prioritize fishing communities,South Atlantic,0
+Figure1,Prioritize fishing communities,California,1
+Figure1,Prioritize fishing communities,California Current,1
+Figure1,Prioritize fishing communities,Gulf of Mexico,0
+Figure1,Prioritize fishing communities,Northeast U.S. Shelf,0
+Figure1,Prioritize fishing communities,Pacific Islands,0
+Figure1,Prioritize fishing communities,Eastern Bering Sea,0
+Figure1,Identify habitats or life stages requiring protection,Atlantic HMS,1
+Figure1,Identify habitats or life stages requiring protection,South Atlantic,0
+Figure1,Identify habitats or life stages requiring protection,California,0
+Figure1,Identify habitats or life stages requiring protection,California Current,1
+Figure1,Identify habitats or life stages requiring protection,Gulf of Mexico,0
+Figure1,Identify habitats or life stages requiring protection,Northeast U.S. Shelf,0
+Figure1,Identify habitats or life stages requiring protection,Pacific Islands,0
+Figure1,Identify habitats or life stages requiring protection,Eastern Bering Sea,0
+Figure1,Identify environmental variables to include in stock assessment,Atlantic HMS,0
+Figure1,Identify environmental variables to include in stock assessment,South Atlantic,1
+Figure1,Identify environmental variables to include in stock assessment,California,0
+Figure1,Identify environmental variables to include in stock assessment,California Current,0
+Figure1,Identify environmental variables to include in stock assessment,Gulf of Mexico,1
+Figure1,Identify environmental variables to include in stock assessment,Northeast U.S. Shelf,0
+Figure1,Identify environmental variables to include in stock assessment,Pacific Islands,0
+Figure1,Identify environmental variables to include in stock assessment,Eastern Bering Sea,0
+Figure1,Inform strategic planning,Atlantic HMS,1
+Figure1,Inform strategic planning,South Atlantic,1
+Figure1,Inform strategic planning,California,1
+Figure1,Inform strategic planning,California Current,0
+Figure1,Inform strategic planning,Gulf of Mexico,0
+Figure1,Inform strategic planning,Northeast U.S. Shelf,0
+Figure1,Inform strategic planning,Pacific Islands,0
+Figure1,Inform strategic planning,Eastern Bering Sea,0
+Figure1,Identify management interventions,Atlantic HMS,1
+Figure1,Identify management interventions,South Atlantic,0
+Figure1,Identify management interventions,California,1
+Figure1,Identify management interventions,California Current,0
+Figure1,Identify management interventions,Gulf of Mexico,0
+Figure1,Identify management interventions,Northeast U.S. Shelf,0
+Figure1,Identify management interventions,Pacific Islands,1
+Figure1,Identify management interventions,Eastern Bering Sea,0
+Figure1,Guide management actions,Atlantic HMS,0
+Figure1,Guide management actions,South Atlantic,1
+Figure1,Guide management actions,California,0
+Figure1,Guide management actions,California Current,0
+Figure1,Guide management actions,Gulf of Mexico,1
+Figure1,Guide management actions,Northeast U.S. Shelf,1
+Figure1,Guide management actions,Pacific Islands,0
+Figure1,Guide management actions,Eastern Bering Sea,0
+Figure1,Assess vulnerability of fishing communities,Atlantic HMS,1
+Figure1,Assess vulnerability of fishing communities,South Atlantic,1
+Figure1,Assess vulnerability of fishing communities,California,0
+Figure1,Assess vulnerability of fishing communities,California Current,0
+Figure1,Assess vulnerability of fishing communities,Gulf of Mexico,1
+Figure1,Assess vulnerability of fishing communities,Northeast U.S. Shelf,0
+Figure1,Assess vulnerability of fishing communities,Pacific Islands,0
+Figure1,Assess vulnerability of fishing communities,Eastern Bering Sea,0
+Figure1,Prioritize species,Atlantic HMS,1
+Figure1,Prioritize species,South Atlantic,1
+Figure1,Prioritize species,California,1
+Figure1,Prioritize species,California Current,1
+Figure1,Prioritize species,Gulf of Mexico,0
+Figure1,Prioritize species,Northeast U.S. Shelf,0
+Figure1,Prioritize species,Pacific Islands,0
+Figure1,Prioritize species,Eastern Bering Sea,0
+Figure1,Contribute to ecosystem-based fishery management,Atlantic HMS,1
+Figure1,Contribute to ecosystem-based fishery management,South Atlantic,1
+Figure1,Contribute to ecosystem-based fishery management,California,1
+Figure1,Contribute to ecosystem-based fishery management,California Current,0
+Figure1,Contribute to ecosystem-based fishery management,Gulf of Mexico,0
+Figure1,Contribute to ecosystem-based fishery management,Northeast U.S. Shelf,1
+Figure1,Contribute to ecosystem-based fishery management,Pacific Islands,0
+Figure1,Contribute to ecosystem-based fishery management,Eastern Bering Sea,0
+Figure1,Prioritize research and data needs,Atlantic HMS,1
+Figure1,Prioritize research and data needs,South Atlantic,0
+Figure1,Prioritize research and data needs,California,1
+Figure1,Prioritize research and data needs,California Current,1
+Figure1,Prioritize research and data needs,Gulf of Mexico,1
+Figure1,Prioritize research and data needs,Northeast U.S. Shelf,1
+Figure1,Prioritize research and data needs,Pacific Islands,1
+Figure1,Prioritize research and data needs,Eastern Bering Sea,0
+Figure1,Inform management documents,Atlantic HMS,1
+Figure1,Inform management documents,South Atlantic,1
+Figure1,Inform management documents,California,1
+Figure1,Inform management documents,California Current,0
+Figure1,Inform management documents,Gulf of Mexico,1
+Figure1,Inform management documents,Northeast U.S. Shelf,1
+Figure1,Inform management documents,Pacific Islands,0
+Figure1,Inform management documents,Eastern Bering Sea,1
+FigureS1,Wave height,Pacific Islands,1
+FigureS1,Wave height,Atlantic HMS,0
+FigureS1,Wave height,Eastern Bering Sea,0
+FigureS1,Wave height,Northeast U.S. Shelf,0
+FigureS1,Wave height,California Current,0
+FigureS1,Wave height,California,0
+FigureS1,Wave height,Gulf of Mexico,0
+FigureS1,Wave height,South Atlantic,0
+FigureS1,Variability in surface temperature,Pacific Islands,0
+FigureS1,Variability in surface temperature,Atlantic HMS,0
+FigureS1,Variability in surface temperature,Eastern Bering Sea,0
+FigureS1,Variability in surface temperature,Northeast U.S. Shelf,1
+FigureS1,Variability in surface temperature,California Current,0
+FigureS1,Variability in surface temperature,California,0
+FigureS1,Variability in surface temperature,Gulf of Mexico,0
+FigureS1,Variability in surface temperature,South Atlantic,0
+FigureS1,Variability in surface salinity,Pacific Islands,0
+FigureS1,Variability in surface salinity,Atlantic HMS,0
+FigureS1,Variability in surface salinity,Eastern Bering Sea,0
+FigureS1,Variability in surface salinity,Northeast U.S. Shelf,1
+FigureS1,Variability in surface salinity,California Current,0
+FigureS1,Variability in surface salinity,California,0
+FigureS1,Variability in surface salinity,Gulf of Mexico,0
+FigureS1,Variability in surface salinity,South Atlantic,0
+FigureS1,Variability in precipitation,Pacific Islands,0
+FigureS1,Variability in precipitation,Atlantic HMS,0
+FigureS1,Variability in precipitation,Eastern Bering Sea,0
+FigureS1,Variability in precipitation,Northeast U.S. Shelf,1
+FigureS1,Variability in precipitation,California Current,0
+FigureS1,Variability in precipitation,California,0
+FigureS1,Variability in precipitation,Gulf of Mexico,0
+FigureS1,Variability in precipitation,South Atlantic,0
+FigureS1,Variability in pH,Pacific Islands,0
+FigureS1,Variability in pH,Atlantic HMS,0
+FigureS1,Variability in pH,Eastern Bering Sea,0
+FigureS1,Variability in pH,Northeast U.S. Shelf,1
+FigureS1,Variability in pH,California Current,0
+FigureS1,Variability in pH,California,0
+FigureS1,Variability in pH,Gulf of Mexico,0
+FigureS1,Variability in pH,South Atlantic,0
+FigureS1,Variability in air temperature,Pacific Islands,0
+FigureS1,Variability in air temperature,Atlantic HMS,0
+FigureS1,Variability in air temperature,Eastern Bering Sea,0
+FigureS1,Variability in air temperature,Northeast U.S. Shelf,1
+FigureS1,Variability in air temperature,California Current,0
+FigureS1,Variability in air temperature,California,0
+FigureS1,Variability in air temperature,Gulf of Mexico,0
+FigureS1,Variability in air temperature,South Atlantic,0
+FigureS1,Surface temperature gradient,Pacific Islands,0
+FigureS1,Surface temperature gradient,Atlantic HMS,1
+FigureS1,Surface temperature gradient,Eastern Bering Sea,0
+FigureS1,Surface temperature gradient,Northeast U.S. Shelf,0
+FigureS1,Surface temperature gradient,California Current,0
+FigureS1,Surface temperature gradient,California,0
+FigureS1,Surface temperature gradient,Gulf of Mexico,0
+FigureS1,Surface temperature gradient,South Atlantic,0
+FigureS1,Secondary productivity,Pacific Islands,0
+FigureS1,Secondary productivity,Atlantic HMS,0
+FigureS1,Secondary productivity,Eastern Bering Sea,1
+FigureS1,Secondary productivity,Northeast U.S. Shelf,0
+FigureS1,Secondary productivity,California Current,0
+FigureS1,Secondary productivity,California,0
+FigureS1,Secondary productivity,Gulf of Mexico,0
+FigureS1,Secondary productivity,South Atlantic,0
+FigureS1,Sea surface height,Pacific Islands,0
+FigureS1,Sea surface height,Atlantic HMS,0
+FigureS1,Sea surface height,Eastern Bering Sea,1
+FigureS1,Sea surface height,Northeast U.S. Shelf,0
+FigureS1,Sea surface height,California Current,0
+FigureS1,Sea surface height,California,0
+FigureS1,Sea surface height,Gulf of Mexico,0
+FigureS1,Sea surface height,South Atlantic,0
+FigureS1,Salinity,Pacific Islands,0
+FigureS1,Salinity,Atlantic HMS,0
+FigureS1,Salinity,Eastern Bering Sea,1
+FigureS1,Salinity,Northeast U.S. Shelf,0
+FigureS1,Salinity,California Current,0
+FigureS1,Salinity,California,0
+FigureS1,Salinity,Gulf of Mexico,0
+FigureS1,Salinity,South Atlantic,0
+FigureS1,Phenology of primary productivity,Pacific Islands,0
+FigureS1,Phenology of primary productivity,Atlantic HMS,0
+FigureS1,Phenology of primary productivity,Eastern Bering Sea,1
+FigureS1,Phenology of primary productivity,Northeast U.S. Shelf,0
+FigureS1,Phenology of primary productivity,California Current,0
+FigureS1,Phenology of primary productivity,California,0
+FigureS1,Phenology of primary productivity,Gulf of Mexico,0
+FigureS1,Phenology of primary productivity,South Atlantic,0
+FigureS1,Hypoxia,Pacific Islands,0
+FigureS1,Hypoxia,Atlantic HMS,0
+FigureS1,Hypoxia,Eastern Bering Sea,0
+FigureS1,Hypoxia,Northeast U.S. Shelf,0
+FigureS1,Hypoxia,California Current,0
+FigureS1,Hypoxia,California,0
+FigureS1,Hypoxia,Gulf of Mexico,1
+FigureS1,Hypoxia,South Atlantic,0
+FigureS1,Chlorophyll,Pacific Islands,1
+FigureS1,Chlorophyll,Atlantic HMS,0
+FigureS1,Chlorophyll,Eastern Bering Sea,0
+FigureS1,Chlorophyll,Northeast U.S. Shelf,0
+FigureS1,Chlorophyll,California Current,0
+FigureS1,Chlorophyll,California,0
+FigureS1,Chlorophyll,Gulf of Mexico,0
+FigureS1,Chlorophyll,South Atlantic,0
+FigureS1,Wind stress,Pacific Islands,1
+FigureS1,Wind stress,Atlantic HMS,1
+FigureS1,Wind stress,Eastern Bering Sea,0
+FigureS1,Wind stress,Northeast U.S. Shelf,0
+FigureS1,Wind stress,California Current,0
+FigureS1,Wind stress,California,0
+FigureS1,Wind stress,Gulf of Mexico,0
+FigureS1,Wind stress,South Atlantic,0
+FigureS1,Upwelling,Pacific Islands,0
+FigureS1,Upwelling,Atlantic HMS,0
+FigureS1,Upwelling,Eastern Bering Sea,0
+FigureS1,Upwelling,Northeast U.S. Shelf,0
+FigureS1,Upwelling,California Current,1
+FigureS1,Upwelling,California,1
+FigureS1,Upwelling,Gulf of Mexico,0
+FigureS1,Upwelling,South Atlantic,0
+FigureS1,Bottom salinity,Pacific Islands,1
+FigureS1,Bottom salinity,Atlantic HMS,1
+FigureS1,Bottom salinity,Eastern Bering Sea,0
+FigureS1,Bottom salinity,Northeast U.S. Shelf,0
+FigureS1,Bottom salinity,California Current,0
+FigureS1,Bottom salinity,California,0
+FigureS1,Bottom salinity,Gulf of Mexico,0
+FigureS1,Bottom salinity,South Atlantic,0
+FigureS1,Surface DO,Pacific Islands,1
+FigureS1,Surface DO,Atlantic HMS,1
+FigureS1,Surface DO,Eastern Bering Sea,0
+FigureS1,Surface DO,Northeast U.S. Shelf,0
+FigureS1,Surface DO,California Current,0
+FigureS1,Surface DO,California,0
+FigureS1,Surface DO,Gulf of Mexico,1
+FigureS1,Surface DO,South Atlantic,0
+FigureS1,Subsurface DO,Pacific Islands,0
+FigureS1,Subsurface DO,Atlantic HMS,1
+FigureS1,Subsurface DO,Eastern Bering Sea,0
+FigureS1,Subsurface DO,Northeast U.S. Shelf,0
+FigureS1,Subsurface DO,California Current,1
+FigureS1,Subsurface DO,California,1
+FigureS1,Subsurface DO,Gulf of Mexico,0
+FigureS1,Subsurface DO,South Atlantic,0
+FigureS1,Mixed layer depth,Pacific Islands,1
+FigureS1,Mixed layer depth,Atlantic HMS,1
+FigureS1,Mixed layer depth,Eastern Bering Sea,1
+FigureS1,Mixed layer depth,Northeast U.S. Shelf,0
+FigureS1,Mixed layer depth,California Current,0
+FigureS1,Mixed layer depth,California,0
+FigureS1,Mixed layer depth,Gulf of Mexico,0
+FigureS1,Mixed layer depth,South Atlantic,0
+FigureS1,Bottom temperature,Pacific Islands,1
+FigureS1,Bottom temperature,Atlantic HMS,1
+FigureS1,Bottom temperature,Eastern Bering Sea,1
+FigureS1,Bottom temperature,Northeast U.S. Shelf,0
+FigureS1,Bottom temperature,California Current,0
+FigureS1,Bottom temperature,California,0
+FigureS1,Bottom temperature,Gulf of Mexico,0
+FigureS1,Bottom temperature,South Atlantic,0
+FigureS1,Primary productivity,Pacific Islands,1
+FigureS1,Primary productivity,Atlantic HMS,1
+FigureS1,Primary productivity,Eastern Bering Sea,1
+FigureS1,Primary productivity,Northeast U.S. Shelf,0
+FigureS1,Primary productivity,California Current,0
+FigureS1,Primary productivity,California,0
+FigureS1,Primary productivity,Gulf of Mexico,1
+FigureS1,Primary productivity,South Atlantic,0
+FigureS1,Currents,Pacific Islands,1
+FigureS1,Currents,Atlantic HMS,0
+FigureS1,Currents,Eastern Bering Sea,1
+FigureS1,Currents,Northeast U.S. Shelf,1
+FigureS1,Currents,California Current,1
+FigureS1,Currents,California,0
+FigureS1,Currents,Gulf of Mexico,0
+FigureS1,Currents,South Atlantic,1
+FigureS1,Sea level rise,Pacific Islands,1
+FigureS1,Sea level rise,Atlantic HMS,0
+FigureS1,Sea level rise,Eastern Bering Sea,0
+FigureS1,Sea level rise,Northeast U.S. Shelf,1
+FigureS1,Sea level rise,California Current,1
+FigureS1,Sea level rise,California,1
+FigureS1,Sea level rise,Gulf of Mexico,1
+FigureS1,Sea level rise,South Atlantic,1
+FigureS1,Air temperature,Pacific Islands,0
+FigureS1,Air temperature,Atlantic HMS,0
+FigureS1,Air temperature,Eastern Bering Sea,1
+FigureS1,Air temperature,Northeast U.S. Shelf,1
+FigureS1,Air temperature,California Current,1
+FigureS1,Air temperature,California,1
+FigureS1,Air temperature,Gulf of Mexico,1
+FigureS1,Air temperature,South Atlantic,1
+FigureS1,Surface salinity,Pacific Islands,1
+FigureS1,Surface salinity,Atlantic HMS,1
+FigureS1,Surface salinity,Eastern Bering Sea,0
+FigureS1,Surface salinity,Northeast U.S. Shelf,1
+FigureS1,Surface salinity,California Current,1
+FigureS1,Surface salinity,California,1
+FigureS1,Surface salinity,Gulf of Mexico,1
+FigureS1,Surface salinity,South Atlantic,1
+FigureS1,Precipitation,Pacific Islands,1
+FigureS1,Precipitation,Atlantic HMS,1
+FigureS1,Precipitation,Eastern Bering Sea,1
+FigureS1,Precipitation,Northeast U.S. Shelf,1
+FigureS1,Precipitation,California Current,1
+FigureS1,Precipitation,California,1
+FigureS1,Precipitation,Gulf of Mexico,0
+FigureS1,Precipitation,South Atlantic,1
+FigureS1,pH,Pacific Islands,1
+FigureS1,pH,Atlantic HMS,1
+FigureS1,pH,Eastern Bering Sea,1
+FigureS1,pH,Northeast U.S. Shelf,1
+FigureS1,pH,California Current,1
+FigureS1,pH,California,1
+FigureS1,pH,Gulf of Mexico,1
+FigureS1,pH,South Atlantic,1
+FigureS1,Surface temperature,Pacific Islands,1
+FigureS1,Surface temperature,Atlantic HMS,1
+FigureS1,Surface temperature,Eastern Bering Sea,1
+FigureS1,Surface temperature,Northeast U.S. Shelf,1
+FigureS1,Surface temperature,California Current,1
+FigureS1,Surface temperature,California,1
+FigureS1,Surface temperature,Gulf of Mexico,1
+FigureS1,Surface temperature,South Atlantic,1

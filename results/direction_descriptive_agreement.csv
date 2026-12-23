@@ -1,0 +1,10 @@
+endpoint,correspondence,n,proportion
+msy_change_pct,CVA_more_negative,33,0.4024390243902439
+msy_change_pct,CVA_more_positive,18,0.21951219512195122
+msy_change_pct,concordant,31,0.3780487804878049
+projected_msy_change_pct,CVA_more_negative,40,0.4878048780487805
+projected_msy_change_pct,CVA_more_positive,17,0.2073170731707317
+projected_msy_change_pct,concordant,25,0.3048780487804878
+theta,CVA_more_negative,39,0.47560975609756095
+theta,CVA_more_positive,18,0.21951219512195122
+theta,concordant,25,0.3048780487804878

@@ -1,0 +1,4 @@
+endpoint,test_type,n,p_value,simulations,seed,q_value
+theta,fisher_exact_simulated,82,0.07269273072692731,10000,1501,0.10903909609039096
+msy_change_pct,fisher_exact_simulated,82,0.26917308269173085,10000,1501,0.26917308269173085
+projected_msy_change_pct,fisher_exact_simulated,82,0.057694230576942306,10000,1501,0.10903909609039096

@@ -1,0 +1,89 @@
+endpoint,assessment_group,region_or_assessment_group,predictor_id,n,n_species,n_cva_levels,n_display_levels,rho,p_value,status,reason,raw_column,response_transformation
+historical_latitude,Bering Sea,Eastern Bering Sea,dist_change_score,31,11,2,2,0.11918282365569904,0.5230864708969389,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,Gulf of Mexico,Gulf of Mexico,dist_change_score,12,12,2,2,0.13101394402234404,0.684848714427376,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,US Northeast,Northeast U.S. Shelf,dist_change_score,75,41,4,4,-0.006644615214594785,0.954881234259808,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,US Southeast,South Atlantic,dist_change_score,38,14,2,2,0.20239061213623227,0.22299523661330975,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,California,California,dist_change_score,7,5,2,2,0.408248290463863,0.36321746764912255,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,California Current,California Current,dist_change_score,44,25,3,3,0.0853610680443651,0.5816830953137633,ok,,latitude_shift_degrees,log1p(degrees)
+historical_latitude,Atlantic HMS,Atlantic HMS,dist_change_score,0,0,0,0,,,not_estimable,excluded_hms_historical_geographic_scope,latitude_shift_degrees,log1p(degrees)
+historical_latitude,Hawai'i Islands,Pacific Islands,dist_change_score,7,7,2,2,0.28867513459481287,0.5300916186704534,ok,,latitude_shift_degrees,log1p(degrees)
+historical_depth,Bering Sea,Eastern Bering Sea,dist_change_score,31,11,2,2,0.11123730207865244,0.5513453596600102,ok,,depth_shift_m,log1p(m)
+historical_depth,Gulf of Mexico,Gulf of Mexico,dist_change_score,12,12,2,2,-0.04367131467411468,0.892800448127626,ok,,depth_shift_m,log1p(m)
+historical_depth,US Northeast,Northeast U.S. Shelf,dist_change_score,75,41,4,4,-0.08663209701196616,0.4598791885547622,ok,,depth_shift_m,log1p(m)
+historical_depth,US Southeast,South Atlantic,dist_change_score,38,14,2,2,0.0224878457929147,0.893394325854991,ok,,depth_shift_m,log1p(m)
+historical_depth,California,California,dist_change_score,7,5,2,2,-0.6123724356957945,0.14381080871160384,ok,,depth_shift_m,log1p(m)
+historical_depth,California Current,California Current,dist_change_score,44,25,3,3,0.01012012662381648,0.9480160405276773,ok,,depth_shift_m,log1p(m)
+historical_depth,Atlantic HMS,Atlantic HMS,dist_change_score,0,0,0,0,,,not_estimable,excluded_hms_historical_geographic_scope,depth_shift_m,log1p(m)
+historical_depth,Hawai'i Islands,Pacific Islands,dist_change_score,7,7,2,2,0.4330127018922193,0.33182682121419543,ok,,depth_shift_m,log1p(m)
+historical_southern_edge,Bering Sea,Eastern Bering Sea,dist_change_score,31,11,2,2,-0.08740073734751264,0.6401238895466654,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,Gulf of Mexico,Gulf of Mexico,dist_change_score,12,12,2,2,-0.04367131467411468,0.892800448127626,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,US Northeast,Northeast U.S. Shelf,dist_change_score,75,41,4,4,-0.03531189820005521,0.7635918274423174,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,US Southeast,South Atlantic,dist_change_score,38,14,2,2,-0.12743112615984994,0.44581329491084754,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,California,California,dist_change_score,7,5,2,2,0.6123724356957945,0.14381080871160384,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,California Current,California Current,dist_change_score,44,25,3,3,0.026840335828382838,0.8626952433722418,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,Atlantic HMS,Atlantic HMS,dist_change_score,0,0,0,0,,,not_estimable,excluded_hms_historical_geographic_scope,southern_edge_shift_degrees,log1p(degrees)
+historical_southern_edge,Hawai'i Islands,Pacific Islands,dist_change_score,7,7,2,2,0,1,ok,,southern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,Bering Sea,Eastern Bering Sea,dist_change_score,31,11,2,2,0.03972760788523302,0.8319605999269811,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,Gulf of Mexico,Gulf of Mexico,dist_change_score,12,12,2,2,0.13101394402234404,0.684848714427376,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,US Northeast,Northeast U.S. Shelf,dist_change_score,75,41,4,4,-0.10377484412387464,0.37560827140949593,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,US Southeast,South Atlantic,dist_change_score,38,14,2,2,0.09744733176929701,0.5605484305313331,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,California,California,dist_change_score,7,5,2,2,0.2041241452319315,0.6606421552406505,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,California Current,California Current,dist_change_score,44,25,3,3,-0.22220278021857923,0.14714538359950302,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,Atlantic HMS,Atlantic HMS,dist_change_score,0,0,0,0,,,not_estimable,excluded_hms_historical_geographic_scope,northern_edge_shift_degrees,log1p(degrees)
+historical_northern_edge,Hawai'i Islands,Pacific Islands,dist_change_score,7,7,2,2,0.14433756729740643,0.757509387652179,ok,,northern_edge_shift_degrees,log1p(degrees)
+historical_habitat_occurrence,Bering Sea,Eastern Bering Sea,dist_change_score,31,11,2,2,-0.5643596422406029,9.429067481975278e-4,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,Gulf of Mexico,Gulf of Mexico,dist_change_score,12,12,2,2,0.13101394402234404,0.684848714427376,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,US Northeast,Northeast U.S. Shelf,dist_change_score,75,41,4,4,-0.05611008403435595,0.6325484653403493,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,US Southeast,South Atlantic,dist_change_score,38,14,2,2,-0.05311484231420026,0.7514652036355586,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,California,California,dist_change_score,7,5,2,2,-0.2041241452319315,0.6606421552406503,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,California Current,California Current,dist_change_score,44,25,3,3,-0.3872184890400503,0.009411072572262027,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,Atlantic HMS,Atlantic HMS,dist_change_score,0,0,0,0,,,not_estimable,excluded_hms_historical_geographic_scope,habitat_occurrence_change_pp,log1p(percentage_points)
+historical_habitat_occurrence,Hawai'i Islands,Pacific Islands,dist_change_score,7,7,2,2,-0.14433756729740643,0.7575093876521795,ok,,habitat_occurrence_change_pp,log1p(percentage_points)
+midcentury_projected,Bering Sea,Eastern Bering Sea,dist_change_score,12,12,3,3,-0.2213804960002665,0.48926305377172186,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,Gulf of Mexico,Gulf of Mexico,dist_change_score,31,31,3,3,0.3407771005482389,0.06065678594847937,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,US Northeast,Northeast U.S. Shelf,dist_change_score,20,20,4,4,-0.3451462586348345,0.13611979977642913,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,US Southeast,South Atlantic,dist_change_score,33,33,3,3,0.11394142824872237,0.5278005962570934,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,California,California,dist_change_score,4,4,2,2,0,1,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,California Current,California Current,dist_change_score,10,10,2,2,0.6092717958449424,0.06150892339999068,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,Atlantic HMS,Atlantic HMS,dist_change_score,12,6,3,3,0.06444705063259697,0.8422748709071034,ok,,centroid_shift_km_mean,log1p(km)
+midcentury_projected,Hawai'i Islands,Pacific Islands,dist_change_score,0,0,0,0,,,not_estimable,no_matched_records,centroid_shift_km_mean,log1p(km)
+absolute_tha_change,Bering Sea,Eastern Bering Sea,dist_change_score,12,12,3,3,0.015267620413811482,0.9624390155325976,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,Gulf of Mexico,Gulf of Mexico,dist_change_score,31,31,3,3,0.24138377955500254,0.19081146000203278,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,US Northeast,Northeast U.S. Shelf,dist_change_score,20,20,4,4,0.3451462586348345,0.1361197997764293,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,US Southeast,South Atlantic,dist_change_score,33,33,3,3,-0.1454428819410162,0.4193221622964879,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,California,California,dist_change_score,4,4,2,2,0.894427190999916,0.10557280900008408,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,California Current,California Current,dist_change_score,10,10,2,2,-0.17407765595569782,0.6305360755569764,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,Atlantic HMS,Atlantic HMS,dist_change_score,12,6,3,3,-0.45573271518765,0.13650338043316812,ok,,absolute_tha_change_pct,log1p(abs(percent))
+absolute_tha_change,Hawai'i Islands,Pacific Islands,dist_change_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_tha_change_pct,log1p(abs(percent))
+absolute_theta,Bering Sea,Eastern Bering Sea,sensitivity_score,14,11,2,2,0.4706787243316417,0.08939016885400554,ok,,absolute_theta,raw_absolute
+absolute_theta,Gulf of Mexico,Gulf of Mexico,sensitivity_score,11,11,3,3,-0.25425669046549126,0.4505685150280839,ok,,absolute_theta,raw_absolute
+absolute_theta,US Northeast,Northeast U.S. Shelf,sensitivity_score,22,20,4,4,-0.1530799254830539,0.49642679010914414,ok,,absolute_theta,raw_absolute
+absolute_theta,US Southeast,South Atlantic,sensitivity_score,11,11,3,3,0.014712247158412491,0.9657554554796388,ok,,absolute_theta,raw_absolute
+absolute_theta,California,California,sensitivity_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_theta,raw_absolute
+absolute_theta,California Current,California Current,sensitivity_score,21,19,3,3,-0.12255162227417589,0.5966560668269356,ok,,absolute_theta,raw_absolute
+absolute_theta,Atlantic HMS,Atlantic HMS,sensitivity_score,5,5,2,2,0.8660254037844386,0.05766888562243733,ok,,absolute_theta,raw_absolute
+absolute_theta,Hawai'i Islands,Hawai‘i Islands,sensitivity_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_theta,raw_absolute
+absolute_msy_change,Bering Sea,Eastern Bering Sea,vulnerability_score,14,11,2,2,0.41024184123315394,0.14513610099747212,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,Gulf of Mexico,Gulf of Mexico,vulnerability_score,11,11,3,3,-0.6231234454607115,0.04054929934455293,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,US Northeast,Northeast U.S. Shelf,vulnerability_score,22,20,4,4,-0.08003041341381313,0.7233140750144512,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,US Southeast,South Atlantic,vulnerability_score,11,11,3,3,0.10788981249502494,0.7521914851117361,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,California,California,vulnerability_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,California Current,California Current,vulnerability_score,21,19,3,3,-0.1943922284348997,0.398463920805592,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,Atlantic HMS,Atlantic HMS,vulnerability_score,5,5,2,2,0.8660254037844386,0.05766888562243733,ok,,absolute_msy_change_pct,raw_absolute
+absolute_msy_change,Hawai'i Islands,Hawai‘i Islands,vulnerability_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_msy_change_pct,raw_absolute
+absolute_projected_msy_change,Bering Sea,Eastern Bering Sea,vulnerability_score,14,11,2,2,0.41024184123315394,0.14513610099747212,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,Gulf of Mexico,Gulf of Mexico,vulnerability_score,11,11,3,3,-0.4623173950192375,0.15222146660284883,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,US Northeast,Northeast U.S. Shelf,vulnerability_score,22,20,4,4,-0.011944837822957183,0.9579251069503241,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,US Southeast,South Atlantic,vulnerability_score,11,11,3,3,-0.20597146021777488,0.5434465292807961,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,California,California,vulnerability_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,California Current,California Current,vulnerability_score,21,19,3,3,-0.1288904992883574,0.577654266524242,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,Atlantic HMS,Atlantic HMS,vulnerability_score,5,5,2,2,0.8660254037844386,0.05766888562243733,ok,,absolute_projected_msy_change_pct,raw_absolute
+absolute_projected_msy_change,Hawai'i Islands,Hawai‘i Islands,vulnerability_score,0,0,0,0,,,not_estimable,no_matched_records,absolute_projected_msy_change_pct,raw_absolute
+absolute_theta,Bering Sea,Eastern Bering Sea,sensitivity_sensitivity_to_temperature,8,8,7,3,0.34731161595484517,0.39926387420328163,ok,,absolute_theta,raw_absolute
+absolute_theta,Gulf of Mexico,Gulf of Mexico,sensitivity_sensitivity_to_temperature,11,11,10,2,-0.441914586150859,0.17355906989939743,ok,,absolute_theta,raw_absolute
+absolute_theta,US Northeast,Northeast U.S. Shelf,sensitivity_sensitivity_to_temperature,21,19,14,3,0.03777287468103566,0.8708686920906107,ok,,absolute_theta,raw_absolute
+absolute_theta,US Southeast,South Atlantic,sensitivity_sensitivity_to_temperature,11,11,8,3,-0.022883834436313078,0.9467541778748862,ok,,absolute_theta,raw_absolute
+absolute_theta,California,California,sensitivity_sensitivity_to_temperature,0,0,0,0,,,not_estimable,no_matched_records,absolute_theta,raw_absolute
+absolute_theta,California Current,California Current,sensitivity_sensitivity_to_temperature,20,18,16,2,0.01204820643441227,0.9597929838053825,ok,,absolute_theta,raw_absolute
+absolute_theta,Atlantic HMS,Atlantic HMS,sensitivity_sensitivity_to_temperature,5,5,4,2,0.872081599272381,0.0538542177275421,ok,,absolute_theta,raw_absolute
+absolute_theta,Hawai'i Islands,Hawai‘i Islands,sensitivity_sensitivity_to_temperature,0,0,0,0,,,not_estimable,no_matched_records,absolute_theta,raw_absolute
